@@ -1,0 +1,4 @@
+heuristic,pairs_tested,overestimates,admissible_on_test
+Manhattan,14641,12100,False
+Euclidean,14641,0,True
+Octile,14641,0,True

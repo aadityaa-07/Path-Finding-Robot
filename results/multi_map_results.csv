@@ -1,0 +1,2401 @@
+map_type,map,scenario,algorithm,runtime_ms,nodes_expanded,path_cost,turns,found
+room,8room_000.map,1,A*,0.0257499996223486,2,1.0,0,True
+room,8room_000.map,1,Dijkstra,0.0149579991557402,4,1.0,0,True
+room,8room_000.map,1,Bidirectional A*,0.022000000171829,1,1.0,0,True
+room,8room_000.map,1,Theta*,0.027833000785904,2,1.0,0,True
+room,8room_000.map,1,Weighted A* (w=1),0.007624999852851,2,1.0,0,True
+room,8room_000.map,1,Weighted A* (w=1.5),0.0060419988585636,2,1.0,0,True
+room,8room_000.map,1,Weighted A* (w=2),0.0039999995351536,2,1.0,0,True
+room,8room_000.map,1,Weighted A* (w=3),0.0028750000637955,2,1.0,0,True
+room,8room_000.map,2,A*,0.0110000000859145,4,2.0,1,True
+room,8room_000.map,2,Dijkstra,0.0255420000030426,10,2.0,1,True
+room,8room_000.map,2,Bidirectional A*,0.0321250008710194,5,2.0,1,True
+room,8room_000.map,2,Theta*,0.0150830001075519,2,1.4142135623730951,0,True
+room,8room_000.map,2,Weighted A* (w=1),0.0100420002127066,4,2.0,1,True
+room,8room_000.map,2,Weighted A* (w=1.5),0.0072089987952494,3,2.0,1,True
+room,8room_000.map,2,Weighted A* (w=2),0.0058749992604134,3,2.0,1,True
+room,8room_000.map,2,Weighted A* (w=3),0.005334000888979,3,2.0,1,True
+room,8room_000.map,3,A*,0.0051249990065116,2,1.0,0,True
+room,8room_000.map,3,Dijkstra,0.0107079995359526,5,1.0,0,True
+room,8room_000.map,3,Bidirectional A*,0.0081250000221189,1,1.0,0,True
+room,8room_000.map,3,Theta*,0.0149999996210681,2,1.0,0,True
+room,8room_000.map,3,Weighted A* (w=1),0.0041250004869652,2,1.0,0,True
+room,8room_000.map,3,Weighted A* (w=1.5),0.0037909994716756,2,1.0,0,True
+room,8room_000.map,3,Weighted A* (w=2),0.0033329997677356,2,1.0,0,True
+room,8room_000.map,3,Weighted A* (w=3),0.0031250001484295,2,1.0,0,True
+room,8room_000.map,4,A*,0.0172920008481014,6,3.0,1,True
+room,8room_000.map,4,Dijkstra,0.0415419999626465,22,3.0,1,True
+room,8room_000.map,4,Bidirectional A*,0.0655419989925576,14,3.0,1,True
+room,8room_000.map,4,Theta*,0.0262909998127724,3,2.23606797749979,0,True
+room,8room_000.map,4,Weighted A* (w=1),0.0143329998536501,6,3.0,1,True
+room,8room_000.map,4,Weighted A* (w=1.5),0.009874998795567,4,3.0,1,True
+room,8room_000.map,4,Weighted A* (w=2),0.0085829997260589,4,3.0,1,True
+room,8room_000.map,4,Weighted A* (w=3),0.0077910008258186,4,3.0,1,True
+room,8room_000.map,5,A*,0.0015839996194699,1,0.0,0,True
+room,8room_000.map,5,Dijkstra,0.000874999386724,1,0.0,0,True
+room,8room_000.map,5,Bidirectional A*,0.0005420006345957,0,0.0,0,True
+room,8room_000.map,5,Theta*,0.0024170003598555,1,0.0,0,True
+room,8room_000.map,5,Weighted A* (w=1),0.0010829990060301,1,0.0,0,True
+room,8room_000.map,5,Weighted A* (w=1.5),0.0009170016710413,1,0.0,0,True
+room,8room_000.map,5,Weighted A* (w=2),0.0007919989002402,1,0.0,0,True
+room,8room_000.map,5,Weighted A* (w=3),0.0007090002327458,1,0.0,0,True
+room,8room_000.map,6,A*,0.0099999997473787,4,3.0,0,True
+room,8room_000.map,6,Dijkstra,0.0223750012082746,12,3.0,0,True
+room,8room_000.map,6,Bidirectional A*,0.0459160000900737,10,3.0,0,True
+room,8room_000.map,6,Theta*,0.0301250001939479,4,3.0,0,True
+room,8room_000.map,6,Weighted A* (w=1),0.0093329999799607,4,3.0,0,True
+room,8room_000.map,6,Weighted A* (w=1.5),0.0092919999588048,4,3.0,0,True
+room,8room_000.map,6,Weighted A* (w=2),0.0082500009739305,4,3.0,0,True
+room,8room_000.map,6,Weighted A* (w=3),0.0078330012911465,4,3.0,0,True
+room,8room_000.map,7,A*,0.0096670009952504,4,2.0,1,True
+room,8room_000.map,7,Dijkstra,0.0162500000442378,9,2.0,1,True
+room,8room_000.map,7,Bidirectional A*,0.0216669996007112,5,2.0,1,True
+room,8room_000.map,7,Theta*,0.0142080007208278,2,1.4142135623730951,0,True
+room,8room_000.map,7,Weighted A* (w=1),0.0085840001702308,4,2.0,1,True
+room,8room_000.map,7,Weighted A* (w=1.5),0.0065830008679768,3,2.0,1,True
+room,8room_000.map,7,Weighted A* (w=2),0.0055000000429572,3,2.0,1,True
+room,8room_000.map,7,Weighted A* (w=3),0.0050830003601731,3,2.0,1,True
+room,8room_000.map,8,A*,0.0078749999374849,3,2.0,0,True
+room,8room_000.map,8,Dijkstra,0.0252079989877529,13,2.0,0,True
+room,8room_000.map,8,Bidirectional A*,0.0187909990927437,4,2.0,0,True
+room,8room_000.map,8,Theta*,0.0239590008277446,3,2.0,0,True
+room,8room_000.map,8,Weighted A* (w=1),0.0067910004872828,3,2.0,0,True
+room,8room_000.map,8,Weighted A* (w=1.5),0.0072920011007227,3,2.0,0,True
+room,8room_000.map,8,Weighted A* (w=2),0.0059590001910692,3,2.0,0,True
+room,8room_000.map,8,Weighted A* (w=3),0.0056669996411073,3,2.0,0,True
+room,8room_000.map,9,A*,0.0046249988372437,2,1.0,0,True
+room,8room_000.map,9,Dijkstra,0.0032079988159239,2,1.0,0,True
+room,8room_000.map,9,Bidirectional A*,0.0065829990489874,1,1.0,0,True
+room,8room_000.map,9,Theta*,0.0135000009322538,2,1.0,0,True
+room,8room_000.map,9,Weighted A* (w=1),0.004208000973449,2,1.0,0,True
+room,8room_000.map,9,Weighted A* (w=1.5),0.0041660005081212,2,1.0,0,True
+room,8room_000.map,9,Weighted A* (w=2),0.0033750002330634,2,1.0,0,True
+room,8room_000.map,9,Weighted A* (w=3),0.0032089992600958,2,1.0,0,True
+room,8room_000.map,10,A*,0.0220420006371568,9,4.0,1,True
+room,8room_000.map,10,Dijkstra,0.0477920002595055,26,4.0,1,True
+room,8room_000.map,10,Bidirectional A*,0.1494169991929084,32,4.0,1,True
+room,8room_000.map,10,Theta*,0.0244580005528405,3,2.8284271247461903,0,True
+room,8room_000.map,10,Weighted A* (w=1),0.0213339990295935,9,4.0,1,True
+room,8room_000.map,10,Weighted A* (w=1.5),0.0305829998978879,5,4.0,1,True
+room,8room_000.map,10,Weighted A* (w=2),0.0196249984583118,5,4.0,1,True
+room,8room_000.map,10,Weighted A* (w=3),0.162583000928862,5,4.0,1,True
+room,8room_000.map,11,A*,0.0599589984631165,20,9.0,3,True
+room,8room_000.map,11,Dijkstra,0.6282920003286563,92,9.0,3,True
+room,8room_000.map,11,Bidirectional A*,0.8637079990876373,151,9.0,3,True
+room,8room_000.map,11,Theta*,0.1038330010487698,12,7.280109889280518,0,True
+room,8room_000.map,11,Weighted A* (w=1),0.0461670006188796,20,9.0,3,True
+room,8room_000.map,11,Weighted A* (w=1.5),0.0306669990095542,10,9.0,3,True
+room,8room_000.map,11,Weighted A* (w=2),0.023124999643187,10,9.0,3,True
+room,8room_000.map,11,Weighted A* (w=3),0.0218329987546894,10,9.0,3,True
+room,8room_000.map,12,A*,0.0529589997313451,21,8.0,1,True
+room,8room_000.map,12,Dijkstra,0.0988749998214189,47,8.0,1,True
+room,8room_000.map,12,Bidirectional A*,0.347916999089648,76,8.0,1,True
+room,8room_000.map,12,Theta*,0.0769580001360736,7,6.324555320336759,0,True
+room,8room_000.map,12,Weighted A* (w=1),0.0458750000689178,21,8.0,1,True
+room,8room_000.map,12,Weighted A* (w=1.5),0.0241670004470506,9,8.0,1,True
+room,8room_000.map,12,Weighted A* (w=2),0.0213750008697388,9,8.0,1,True
+room,8room_000.map,12,Weighted A* (w=3),0.019708000763785,9,8.0,1,True
+room,8room_000.map,13,A*,0.0445000005129259,20,9.0,3,True
+room,8room_000.map,13,Dijkstra,0.2327499987586634,80,9.0,3,True
+room,8room_000.map,13,Bidirectional A*,0.9678749993327074,159,9.0,3,True
+room,8room_000.map,13,Theta*,0.1067920002242317,12,7.280109889280518,0,True
+room,8room_000.map,13,Weighted A* (w=1),0.0422920002165483,20,9.0,3,True
+room,8room_000.map,13,Weighted A* (w=1.5),0.0251250003202585,10,9.0,3,True
+room,8room_000.map,13,Weighted A* (w=2),0.0230000005103647,10,9.0,3,True
+room,8room_000.map,13,Weighted A* (w=3),0.0218750010390067,10,9.0,3,True
+room,8room_000.map,14,A*,0.0363749986718175,16,6.0,1,True
+room,8room_000.map,14,Dijkstra,0.0837080006022006,48,6.0,1,True
+room,8room_000.map,14,Bidirectional A*,0.3732919994945405,79,6.0,1,True
+room,8room_000.map,14,Theta*,0.0382500002160668,4,4.242640687119285,0,True
+room,8room_000.map,14,Weighted A* (w=1),0.0355000011040829,16,6.0,1,True
+room,8room_000.map,14,Weighted A* (w=1.5),0.0179580001713475,7,6.0,1,True
+room,8room_000.map,14,Weighted A* (w=2),0.0160420004249317,7,6.0,1,True
+room,8room_000.map,14,Weighted A* (w=3),0.0153750006575137,7,6.0,1,True
+room,8room_000.map,15,A*,0.0177080000867135,7,4.0,1,True
+room,8room_000.map,15,Dijkstra,0.0492079998366534,26,4.0,1,True
+room,8room_000.map,15,Bidirectional A*,0.1017499998852144,24,4.0,1,True
+room,8room_000.map,15,Theta*,0.037499999962165,5,3.23606797749979,1,True
+room,8room_000.map,15,Weighted A* (w=1),0.0160839990712702,7,4.0,1,True
+room,8room_000.map,15,Weighted A* (w=1.5),0.0140000011015217,5,4.0,1,True
+room,8room_000.map,15,Weighted A* (w=2),0.0106669995147967,5,4.0,1,True
+room,8room_000.map,15,Weighted A* (w=3),0.0097089996415888,5,4.0,1,True
+room,8room_000.map,16,A*,0.0421249987994087,19,9.0,3,True
+room,8room_000.map,16,Dijkstra,0.1427079987479373,82,9.0,3,True
+room,8room_000.map,16,Bidirectional A*,0.2885840003727935,69,9.0,3,True
+room,8room_000.map,16,Theta*,0.06083399966883,9,7.019764837837084,2,True
+room,8room_000.map,16,Weighted A* (w=1),0.0382079997507389,19,9.0,3,True
+room,8room_000.map,16,Weighted A* (w=1.5),0.0289999989036005,14,9.0,3,True
+room,8room_000.map,16,Weighted A* (w=2),0.0268330004473682,14,9.0,3,True
+room,8room_000.map,16,Weighted A* (w=3),0.0256660005106823,14,9.0,3,True
+room,8room_000.map,17,A*,0.0230839996220311,10,5.0,1,True
+room,8room_000.map,17,Dijkstra,0.0346249998983694,21,5.0,1,True
+room,8room_000.map,17,Bidirectional A*,0.1159999992523808,31,5.0,1,True
+room,8room_000.map,17,Theta*,0.03212499905203,5,4.123105625617661,0,True
+room,8room_000.map,17,Weighted A* (w=1),0.0201250004465691,10,5.0,1,True
+room,8room_000.map,17,Weighted A* (w=1.5),0.0129999989439966,6,5.0,1,True
+room,8room_000.map,17,Weighted A* (w=2),0.0120839995361166,6,5.0,1,True
+room,8room_000.map,17,Weighted A* (w=3),0.0110419987322529,6,5.0,1,True
+room,8room_000.map,18,A*,0.0142080007208278,5,4.0,0,True
+room,8room_000.map,18,Dijkstra,0.0624580006842734,35,4.0,0,True
+room,8room_000.map,18,Bidirectional A*,0.1091670001187594,23,4.0,0,True
+room,8room_000.map,18,Theta*,0.0441250012954697,5,4.0,0,True
+room,8room_000.map,18,Weighted A* (w=1),0.0127080002130242,5,4.0,0,True
+room,8room_000.map,18,Weighted A* (w=1.5),0.0126670001918682,5,4.0,0,True
+room,8room_000.map,18,Weighted A* (w=2),0.0114579997898545,5,4.0,0,True
+room,8room_000.map,18,Weighted A* (w=3),0.0106249990494688,5,4.0,0,True
+room,8room_000.map,19,A*,0.0434160010627238,20,7.0,1,True
+room,8room_000.map,19,Dijkstra,0.0791250004112953,46,7.0,1,True
+room,8room_000.map,19,Bidirectional A*,0.2486670000507729,63,7.0,1,True
+room,8room_000.map,19,Theta*,0.0432910001109121,5,5.0,0,True
+room,8room_000.map,19,Weighted A* (w=1),0.0409170006605563,20,7.0,1,True
+room,8room_000.map,19,Weighted A* (w=1.5),0.0198750003619352,8,7.0,1,True
+room,8room_000.map,19,Weighted A* (w=2),0.0178749996848637,8,7.0,1,True
+room,8room_000.map,19,Weighted A* (w=3),0.0170830007846234,8,7.0,1,True
+room,8room_000.map,20,A*,0.021292000383255,8,7.0,0,True
+room,8room_000.map,20,Dijkstra,0.1083330007531913,59,7.0,0,True
+room,8room_000.map,20,Bidirectional A*,0.5660000006173505,94,7.0,0,True
+room,8room_000.map,20,Theta*,0.0804170012997929,8,7.0,0,True
+room,8room_000.map,20,Weighted A* (w=1),0.0196249984583118,8,7.0,0,True
+room,8room_000.map,20,Weighted A* (w=1.5),0.0199999994947575,8,7.0,0,True
+room,8room_000.map,20,Weighted A* (w=2),0.0182499989023199,8,7.0,0,True
+room,8room_000.map,20,Weighted A* (w=3),0.0174999986484181,8,7.0,0,True
+room,8room_000.map,21,A*,0.0422079992858925,19,12.0,1,True
+room,8room_000.map,21,Dijkstra,0.3095839983870974,173,12.0,1,True
+room,8room_000.map,21,Bidirectional A*,4.913541000860278,246,12.0,1,True
+room,8room_000.map,21,Theta*,0.1137079998443368,14,10.242640687119284,1,True
+room,8room_000.map,21,Weighted A* (w=1),0.0419169991801027,19,12.0,1,True
+room,8room_000.map,21,Weighted A* (w=1.5),0.0332090003212215,13,12.0,1,True
+room,8room_000.map,21,Weighted A* (w=2),0.0308750004478497,13,12.0,1,True
+room,8room_000.map,21,Weighted A* (w=3),0.0292500008072238,13,12.0,1,True
+room,8room_000.map,22,A*,0.086041998656583,42,13.0,3,True
+room,8room_000.map,22,Dijkstra,0.3195839999534655,182,13.0,3,True
+room,8room_000.map,22,Bidirectional A*,1.4782090001972392,260,13.0,3,True
+room,8room_000.map,22,Theta*,0.1660840007389197,19,10.108537014026709,0,True
+room,8room_000.map,22,Weighted A* (w=1),0.0921660011954372,42,13.0,3,True
+room,8room_000.map,22,Weighted A* (w=1.5),0.057917000958696,25,15.0,5,True
+room,8room_000.map,22,Weighted A* (w=2),0.0628750003670575,27,15.0,5,True
+room,8room_000.map,22,Weighted A* (w=3),0.0425419984821928,21,17.0,5,True
+room,8room_000.map,23,A*,0.058833000366576,27,11.0,3,True
+room,8room_000.map,23,Dijkstra,0.2408750005997717,138,11.0,3,True
+room,8room_000.map,23,Bidirectional A*,1.1993339994660346,211,11.0,3,True
+room,8room_000.map,23,Theta*,0.1016660007735481,10,8.54400374531753,0,True
+room,8room_000.map,23,Weighted A* (w=1),0.0580830001126742,27,11.0,3,True
+room,8room_000.map,23,Weighted A* (w=1.5),0.0417920000472804,17,11.0,3,True
+room,8room_000.map,23,Weighted A* (w=2),0.0332500003423774,14,13.0,5,True
+room,8room_000.map,23,Weighted A* (w=3),0.0317500016535632,14,13.0,5,True
+room,8room_000.map,24,A*,0.0754580014472594,38,12.0,3,True
+room,8room_000.map,24,Dijkstra,0.2172500007873168,127,12.0,2,True
+room,8room_000.map,24,Bidirectional A*,0.5809169997519348,128,12.0,5,True
+room,8room_000.map,24,Theta*,0.1385420000588055,21,8.60555127546399,1,True
+room,8room_000.map,24,Weighted A* (w=1),0.0956670010054949,38,12.0,3,True
+room,8room_000.map,24,Weighted A* (w=1.5),0.0591669995628763,24,12.0,3,True
+room,8room_000.map,24,Weighted A* (w=2),0.0517499993293313,24,12.0,3,True
+room,8room_000.map,24,Weighted A* (w=3),0.0480409998999675,24,12.0,3,True
+room,8room_000.map,25,A*,0.0415419999626465,18,11.0,2,True
+room,8room_000.map,25,Dijkstra,0.1806249983928864,101,11.0,2,True
+room,8room_000.map,25,Bidirectional A*,0.978207999651204,172,11.0,2,True
+room,8room_000.map,25,Theta*,0.1002919998427387,12,9.385164807134505,1,True
+room,8room_000.map,25,Weighted A* (w=1),0.0399170003220206,18,11.0,2,True
+room,8room_000.map,25,Weighted A* (w=1.5),0.0304169989249203,12,11.0,2,True
+room,8room_000.map,25,Weighted A* (w=2),0.0271669996436685,12,11.0,2,True
+room,8room_000.map,25,Weighted A* (w=3),0.0258750005741603,12,11.0,2,True
+room,8room_000.map,26,A*,0.0459170005342457,20,10.0,3,True
+room,8room_000.map,26,Dijkstra,0.1657500015426194,94,10.0,3,True
+room,8room_000.map,26,Bidirectional A*,1.006250000500586,176,10.0,3,True
+room,8room_000.map,26,Theta*,0.1047080004354938,10,8.246211251235321,0,True
+room,8room_000.map,26,Weighted A* (w=1),0.0443329990957863,20,10.0,3,True
+room,8room_000.map,26,Weighted A* (w=1.5),0.0275409984169527,11,10.0,3,True
+room,8room_000.map,26,Weighted A* (w=2),0.0246670006163185,11,10.0,3,True
+room,8room_000.map,26,Weighted A* (w=3),0.024499999199179,11,10.0,3,True
+room,8room_000.map,27,A*,0.0428750008723,20,10.0,2,True
+room,8room_000.map,27,Dijkstra,0.1652089995332062,98,10.0,2,True
+room,8room_000.map,27,Bidirectional A*,1.080957999874954,189,10.0,2,True
+room,8room_000.map,27,Theta*,0.0870000003487803,13,8.0,1,True
+room,8room_000.map,27,Weighted A* (w=1),0.0409169988415669,20,10.0,2,True
+room,8room_000.map,27,Weighted A* (w=1.5),0.0249590011662803,11,10.0,2,True
+room,8room_000.map,27,Weighted A* (w=2),0.0232919992413371,11,10.0,2,True
+room,8room_000.map,27,Weighted A* (w=3),0.0217090000660391,11,10.0,2,True
+room,8room_000.map,28,A*,0.0884159999259281,42,14.0,4,True
+room,8room_000.map,28,Dijkstra,0.3597089998947922,208,14.0,2,True
+room,8room_000.map,28,Bidirectional A*,1.3652500001626322,242,14.0,5,True
+room,8room_000.map,28,Theta*,0.1888750011858064,23,10.778050766032289,1,True
+room,8room_000.map,28,Weighted A* (w=1),0.0872500004334142,42,14.0,4,True
+room,8room_000.map,28,Weighted A* (w=1.5),0.0512500009790528,20,14.0,4,True
+room,8room_000.map,28,Weighted A* (w=2),0.0368750006600748,15,14.0,4,True
+room,8room_000.map,28,Weighted A* (w=3),0.0357499993697274,15,14.0,4,True
+room,8room_000.map,29,A*,0.0869169998622965,45,13.0,3,True
+room,8room_000.map,29,Dijkstra,0.0870000003487803,53,13.0,3,True
+room,8room_000.map,29,Bidirectional A*,0.3661669998109573,97,13.0,3,True
+room,8room_000.map,29,Theta*,0.2201660008722683,28,9.476471310671643,1,True
+room,8room_000.map,29,Weighted A* (w=1),0.0844589994812849,45,13.0,3,True
+room,8room_000.map,29,Weighted A* (w=1.5),0.052999999752501,23,13.0,3,True
+room,8room_000.map,29,Weighted A* (w=2),0.0374160008504986,17,13.0,3,True
+room,8room_000.map,29,Weighted A* (w=3),0.0305000012303935,14,13.0,3,True
+room,8room_000.map,30,A*,0.0428330004069721,19,8.0,1,True
+room,8room_000.map,30,Dijkstra,0.1013330002024304,59,8.0,1,True
+room,8room_000.map,30,Bidirectional A*,0.3146670005662599,72,8.0,1,True
+room,8room_000.map,30,Theta*,0.1206670003739418,19,7.414213562373095,2,True
+room,8room_000.map,30,Weighted A* (w=1),0.0377500000467989,19,8.0,1,True
+room,8room_000.map,30,Weighted A* (w=1.5),0.0411250002798624,19,8.0,1,True
+room,8room_000.map,30,Weighted A* (w=2),0.039999998989515,19,10.0,4,True
+room,8room_000.map,30,Weighted A* (w=3),0.0403329995606327,20,10.0,4,True
+room,8room_000.map,31,A*,0.1148749997810227,63,16.0,3,True
+room,8room_000.map,31,Dijkstra,0.2246669992018723,136,16.0,3,True
+room,8room_000.map,31,Bidirectional A*,0.8030419994611293,204,16.0,3,True
+room,8room_000.map,31,Theta*,0.3337079997436376,54,11.899494936611664,2,True
+room,8room_000.map,31,Weighted A* (w=1),0.1112910013034707,63,16.0,3,True
+room,8room_000.map,31,Weighted A* (w=1.5),0.0962920003075851,48,16.0,3,True
+room,8room_000.map,31,Weighted A* (w=2),0.0841250002849847,43,16.0,3,True
+room,8room_000.map,31,Weighted A* (w=3),0.0808749991847435,40,16.0,3,True
+room,8room_000.map,32,A*,0.0856659989949548,41,18.0,5,True
+room,8room_000.map,32,Dijkstra,0.6121250007709023,332,18.0,5,True
+room,8room_000.map,32,Bidirectional A*,2.509207999537466,391,18.0,7,True
+room,8room_000.map,32,Theta*,0.1884579996840329,27,14.043291423591944,1,True
+room,8room_000.map,32,Weighted A* (w=1),0.0840410011733183,41,18.0,5,True
+room,8room_000.map,32,Weighted A* (w=1.5),0.0556249997316626,24,18.0,5,True
+room,8room_000.map,32,Weighted A* (w=2),0.0516660002176649,24,18.0,5,True
+room,8room_000.map,32,Weighted A* (w=3),0.0497920009365771,24,18.0,5,True
+room,8room_000.map,33,A*,0.075916999776382,36,14.0,3,True
+room,8room_000.map,33,Dijkstra,0.2524579995224485,149,14.0,3,True
+room,8room_000.map,33,Bidirectional A*,2.134207999915816,326,14.0,3,True
+room,8room_000.map,33,Theta*,0.148209001054056,19,11.712539288171437,0,True
+room,8room_000.map,33,Weighted A* (w=1),0.073875000452972,36,14.0,3,True
+room,8room_000.map,33,Weighted A* (w=1.5),0.0534999999217689,23,14.0,3,True
+room,8room_000.map,33,Weighted A* (w=2),0.0529580011061625,24,14.0,3,True
+room,8room_000.map,33,Weighted A* (w=3),0.0526660005562007,24,16.0,5,True
+room,8room_000.map,34,A*,0.1583749999554129,81,18.0,6,True
+room,8room_000.map,34,Dijkstra,0.3407920012250542,197,18.0,4,True
+room,8room_000.map,34,Bidirectional A*,1.764000000548549,297,18.0,7,True
+room,8room_000.map,34,Theta*,0.3490420003799954,54,13.213591931880694,2,True
+room,8room_000.map,34,Weighted A* (w=1),0.1564579997648252,81,18.0,6,True
+room,8room_000.map,34,Weighted A* (w=1.5),0.0839169988466892,38,18.0,6,True
+room,8room_000.map,34,Weighted A* (w=2),0.069415998950717,34,18.0,6,True
+room,8room_000.map,34,Weighted A* (w=3),0.0632500014035031,31,18.0,6,True
+room,8room_000.map,35,A*,0.110250000943779,56,14.0,2,True
+room,8room_000.map,35,Dijkstra,0.3216250006516929,190,14.0,2,True
+room,8room_000.map,35,Bidirectional A*,0.4731249991891673,121,14.0,4,True
+room,8room_000.map,35,Theta*,0.3357499990670476,51,11.927446638338974,2,True
+room,8room_000.map,35,Weighted A* (w=1),0.1066250006260816,56,14.0,2,True
+room,8room_000.map,35,Weighted A* (w=1.5),0.0973330006672767,48,14.0,2,True
+room,8room_000.map,35,Weighted A* (w=2),0.0942079986998578,49,14.0,2,True
+room,8room_000.map,35,Weighted A* (w=3),0.1040409988490864,55,14.0,2,True
+room,8room_000.map,36,A*,0.1156250000349246,57,16.0,3,True
+room,8room_000.map,36,Dijkstra,0.4210830011288635,239,16.0,3,True
+room,8room_000.map,36,Bidirectional A*,3.6685420000139857,494,16.0,3,True
+room,8room_000.map,36,Theta*,0.133375000586966,17,12.016027852609833,0,True
+room,8room_000.map,36,Weighted A* (w=1),0.1169999995909165,57,16.0,3,True
+room,8room_000.map,36,Weighted A* (w=1.5),0.0936249998630955,39,16.0,3,True
+room,8room_000.map,36,Weighted A* (w=2),0.0918330006243195,41,18.0,5,True
+room,8room_000.map,36,Weighted A* (w=3),0.0977910003712168,45,18.0,5,True
+room,8room_000.map,37,A*,0.0719590007065562,35,14.0,2,True
+room,8room_000.map,37,Dijkstra,0.3164999998261919,182,14.0,2,True
+room,8room_000.map,37,Bidirectional A*,2.801291000650963,386,14.0,2,True
+room,8room_000.map,37,Theta*,0.1450829986424651,19,11.403124237432849,2,True
+room,8room_000.map,37,Weighted A* (w=1),0.07204200119304,35,14.0,2,True
+room,8room_000.map,37,Weighted A* (w=1.5),0.0513750001118751,21,14.0,2,True
+room,8room_000.map,37,Weighted A* (w=2),0.0479170012113172,21,14.0,2,True
+room,8room_000.map,37,Weighted A* (w=3),0.0492920007673092,22,14.0,2,True
+room,8room_000.map,38,A*,0.1019999999698484,51,17.0,7,True
+room,8room_000.map,38,Dijkstra,0.269500000285916,162,17.0,5,True
+room,8room_000.map,38,Bidirectional A*,1.4799590007896768,258,17.0,7,True
+room,8room_000.map,38,Theta*,0.2417089999653399,36,12.72865690108165,1,True
+room,8room_000.map,38,Weighted A* (w=1),0.0973330006672767,51,17.0,7,True
+room,8room_000.map,38,Weighted A* (w=1.5),0.0535830004082527,24,17.0,7,True
+room,8room_000.map,38,Weighted A* (w=2),0.0440420008089859,21,17.0,7,True
+room,8room_000.map,38,Weighted A* (w=3),0.0376659991161432,18,17.0,7,True
+room,8room_000.map,39,A*,0.0637079992884537,31,16.0,4,True
+room,8room_000.map,39,Dijkstra,0.4332500011514639,255,16.0,4,True
+room,8room_000.map,39,Bidirectional A*,3.882875000272179,486,16.0,4,True
+room,8room_000.map,39,Theta*,0.1179160008177859,14,12.869825997165773,0,True
+room,8room_000.map,39,Weighted A* (w=1),0.0612080002611037,31,16.0,4,True
+room,8room_000.map,39,Weighted A* (w=1.5),0.0358329998562112,17,16.0,4,True
+room,8room_000.map,39,Weighted A* (w=2),0.0335410004481673,17,16.0,4,True
+room,8room_000.map,39,Weighted A* (w=3),0.0324579996231477,17,16.0,4,True
+room,8room_000.map,40,A*,0.1211250000778818,59,18.0,5,True
+room,8room_000.map,40,Dijkstra,0.3830419991572853,222,18.0,5,True
+room,8room_000.map,40,Bidirectional A*,2.4698749984963797,358,18.0,5,True
+room,8room_000.map,40,Theta*,0.1336660006927559,17,13.06701987234509,0,True
+room,8room_000.map,40,Weighted A* (w=1),0.1196250013890676,59,18.0,5,True
+room,8room_000.map,40,Weighted A* (w=1.5),0.0580839987378567,23,18.0,5,True
+room,8room_000.map,40,Weighted A* (w=2),0.0546250012121163,23,18.0,5,True
+room,8room_000.map,40,Weighted A* (w=3),0.0514589992235414,22,20.0,7,True
+room,8room_000.map,41,A*,0.1821249989006901,97,21.0,3,True
+room,8room_000.map,41,Dijkstra,0.5263330003799638,305,21.0,3,True
+room,8room_000.map,41,Bidirectional A*,3.0291250004665926,482,21.0,4,True
+room,8room_000.map,41,Theta*,0.480415999845718,65,16.156355112262805,1,True
+room,8room_000.map,41,Weighted A* (w=1),0.1811250003811437,97,21.0,3,True
+room,8room_000.map,41,Weighted A* (w=1.5),0.1202499988721683,60,21.0,3,True
+room,8room_000.map,41,Weighted A* (w=2),0.0949589993979316,48,21.0,3,True
+room,8room_000.map,41,Weighted A* (w=3),0.0793330000306014,40,21.0,3,True
+room,8room_000.map,42,A*,0.1428750001650769,74,21.0,5,True
+room,8room_000.map,42,Dijkstra,0.5014590005885111,293,21.0,5,True
+room,8room_000.map,42,Bidirectional A*,3.569374999642605,520,21.0,5,True
+room,8room_000.map,42,Theta*,0.3982910002378048,54,16.667809023762537,2,True
+room,8room_000.map,42,Weighted A* (w=1),0.1449579995096428,74,21.0,5,True
+room,8room_000.map,42,Weighted A* (w=1.5),0.0993749999906867,43,21.0,5,True
+room,8room_000.map,42,Weighted A* (w=2),0.082874999861815,37,21.0,5,True
+room,8room_000.map,42,Weighted A* (w=3),0.0807500000519212,37,21.0,5,True
+room,8room_000.map,43,A*,0.1364159998047398,67,23.0,5,True
+room,8room_000.map,43,Dijkstra,0.75016700066044,426,23.0,5,True
+room,8room_000.map,43,Bidirectional A*,7.577583000966115,892,23.0,5,True
+room,8room_000.map,43,Theta*,0.1714169993647374,22,16.518238340293244,0,True
+room,8room_000.map,43,Weighted A* (w=1),0.1306659996771486,67,23.0,5,True
+room,8room_000.map,43,Weighted A* (w=1.5),0.0626250002824235,29,23.0,5,True
+room,8room_000.map,43,Weighted A* (w=2),0.060874999689986,30,23.0,5,True
+room,8room_000.map,43,Weighted A* (w=3),0.0617500008956994,31,23.0,5,True
+room,8room_000.map,44,A*,0.1993340010812971,98,21.0,5,True
+room,8room_000.map,44,Dijkstra,0.8056249989749631,432,21.0,5,True
+room,8room_000.map,44,Bidirectional A*,8.248250000178814,921,21.0,5,True
+room,8room_000.map,44,Theta*,0.1779590002115583,20,15.288789781391548,0,True
+room,8room_000.map,44,Weighted A* (w=1),0.197207999008242,98,21.0,5,True
+room,8room_000.map,44,Weighted A* (w=1.5),0.0662920010654488,28,21.0,5,True
+room,8room_000.map,44,Weighted A* (w=2),0.067124999986845,30,21.0,5,True
+room,8room_000.map,44,Weighted A* (w=3),0.0702090001141186,33,21.0,5,True
+room,8room_000.map,45,A*,0.1462500003981404,70,22.0,5,True
+room,8room_000.map,45,Dijkstra,1.0122080002474831,560,22.0,5,True
+room,8room_000.map,45,Bidirectional A*,8.127541001158534,858,22.0,5,True
+room,8room_000.map,45,Theta*,0.2547919993958203,33,17.289565032270854,0,True
+room,8room_000.map,45,Weighted A* (w=1),0.1466670000809244,70,22.0,5,True
+room,8room_000.map,45,Weighted A* (w=1.5),0.0656659995001973,27,22.0,5,True
+room,8room_000.map,45,Weighted A* (w=2),0.0609580001764697,27,22.0,5,True
+room,8room_000.map,45,Weighted A* (w=3),0.0588749990129144,27,22.0,5,True
+room,8room_000.map,46,A*,0.1701659984973957,83,22.0,5,True
+room,8room_000.map,46,Dijkstra,0.941083999350667,515,22.0,5,True
+room,8room_000.map,46,Bidirectional A*,8.34187500004191,883,22.0,5,True
+room,8room_000.map,46,Theta*,0.3082090006500948,40,16.15537446092714,0,True
+room,8room_000.map,46,Weighted A* (w=1),0.1649999994697282,83,22.0,5,True
+room,8room_000.map,46,Weighted A* (w=1.5),0.0973750011326046,43,22.0,5,True
+room,8room_000.map,46,Weighted A* (w=2),0.0950419998844154,44,22.0,5,True
+room,8room_000.map,46,Weighted A* (w=3),0.0975000002654269,47,24.0,7,True
+room,8room_000.map,47,A*,0.290833000690327,155,22.0,5,True
+room,8room_000.map,47,Dijkstra,0.8684580006956821,497,22.0,5,True
+room,8room_000.map,47,Bidirectional A*,2.976249999846914,481,22.0,5,True
+room,8room_000.map,47,Theta*,0.7701249996898696,115,17.56804390453679,2,True
+room,8room_000.map,47,Weighted A* (w=1),0.2862080000340938,155,22.0,5,True
+room,8room_000.map,47,Weighted A* (w=1.5),0.2437080001982394,116,22.0,5,True
+room,8room_000.map,47,Weighted A* (w=2),0.2425420007057255,122,22.0,5,True
+room,8room_000.map,47,Weighted A* (w=3),0.1064159987436141,57,22.0,5,True
+room,8room_000.map,48,A*,0.1862500012066448,92,21.0,5,True
+room,8room_000.map,48,Dijkstra,0.6120420002844185,343,21.0,5,True
+room,8room_000.map,48,Bidirectional A*,2.0835409995925147,392,21.0,6,True
+room,8room_000.map,48,Theta*,0.4427500007295748,66,15.275600385020384,2,True
+room,8room_000.map,48,Weighted A* (w=1),0.172709000253235,92,21.0,5,True
+room,8room_000.map,48,Weighted A* (w=1.5),0.1331250005023321,64,21.0,5,True
+room,8room_000.map,48,Weighted A* (w=2),0.1050419996317941,51,21.0,5,True
+room,8room_000.map,48,Weighted A* (w=3),0.090040999566554,44,21.0,5,True
+room,8room_000.map,49,A*,0.1424579986633034,73,19.0,3,True
+room,8room_000.map,49,Dijkstra,0.7069589992170222,398,19.0,3,True
+room,8room_000.map,49,Bidirectional A*,4.8549580005783355,608,19.0,5,True
+room,8room_000.map,49,Theta*,0.4825409996556118,71,16.54753912253712,1,True
+room,8room_000.map,49,Weighted A* (w=1),0.1415410006302409,73,19.0,3,True
+room,8room_000.map,49,Weighted A* (w=1.5),0.1277089995710412,55,19.0,3,True
+room,8room_000.map,49,Weighted A* (w=2),0.1177079993794905,54,19.0,3,True
+room,8room_000.map,49,Weighted A* (w=3),0.1137079998443368,54,19.0,3,True
+room,8room_000.map,50,A*,0.1280840006074868,60,21.0,4,True
+room,8room_000.map,50,Dijkstra,0.8446669999102596,471,21.0,4,True
+room,8room_000.map,50,Bidirectional A*,8.410374999584747,865,21.0,4,True
+room,8room_000.map,50,Theta*,0.2060829992842627,20,16.95353958487643,0,True
+room,8room_000.map,50,Weighted A* (w=1),0.1217909994011279,60,21.0,4,True
+room,8room_000.map,50,Weighted A* (w=1.5),0.0512500009790528,22,21.0,4,True
+room,8room_000.map,50,Weighted A* (w=2),0.0477499997941777,22,21.0,4,True
+room,8room_000.map,50,Weighted A* (w=3),0.0463340002170298,22,21.0,4,True
+maze,maze512-2-0.map,1,A*,0.0174169999809237,3,2.0,0,True
+maze,maze512-2-0.map,1,Dijkstra,0.0094999995781108,5,2.0,0,True
+maze,maze512-2-0.map,1,Bidirectional A*,0.0225410003622528,4,2.0,0,True
+maze,maze512-2-0.map,1,Theta*,0.0195420016098069,3,2.0,0,True
+maze,maze512-2-0.map,1,Weighted A* (w=1),0.006708000000799,3,2.0,0,True
+maze,maze512-2-0.map,1,Weighted A* (w=1.5),0.0058749992604134,3,2.0,0,True
+maze,maze512-2-0.map,1,Weighted A* (w=2),0.0048749989218777,3,2.0,0,True
+maze,maze512-2-0.map,1,Weighted A* (w=3),0.0044170010369271,3,2.0,0,True
+maze,maze512-2-0.map,2,A*,0.0185420012712711,8,4.0,1,True
+maze,maze512-2-0.map,2,Dijkstra,0.0260419983533211,15,4.0,1,True
+maze,maze512-2-0.map,2,Bidirectional A*,0.0670419995003612,19,4.0,1,True
+maze,maze512-2-0.map,2,Theta*,0.0259579992416547,4,3.1622776601683795,0,True
+maze,maze512-2-0.map,2,Weighted A* (w=1),0.0166669997270219,8,4.0,1,True
+maze,maze512-2-0.map,2,Weighted A* (w=1.5),0.0118749994726385,5,4.0,1,True
+maze,maze512-2-0.map,2,Weighted A* (w=2),0.010333998943679,5,4.0,1,True
+maze,maze512-2-0.map,2,Weighted A* (w=3),0.0096660005510784,5,4.0,1,True
+maze,maze512-2-0.map,3,A*,0.0014159995771478,1,0.0,0,True
+maze,maze512-2-0.map,3,Dijkstra,0.0007910002750577,1,0.0,0,True
+maze,maze512-2-0.map,3,Bidirectional A*,0.0005000001692678,0,0.0,0,True
+maze,maze512-2-0.map,3,Theta*,0.0024999990273499,1,0.0,0,True
+maze,maze512-2-0.map,3,Weighted A* (w=1),0.0011250012903474,1,0.0,0,True
+maze,maze512-2-0.map,3,Weighted A* (w=1.5),0.0009590003173798,1,0.0,0,True
+maze,maze512-2-0.map,3,Weighted A* (w=2),0.0008750012057134,1,0.0,0,True
+maze,maze512-2-0.map,3,Weighted A* (w=3),0.0007500002539018,1,0.0,0,True
+maze,maze512-2-0.map,4,A*,0.0097909996839007,4,3.0,0,True
+maze,maze512-2-0.map,4,Dijkstra,0.0161249990924261,9,3.0,0,True
+maze,maze512-2-0.map,4,Bidirectional A*,0.0417080009356141,10,3.0,0,True
+maze,maze512-2-0.map,4,Theta*,0.0250829998549306,4,3.0,0,True
+maze,maze512-2-0.map,4,Weighted A* (w=1),0.008291999620269,4,3.0,0,True
+maze,maze512-2-0.map,4,Weighted A* (w=1.5),0.0084169987530913,4,3.0,0,True
+maze,maze512-2-0.map,4,Weighted A* (w=2),0.0072920011007227,4,3.0,0,True
+maze,maze512-2-0.map,4,Weighted A* (w=3),0.0070829992182552,4,3.0,0,True
+maze,maze512-2-0.map,5,A*,0.0068329991336213,3,2.0,0,True
+maze,maze512-2-0.map,5,Dijkstra,0.0149579991557402,8,2.0,0,True
+maze,maze512-2-0.map,5,Bidirectional A*,0.0178329992195358,4,2.0,0,True
+maze,maze512-2-0.map,5,Theta*,0.0188750000233994,3,2.0,0,True
+maze,maze512-2-0.map,5,Weighted A* (w=1),0.0065830008679768,3,2.0,0,True
+maze,maze512-2-0.map,5,Weighted A* (w=1.5),0.0067919991124654,3,2.0,0,True
+maze,maze512-2-0.map,5,Weighted A* (w=2),0.0055410000641131,3,2.0,0,True
+maze,maze512-2-0.map,5,Weighted A* (w=3),0.0055000000429572,3,2.0,0,True
+maze,maze512-2-0.map,6,A*,0.0047079993237275,2,1.0,0,True
+maze,maze512-2-0.map,6,Dijkstra,0.0047499997890554,3,1.0,0,True
+maze,maze512-2-0.map,6,Bidirectional A*,0.006250000296859,1,1.0,0,True
+maze,maze512-2-0.map,6,Theta*,0.0107500000012805,2,1.0,0,True
+maze,maze512-2-0.map,6,Weighted A* (w=1),0.0038750004023313,2,1.0,0,True
+maze,maze512-2-0.map,6,Weighted A* (w=1.5),0.0035829998523695,2,1.0,0,True
+maze,maze512-2-0.map,6,Weighted A* (w=2),0.0030829996831016,2,1.0,0,True
+maze,maze512-2-0.map,6,Weighted A* (w=3),0.0028750000637955,2,1.0,0,True
+maze,maze512-2-0.map,7,A*,0.0100830002338625,4,2.0,1,True
+maze,maze512-2-0.map,7,Dijkstra,0.0165830006153555,9,2.0,1,True
+maze,maze512-2-0.map,7,Bidirectional A*,0.0229170000238809,5,2.0,1,True
+maze,maze512-2-0.map,7,Theta*,0.013667000530404,2,1.4142135623730951,0,True
+maze,maze512-2-0.map,7,Weighted A* (w=1),0.0089999994088429,4,2.0,1,True
+maze,maze512-2-0.map,7,Weighted A* (w=1.5),0.0069589987106155,3,2.0,1,True
+maze,maze512-2-0.map,7,Weighted A* (w=2),0.0057500001275911,3,2.0,1,True
+maze,maze512-2-0.map,7,Weighted A* (w=3),0.0055000000429572,3,2.0,1,True
+maze,maze512-2-0.map,8,A*,0.0043330001062713,2,1.0,0,True
+maze,maze512-2-0.map,8,Dijkstra,0.0050409998948452,3,1.0,0,True
+maze,maze512-2-0.map,8,Bidirectional A*,0.0063749994296813,1,1.0,0,True
+maze,maze512-2-0.map,8,Theta*,0.0100409997685346,2,1.0,0,True
+maze,maze512-2-0.map,8,Weighted A* (w=1),0.0036250003176974,2,1.0,0,True
+maze,maze512-2-0.map,8,Weighted A* (w=1.5),0.0036670007830252,2,1.0,0,True
+maze,maze512-2-0.map,8,Weighted A* (w=2),0.0030419996619457,2,1.0,0,True
+maze,maze512-2-0.map,8,Weighted A* (w=3),0.0029580005502793,2,1.0,0,True
+maze,maze512-2-0.map,9,A*,0.0062919989431975,2,1.0,0,True
+maze,maze512-2-0.map,9,Dijkstra,0.0060000002122251,3,1.0,0,True
+maze,maze512-2-0.map,9,Bidirectional A*,0.0075419993663672,1,1.0,0,True
+maze,maze512-2-0.map,9,Theta*,0.0125419992400566,2,1.0,0,True
+maze,maze512-2-0.map,9,Weighted A* (w=1),0.0042920000851154,2,1.0,0,True
+maze,maze512-2-0.map,9,Weighted A* (w=1.5),0.0042499996197875,2,1.0,0,True
+maze,maze512-2-0.map,9,Weighted A* (w=2),0.0036250003176974,2,1.0,0,True
+maze,maze512-2-0.map,9,Weighted A* (w=3),0.0033340002119075,2,1.0,0,True
+maze,maze512-2-0.map,10,A*,0.0010000003385357,1,0.0,0,True
+maze,maze512-2-0.map,10,Dijkstra,0.0006670015864074,1,0.0,0,True
+maze,maze512-2-0.map,10,Bidirectional A*,0.0005000001692678,0,0.0,0,True
+maze,maze512-2-0.map,10,Theta*,0.0018330010789213,1,0.0,0,True
+maze,maze512-2-0.map,10,Weighted A* (w=1),0.0009169998520519,1,0.0,0,True
+maze,maze512-2-0.map,10,Weighted A* (w=1.5),0.0010000003385357,1,0.0,0,True
+maze,maze512-2-0.map,10,Weighted A* (w=2),0.0007920007192296,1,0.0,0,True
+maze,maze512-2-0.map,10,Weighted A* (w=3),0.0007079997885739,1,0.0,0,True
+maze,maze512-2-0.map,11,A*,0.0290410007437458,14,7.0,3,True
+maze,maze512-2-0.map,11,Dijkstra,0.0641660008113831,36,7.0,3,True
+maze,maze512-2-0.map,11,Bidirectional A*,0.1881250009319046,53,7.0,3,True
+maze,maze512-2-0.map,11,Theta*,0.035458000638755,5,5.0,0,True
+maze,maze512-2-0.map,11,Weighted A* (w=1),0.0276659993687644,14,7.0,3,True
+maze,maze512-2-0.map,11,Weighted A* (w=1.5),0.0182909989234758,8,7.0,3,True
+maze,maze512-2-0.map,11,Weighted A* (w=2),0.0165840010595275,8,7.0,3,True
+maze,maze512-2-0.map,11,Weighted A* (w=3),0.0153750006575137,8,7.0,3,True
+maze,maze512-2-0.map,12,A*,0.0252080008067423,13,7.0,3,True
+maze,maze512-2-0.map,12,Dijkstra,0.0322080013575032,17,7.0,3,True
+maze,maze512-2-0.map,12,Bidirectional A*,0.0922920007724314,28,7.0,3,True
+maze,maze512-2-0.map,12,Theta*,0.0357499993697274,5,5.0,0,True
+maze,maze512-2-0.map,12,Weighted A* (w=1),0.0252079989877529,13,7.0,3,True
+maze,maze512-2-0.map,12,Weighted A* (w=1.5),0.0182910007424652,8,7.0,3,True
+maze,maze512-2-0.map,12,Weighted A* (w=2),0.0166670015460113,8,7.0,3,True
+maze,maze512-2-0.map,12,Weighted A* (w=3),0.0156249989231582,8,7.0,3,True
+maze,maze512-2-0.map,13,A*,0.021542000467889,10,5.0,2,True
+maze,maze512-2-0.map,13,Dijkstra,0.0390420009352965,22,5.0,2,True
+maze,maze512-2-0.map,13,Bidirectional A*,0.0892499992914963,23,5.0,2,True
+maze,maze512-2-0.map,13,Theta*,0.0412499994126847,5,3.8284271247461903,1,True
+maze,maze512-2-0.map,13,Weighted A* (w=1),0.021542000467889,10,5.0,2,True
+maze,maze512-2-0.map,13,Weighted A* (w=1.5),0.0180000006366753,8,5.0,2,True
+maze,maze512-2-0.map,13,Weighted A* (w=2),0.0167079997481778,8,5.0,2,True
+maze,maze512-2-0.map,13,Weighted A* (w=3),0.0164170014613773,8,5.0,2,True
+maze,maze512-2-0.map,14,A*,0.0315830002364236,16,8.0,1,True
+maze,maze512-2-0.map,14,Dijkstra,0.0918750010896474,56,8.0,1,True
+maze,maze512-2-0.map,14,Bidirectional A*,0.2734169993345858,72,8.0,1,True
+maze,maze512-2-0.map,14,Theta*,0.0590839990763925,8,7.0710678118654755,0,True
+maze,maze512-2-0.map,14,Weighted A* (w=1),0.030999999580672,16,8.0,1,True
+maze,maze512-2-0.map,14,Weighted A* (w=1.5),0.0214589999814052,9,8.0,1,True
+maze,maze512-2-0.map,14,Weighted A* (w=2),0.0194589993043337,9,8.0,1,True
+maze,maze512-2-0.map,14,Weighted A* (w=3),0.0179170001501915,9,8.0,1,True
+maze,maze512-2-0.map,15,A*,0.0248329997702967,11,8.0,2,True
+maze,maze512-2-0.map,15,Dijkstra,0.0645000000076834,38,8.0,2,True
+maze,maze512-2-0.map,15,Bidirectional A*,0.2137079991371138,56,8.0,2,True
+maze,maze512-2-0.map,15,Theta*,0.0551659995835507,8,6.60555127546399,2,True
+maze,maze512-2-0.map,15,Weighted A* (w=1),0.0233329992624931,11,8.0,2,True
+maze,maze512-2-0.map,15,Weighted A* (w=1.5),0.0192499992408556,9,8.0,2,True
+maze,maze512-2-0.map,15,Weighted A* (w=2),0.0177919991983799,9,8.0,2,True
+maze,maze512-2-0.map,15,Weighted A* (w=3),0.0175000004674075,9,8.0,2,True
+maze,maze512-2-0.map,16,A*,0.022915999579709,11,7.0,1,True
+maze,maze512-2-0.map,16,Dijkstra,0.0648749992251396,40,7.0,1,True
+maze,maze512-2-0.map,16,Bidirectional A*,0.2355420001549646,60,7.0,1,True
+maze,maze512-2-0.map,16,Theta*,0.0485000000480795,8,5.60555127546399,1,True
+maze,maze512-2-0.map,16,Weighted A* (w=1),0.022666999939247,11,7.0,1,True
+maze,maze512-2-0.map,16,Weighted A* (w=1.5),0.018125001588487,8,7.0,1,True
+maze,maze512-2-0.map,16,Weighted A* (w=2),0.0168340011441614,8,7.0,1,True
+maze,maze512-2-0.map,16,Weighted A* (w=3),0.0160409999807598,8,7.0,1,True
+maze,maze512-2-0.map,17,A*,0.0254579990723868,11,7.0,2,True
+maze,maze512-2-0.map,17,Dijkstra,0.0537079995410749,31,7.0,2,True
+maze,maze512-2-0.map,17,Bidirectional A*,0.1559590000397293,45,7.0,2,True
+maze,maze512-2-0.map,17,Theta*,0.0392090005334466,6,5.650281539872885,1,True
+maze,maze512-2-0.map,17,Weighted A* (w=1),0.0223329989239573,11,7.0,2,True
+maze,maze512-2-0.map,17,Weighted A* (w=1.5),0.017082998965634,8,7.0,2,True
+maze,maze512-2-0.map,17,Weighted A* (w=2),0.0156249989231582,8,7.0,2,True
+maze,maze512-2-0.map,17,Weighted A* (w=3),0.015042000086396,8,7.0,2,True
+maze,maze512-2-0.map,18,A*,0.0110840010165702,5,4.0,0,True
+maze,maze512-2-0.map,18,Dijkstra,0.025374998585903,16,4.0,0,True
+maze,maze512-2-0.map,18,Bidirectional A*,0.0634589996479917,18,4.0,0,True
+maze,maze512-2-0.map,18,Theta*,0.0320420003845356,5,4.0,0,True
+maze,maze512-2-0.map,18,Weighted A* (w=1),0.0108749991341028,5,4.0,0,True
+maze,maze512-2-0.map,18,Weighted A* (w=1.5),0.0107500000012805,5,4.0,0,True
+maze,maze512-2-0.map,18,Weighted A* (w=2),0.0097920001280726,5,4.0,0,True
+maze,maze512-2-0.map,18,Weighted A* (w=3),0.0092499994934769,5,4.0,0,True
+maze,maze512-2-0.map,19,A*,0.0261669993051327,11,6.0,1,True
+maze,maze512-2-0.map,19,Dijkstra,0.0451659998361719,27,6.0,1,True
+maze,maze512-2-0.map,19,Bidirectional A*,0.1787499986676266,45,6.0,1,True
+maze,maze512-2-0.map,19,Theta*,0.0632079991191858,9,5.23606797749979,1,True
+maze,maze512-2-0.map,19,Weighted A* (w=1),0.0259170010394882,11,6.0,1,True
+maze,maze512-2-0.map,19,Weighted A* (w=1.5),0.0260410015471279,11,6.0,1,True
+maze,maze512-2-0.map,19,Weighted A* (w=2),0.0240420013142284,11,6.0,1,True
+maze,maze512-2-0.map,19,Weighted A* (w=3),0.0268750009126961,13,6.0,1,True
+maze,maze512-2-0.map,20,A*,0.0308340004266938,15,8.0,3,True
+maze,maze512-2-0.map,20,Dijkstra,0.0619160000496776,38,8.0,3,True
+maze,maze512-2-0.map,20,Bidirectional A*,0.2374579999013804,67,8.0,3,True
+maze,maze512-2-0.map,20,Theta*,0.054791998991277,8,5.830951894845301,0,True
+maze,maze512-2-0.map,20,Weighted A* (w=1),0.0288330011244397,15,8.0,3,True
+maze,maze512-2-0.map,20,Weighted A* (w=1.5),0.0208750007004709,9,8.0,3,True
+maze,maze512-2-0.map,20,Weighted A* (w=2),0.0192079987755278,9,8.0,3,True
+maze,maze512-2-0.map,20,Weighted A* (w=3),0.0182500007213093,9,8.0,3,True
+maze,maze512-2-0.map,21,A*,0.037957999666105,16,10.0,2,True
+maze,maze512-2-0.map,21,Dijkstra,0.0882080003066221,52,10.0,2,True
+maze,maze512-2-0.map,21,Bidirectional A*,0.3400829991733189,85,10.0,2,True
+maze,maze512-2-0.map,21,Theta*,0.0857499999256106,11,8.60555127546399,2,True
+maze,maze512-2-0.map,21,Weighted A* (w=1),0.037042000258225,16,10.0,2,True
+maze,maze512-2-0.map,21,Weighted A* (w=1.5),0.033499998608022,14,10.0,2,True
+maze,maze512-2-0.map,21,Weighted A* (w=2),0.0304170007439097,14,10.0,2,True
+maze,maze512-2-0.map,21,Weighted A* (w=3),0.0292500008072238,14,10.0,2,True
+maze,maze512-2-0.map,22,A*,0.0585000016144476,28,13.0,3,True
+maze,maze512-2-0.map,22,Dijkstra,0.1458750011806842,88,13.0,3,True
+maze,maze512-2-0.map,22,Bidirectional A*,0.7417500000883592,167,13.0,3,True
+maze,maze512-2-0.map,22,Theta*,0.0916669996513519,13,9.481233434718186,0,True
+maze,maze512-2-0.map,22,Weighted A* (w=1),0.0579169991397066,28,13.0,3,True
+maze,maze512-2-0.map,22,Weighted A* (w=1.5),0.0412500012316741,17,13.0,3,True
+maze,maze512-2-0.map,22,Weighted A* (w=2),0.0384169998142169,17,13.0,3,True
+maze,maze512-2-0.map,22,Weighted A* (w=3),0.036583000110113,17,13.0,3,True
+maze,maze512-2-0.map,23,A*,0.0417079991166247,21,10.0,3,True
+maze,maze512-2-0.map,23,Dijkstra,0.0632079991191858,38,10.0,3,True
+maze,maze512-2-0.map,23,Bidirectional A*,0.2821660000336123,74,10.0,4,True
+maze,maze512-2-0.map,23,Theta*,0.1008750004984904,16,7.23606797749979,1,True
+maze,maze512-2-0.map,23,Weighted A* (w=1),0.0407080005970783,21,10.0,3,True
+maze,maze512-2-0.map,23,Weighted A* (w=1.5),0.0324169996019918,15,10.0,3,True
+maze,maze512-2-0.map,23,Weighted A* (w=2),0.0287920011032838,14,10.0,3,True
+maze,maze512-2-0.map,23,Weighted A* (w=3),0.0267499999608844,13,10.0,3,True
+maze,maze512-2-0.map,24,A*,0.0436250011262018,23,11.0,4,True
+maze,maze512-2-0.map,24,Dijkstra,0.0879580002219881,55,11.0,4,True
+maze,maze512-2-0.map,24,Bidirectional A*,0.2699999986361945,81,11.0,4,True
+maze,maze512-2-0.map,24,Theta*,0.0880419993336545,16,8.07768723046357,1,True
+maze,maze512-2-0.map,24,Weighted A* (w=1),0.0436659993283683,23,11.0,4,True
+maze,maze512-2-0.map,24,Weighted A* (w=1.5),0.0354170006175991,17,11.0,4,True
+maze,maze512-2-0.map,24,Weighted A* (w=2),0.0337920009769732,17,11.0,4,True
+maze,maze512-2-0.map,24,Weighted A* (w=3),0.0308329999825218,16,11.0,4,True
+maze,maze512-2-0.map,25,A*,0.0472499996249098,23,12.0,3,True
+maze,maze512-2-0.map,25,Dijkstra,0.1234999999724095,74,12.0,3,True
+maze,maze512-2-0.map,25,Bidirectional A*,0.4921250001643784,122,12.0,3,True
+maze,maze512-2-0.map,25,Theta*,0.1007920000120066,16,9.414213562373096,2,True
+maze,maze512-2-0.map,25,Weighted A* (w=1),0.0459999992017401,23,12.0,3,True
+maze,maze512-2-0.map,25,Weighted A* (w=1.5),0.0390000004699686,18,12.0,3,True
+maze,maze512-2-0.map,25,Weighted A* (w=2),0.0325840010191313,16,12.0,3,True
+maze,maze512-2-0.map,25,Weighted A* (w=3),0.0301660002151038,15,12.0,3,True
+maze,maze512-2-0.map,26,A*,0.0530830002389848,28,12.0,3,True
+maze,maze512-2-0.map,26,Dijkstra,0.1152090007963124,68,12.0,3,True
+maze,maze512-2-0.map,26,Bidirectional A*,0.3436669994698604,99,12.0,3,True
+maze,maze512-2-0.map,26,Theta*,0.0799589997768634,12,8.82842712474619,1,True
+maze,maze512-2-0.map,26,Weighted A* (w=1),0.052999999752501,28,12.0,3,True
+maze,maze512-2-0.map,26,Weighted A* (w=1.5),0.032333999115508,13,12.0,3,True
+maze,maze512-2-0.map,26,Weighted A* (w=2),0.0274579997494583,13,12.0,3,True
+maze,maze512-2-0.map,26,Weighted A* (w=3),0.026291998437955,13,12.0,3,True
+maze,maze512-2-0.map,27,A*,0.0587079994147643,30,11.0,4,True
+maze,maze512-2-0.map,27,Dijkstra,0.0775419994170079,48,11.0,2,True
+maze,maze512-2-0.map,27,Bidirectional A*,0.1844580001488793,59,11.0,5,True
+maze,maze512-2-0.map,27,Theta*,0.1279580010304926,22,8.365746312736945,1,True
+maze,maze512-2-0.map,27,Weighted A* (w=1),0.0573750003241002,30,11.0,4,True
+maze,maze512-2-0.map,27,Weighted A* (w=1.5),0.0486249991809017,25,11.0,4,True
+maze,maze512-2-0.map,27,Weighted A* (w=2),0.044458000047598,24,11.0,4,True
+maze,maze512-2-0.map,27,Weighted A* (w=3),0.0427499999204883,23,11.0,4,True
+maze,maze512-2-0.map,28,A*,0.0359169989678775,17,10.0,2,True
+maze,maze512-2-0.map,28,Dijkstra,0.068499999542837,42,10.0,2,True
+maze,maze512-2-0.map,28,Bidirectional A*,0.0950419998844154,33,10.0,2,True
+maze,maze512-2-0.map,28,Theta*,0.1012910015560919,16,8.82842712474619,3,True
+maze,maze512-2-0.map,28,Weighted A* (w=1),0.0352500010194489,17,10.0,2,True
+maze,maze512-2-0.map,28,Weighted A* (w=1.5),0.0349590009136591,17,10.0,2,True
+maze,maze512-2-0.map,28,Weighted A* (w=2),0.0332920008077053,17,10.0,2,True
+maze,maze512-2-0.map,28,Weighted A* (w=3),0.0322079995385138,17,10.0,2,True
+maze,maze512-2-0.map,29,A*,0.0488749992655357,25,11.0,3,True
+maze,maze512-2-0.map,29,Dijkstra,0.0755420005589257,46,11.0,3,True
+maze,maze512-2-0.map,29,Bidirectional A*,0.2711249999265419,81,11.0,3,True
+maze,maze512-2-0.map,29,Theta*,0.1239169996551936,21,8.30056307974577,2,True
+maze,maze512-2-0.map,29,Weighted A* (w=1),0.0475830001960275,25,11.0,3,True
+maze,maze512-2-0.map,29,Weighted A* (w=1.5),0.0424169993493706,20,11.0,3,True
+maze,maze512-2-0.map,29,Weighted A* (w=2),0.0353329996869433,17,11.0,3,True
+maze,maze512-2-0.map,29,Weighted A* (w=3),0.0341249997291015,17,11.0,3,True
+maze,maze512-2-0.map,30,A*,0.0259589996858267,11,9.0,1,True
+maze,maze512-2-0.map,30,Dijkstra,0.0723329994798405,43,9.0,1,True
+maze,maze512-2-0.map,30,Bidirectional A*,0.5168749994481914,80,9.0,1,True
+maze,maze512-2-0.map,30,Theta*,0.0769999987824121,9,8.414213562373096,1,True
+maze,maze512-2-0.map,30,Weighted A* (w=1),0.0311250005324836,11,9.0,1,True
+maze,maze512-2-0.map,30,Weighted A* (w=1.5),0.0263750007434282,11,9.0,1,True
+maze,maze512-2-0.map,30,Weighted A* (w=2),0.0242090009123785,11,9.0,1,True
+maze,maze512-2-0.map,30,Weighted A* (w=3),0.0221249993046512,11,9.0,1,True
+maze,maze512-2-0.map,31,A*,0.0814580016594845,40,17.0,3,True
+maze,maze512-2-0.map,31,Dijkstra,0.1602499996806727,95,17.0,3,True
+maze,maze512-2-0.map,31,Bidirectional A*,0.6038329993316438,162,17.0,3,True
+maze,maze512-2-0.map,31,Theta*,0.1467080001020804,22,13.06737753561682,0,True
+maze,maze512-2-0.map,31,Weighted A* (w=1),0.075208999987808,40,17.0,3,True
+maze,maze512-2-0.map,31,Weighted A* (w=1.5),0.0418329982494469,18,17.0,3,True
+maze,maze512-2-0.map,31,Weighted A* (w=2),0.0388749995181569,18,17.0,3,True
+maze,maze512-2-0.map,31,Weighted A* (w=3),0.0374589999410091,18,17.0,3,True
+maze,maze512-2-0.map,32,A*,0.1114160004362929,56,17.0,5,True
+maze,maze512-2-0.map,32,Dijkstra,0.1420419994246913,88,17.0,4,True
+maze,maze512-2-0.map,32,Bidirectional A*,0.4347499998402782,129,17.0,5,True
+maze,maze512-2-0.map,32,Theta*,0.2820830013661179,45,13.848191962583272,4,True
+maze,maze512-2-0.map,32,Weighted A* (w=1),0.10712499897636,56,17.0,5,True
+maze,maze512-2-0.map,32,Weighted A* (w=1.5),0.1059170008375076,52,17.0,5,True
+maze,maze512-2-0.map,32,Weighted A* (w=2),0.1105000010284129,53,17.0,5,True
+maze,maze512-2-0.map,32,Weighted A* (w=3),0.1026669997372664,54,17.0,5,True
+maze,maze512-2-0.map,33,A*,0.0657909986330196,32,14.0,4,True
+maze,maze512-2-0.map,33,Dijkstra,0.1677079999353736,98,14.0,4,True
+maze,maze512-2-0.map,33,Bidirectional A*,0.7615840004291385,176,14.0,4,True
+maze,maze512-2-0.map,33,Theta*,0.1750419996824348,28,11.07768723046357,2,True
+maze,maze512-2-0.map,33,Weighted A* (w=1),0.0642920003883773,32,14.0,4,True
+maze,maze512-2-0.map,33,Weighted A* (w=1.5),0.0555839997105067,25,14.0,4,True
+maze,maze512-2-0.map,33,Weighted A* (w=2),0.0519580007676268,25,14.0,4,True
+maze,maze512-2-0.map,33,Weighted A* (w=3),0.0488330006191972,24,14.0,4,True
+maze,maze512-2-0.map,34,A*,0.0837920015328563,44,14.0,2,True
+maze,maze512-2-0.map,34,Dijkstra,0.1544160004414152,94,14.0,2,True
+maze,maze512-2-0.map,34,Bidirectional A*,0.4626669997378485,124,14.0,3,True
+maze,maze512-2-0.map,34,Theta*,0.2455839985486818,42,12.242640687119286,2,True
+maze,maze512-2-0.map,34,Weighted A* (w=1),0.0812500002211891,44,14.0,2,True
+maze,maze512-2-0.map,34,Weighted A* (w=1.5),0.0708749994373647,35,14.0,2,True
+maze,maze512-2-0.map,34,Weighted A* (w=2),0.0629999994998797,32,14.0,2,True
+maze,maze512-2-0.map,34,Weighted A* (w=3),0.0475830001960275,25,14.0,2,True
+maze,maze512-2-0.map,35,A*,0.0596669997321441,29,14.0,3,True
+maze,maze512-2-0.map,35,Dijkstra,0.1369580004393356,81,14.0,3,True
+maze,maze512-2-0.map,35,Bidirectional A*,0.4248749992257217,116,14.0,3,True
+maze,maze512-2-0.map,35,Theta*,0.1295420006499625,19,11.06701987234509,2,True
+maze,maze512-2-0.map,35,Weighted A* (w=1),0.061999999161344,29,14.0,3,True
+maze,maze512-2-0.map,35,Weighted A* (w=1.5),0.0348749999830033,15,14.0,3,True
+maze,maze512-2-0.map,35,Weighted A* (w=2),0.0322089999826857,15,14.0,3,True
+maze,maze512-2-0.map,35,Weighted A* (w=3),0.0311250005324836,15,14.0,3,True
+maze,maze512-2-0.map,36,A*,0.0850839987833751,44,17.0,3,True
+maze,maze512-2-0.map,36,Dijkstra,0.2024999994318932,120,17.0,3,True
+maze,maze512-2-0.map,36,Bidirectional A*,0.70366600084526,194,17.0,3,True
+maze,maze512-2-0.map,36,Theta*,0.1810839985409984,28,13.383325610043988,0,True
+maze,maze512-2-0.map,36,Weighted A* (w=1),0.0840840002638287,44,17.0,3,True
+maze,maze512-2-0.map,36,Weighted A* (w=1.5),0.0496249995194375,22,17.0,3,True
+maze,maze512-2-0.map,36,Weighted A* (w=2),0.0468329999421257,22,17.0,3,True
+maze,maze512-2-0.map,36,Weighted A* (w=3),0.0448339997092261,22,17.0,3,True
+maze,maze512-2-0.map,37,A*,0.0751250008761417,40,17.0,5,True
+maze,maze512-2-0.map,37,Dijkstra,0.0835840000945609,51,17.0,5,True
+maze,maze512-2-0.map,37,Bidirectional A*,0.4214170003251638,131,17.0,5,True
+maze,maze512-2-0.map,37,Theta*,0.1444999998057028,25,12.549823185463149,1,True
+maze,maze512-2-0.map,37,Weighted A* (w=1),0.0722079985280288,40,17.0,5,True
+maze,maze512-2-0.map,37,Weighted A* (w=1.5),0.0498749996040714,25,17.0,5,True
+maze,maze512-2-0.map,37,Weighted A* (w=2),0.0474160005978774,25,17.0,5,True
+maze,maze512-2-0.map,37,Weighted A* (w=3),0.0429169995186384,23,17.0,5,True
+maze,maze512-2-0.map,38,A*,0.073625000368338,38,17.0,6,True
+maze,maze512-2-0.map,38,Dijkstra,0.1234999999724095,74,17.0,6,True
+maze,maze512-2-0.map,38,Bidirectional A*,0.8337500003108289,195,17.0,6,True
+maze,maze512-2-0.map,38,Theta*,0.1438750005036126,23,12.609448188596147,2,True
+maze,maze512-2-0.map,38,Weighted A* (w=1),0.072709000960458,38,17.0,6,True
+maze,maze512-2-0.map,38,Weighted A* (w=1.5),0.0564169986319029,28,17.0,6,True
+maze,maze512-2-0.map,38,Weighted A* (w=2),0.0495829990541096,25,17.0,6,True
+maze,maze512-2-0.map,38,Weighted A* (w=3),0.0468750004074536,24,17.0,6,True
+maze,maze512-2-0.map,39,A*,0.0660419991618255,34,15.0,3,True
+maze,maze512-2-0.map,39,Dijkstra,0.1375829997414257,84,15.0,4,True
+maze,maze512-2-0.map,39,Bidirectional A*,0.3379580011824146,97,15.0,4,True
+maze,maze512-2-0.map,39,Theta*,0.1627080000616843,27,11.33420817654564,1,True
+maze,maze512-2-0.map,39,Weighted A* (w=1),0.0631660004728473,34,15.0,3,True
+maze,maze512-2-0.map,39,Weighted A* (w=1.5),0.0495409985887818,25,15.0,3,True
+maze,maze512-2-0.map,39,Weighted A* (w=2),0.0467080008093034,25,15.0,3,True
+maze,maze512-2-0.map,39,Weighted A* (w=3),0.0399580003431765,21,15.0,3,True
+maze,maze512-2-0.map,40,A*,0.0967079995461972,49,15.0,4,True
+maze,maze512-2-0.map,40,Dijkstra,0.1573330009705387,92,15.0,4,True
+maze,maze512-2-0.map,40,Bidirectional A*,0.5495420009538066,135,15.0,5,True
+maze,maze512-2-0.map,40,Theta*,0.253083000643528,42,12.404918347287666,3,True
+maze,maze512-2-0.map,40,Weighted A* (w=1),0.0967500000115251,49,15.0,4,True
+maze,maze512-2-0.map,40,Weighted A* (w=1.5),0.082167000073241,39,15.0,4,True
+maze,maze512-2-0.map,40,Weighted A* (w=2),0.0687499996274709,34,15.0,4,True
+maze,maze512-2-0.map,40,Weighted A* (w=3),0.0667090007482329,34,15.0,4,True
+maze,maze512-2-0.map,41,A*,0.1482499992562225,72,21.0,4,True
+maze,maze512-2-0.map,41,Dijkstra,0.2123330014001112,128,21.0,3,True
+maze,maze512-2-0.map,41,Bidirectional A*,0.8085829995252425,191,21.0,4,True
+maze,maze512-2-0.map,41,Theta*,0.4395839987409999,73,17.822702473776797,2,True
+maze,maze512-2-0.map,41,Weighted A* (w=1),0.1390409997839015,72,21.0,4,True
+maze,maze512-2-0.map,41,Weighted A* (w=1.5),0.1426670005457708,67,21.0,4,True
+maze,maze512-2-0.map,41,Weighted A* (w=2),0.1532080004835734,77,21.0,4,True
+maze,maze512-2-0.map,41,Weighted A* (w=3),0.162333000844228,84,21.0,4,True
+maze,maze512-2-0.map,42,A*,0.1412909987266175,74,21.0,6,True
+maze,maze512-2-0.map,42,Dijkstra,0.2232919996458804,136,21.0,6,True
+maze,maze512-2-0.map,42,Bidirectional A*,0.5415420000645099,168,21.0,6,True
+maze,maze512-2-0.map,42,Theta*,0.3403330010769423,62,15.892922226992171,3,True
+maze,maze512-2-0.map,42,Weighted A* (w=1),0.1335410015599336,74,21.0,6,True
+maze,maze512-2-0.map,42,Weighted A* (w=1.5),0.0878340015333378,46,21.0,6,True
+maze,maze512-2-0.map,42,Weighted A* (w=2),0.0815829989733174,44,21.0,6,True
+maze,maze512-2-0.map,42,Weighted A* (w=3),0.0748339989513624,41,21.0,6,True
+maze,maze512-2-0.map,43,A*,0.0774580003053415,42,21.0,3,True
+maze,maze512-2-0.map,43,Dijkstra,0.176708001163206,110,21.0,3,True
+maze,maze512-2-0.map,43,Bidirectional A*,0.8445420007774374,247,21.0,3,True
+maze,maze512-2-0.map,43,Theta*,0.1651659986237064,30,17.023401296854782,0,True
+maze,maze512-2-0.map,43,Weighted A* (w=1),0.0742079992051003,42,21.0,3,True
+maze,maze512-2-0.map,43,Weighted A* (w=1.5),0.0487500001327134,22,21.0,3,True
+maze,maze512-2-0.map,43,Weighted A* (w=2),0.0462080006400356,22,21.0,3,True
+maze,maze512-2-0.map,43,Weighted A* (w=3),0.0447500005975598,22,21.0,3,True
+maze,maze512-2-0.map,44,A*,0.0857499999256106,41,18.0,2,True
+maze,maze512-2-0.map,44,Dijkstra,0.1643340001464821,98,18.0,2,True
+maze,maze512-2-0.map,44,Bidirectional A*,1.0788749987113988,234,18.0,2,True
+maze,maze512-2-0.map,44,Theta*,0.1446249989385251,21,15.298025825256705,1,True
+maze,maze512-2-0.map,44,Weighted A* (w=1),0.0829999989946372,41,18.0,2,True
+maze,maze512-2-0.map,44,Weighted A* (w=1.5),0.0449580002168659,19,18.0,2,True
+maze,maze512-2-0.map,44,Weighted A* (w=2),0.0422079992858925,19,18.0,2,True
+maze,maze512-2-0.map,44,Weighted A* (w=3),0.0399159998778486,19,18.0,2,True
+maze,maze512-2-0.map,45,A*,0.1079169996955897,60,21.0,3,True
+maze,maze512-2-0.map,45,Dijkstra,0.2107499985868344,130,21.0,3,True
+maze,maze512-2-0.map,45,Bidirectional A*,0.7034589998511365,205,21.0,3,True
+maze,maze512-2-0.map,45,Theta*,0.2511659986339509,43,17.023401296854782,0,True
+maze,maze512-2-0.map,45,Weighted A* (w=1),0.1051670005836058,60,21.0,3,True
+maze,maze512-2-0.map,45,Weighted A* (w=1.5),0.0592079995840322,28,21.0,3,True
+maze,maze512-2-0.map,45,Weighted A* (w=2),0.0562500008527422,28,21.0,3,True
+maze,maze512-2-0.map,45,Weighted A* (w=3),0.0547499985259491,28,21.0,3,True
+maze,maze512-2-0.map,46,A*,0.0566250000701984,27,18.0,2,True
+maze,maze512-2-0.map,46,Dijkstra,0.1741659998515388,97,18.0,2,True
+maze,maze512-2-0.map,46,Bidirectional A*,1.0473750007804483,227,18.0,2,True
+maze,maze512-2-0.map,46,Theta*,0.1722910001262789,24,15.738768882709854,1,True
+maze,maze512-2-0.map,46,Weighted A* (w=1),0.0555000005988404,27,18.0,2,True
+maze,maze512-2-0.map,46,Weighted A* (w=1.5),0.0444170000264421,19,18.0,2,True
+maze,maze512-2-0.map,46,Weighted A* (w=2),0.0419170009990921,19,18.0,2,True
+maze,maze512-2-0.map,46,Weighted A* (w=3),0.0406670005759224,19,18.0,2,True
+maze,maze512-2-0.map,47,A*,0.0457909991382621,19,18.0,0,True
+maze,maze512-2-0.map,47,Dijkstra,0.2139579992217477,125,18.0,0,True
+maze,maze512-2-0.map,47,Bidirectional A*,0.9845829990808852,208,18.0,0,True
+maze,maze512-2-0.map,47,Theta*,0.2194999997300328,19,18.0,0,True
+maze,maze512-2-0.map,47,Weighted A* (w=1),0.0427079994551604,19,18.0,0,True
+maze,maze512-2-0.map,47,Weighted A* (w=1.5),0.044207999962964,19,18.0,0,True
+maze,maze512-2-0.map,47,Weighted A* (w=2),0.041709001379786,19,18.0,0,True
+maze,maze512-2-0.map,47,Weighted A* (w=3),0.0407080005970783,19,18.0,0,True
+maze,maze512-2-0.map,48,A*,0.0893329997779801,46,21.0,5,True
+maze,maze512-2-0.map,48,Dijkstra,0.1757499994710087,108,21.0,4,True
+maze,maze512-2-0.map,48,Bidirectional A*,0.4690419991675298,148,21.0,5,True
+maze,maze512-2-0.map,48,Theta*,0.2718329997151159,46,17.242640687119284,2,True
+maze,maze512-2-0.map,48,Weighted A* (w=1),0.0862500000948784,46,21.0,5,True
+maze,maze512-2-0.map,48,Weighted A* (w=1.5),0.0820000004750909,41,21.0,5,True
+maze,maze512-2-0.map,48,Weighted A* (w=2),0.0739170009182998,38,21.0,5,True
+maze,maze512-2-0.map,48,Weighted A* (w=3),0.070541998866247,38,21.0,5,True
+maze,maze512-2-0.map,49,A*,0.1284999998460989,67,21.0,5,True
+maze,maze512-2-0.map,49,Dijkstra,0.2087089997075963,127,21.0,5,True
+maze,maze512-2-0.map,49,Bidirectional A*,0.6647919999522856,194,21.0,7,True
+maze,maze512-2-0.map,49,Theta*,0.2652080002008006,46,16.49847350245616,4,True
+maze,maze512-2-0.map,49,Weighted A* (w=1),0.1237920005223713,67,21.0,5,True
+maze,maze512-2-0.map,49,Weighted A* (w=1.5),0.1085420008166693,56,21.0,5,True
+maze,maze512-2-0.map,49,Weighted A* (w=2),0.1070830003300216,58,21.0,5,True
+maze,maze512-2-0.map,49,Weighted A* (w=3),0.1079579997167456,59,21.0,5,True
+maze,maze512-2-0.map,50,A*,0.1055840002663899,51,19.0,3,True
+maze,maze512-2-0.map,50,Dijkstra,0.1618749993212986,95,19.0,3,True
+maze,maze512-2-0.map,50,Bidirectional A*,0.810583000202314,185,19.0,5,True
+maze,maze512-2-0.map,50,Theta*,0.2964169998449506,49,16.11878435142987,2,True
+maze,maze512-2-0.map,50,Weighted A* (w=1),0.0995409991446649,51,19.0,3,True
+maze,maze512-2-0.map,50,Weighted A* (w=1.5),0.0920409984246362,44,19.0,3,True
+maze,maze512-2-0.map,50,Weighted A* (w=2),0.097457999800099,46,19.0,3,True
+maze,maze512-2-0.map,50,Weighted A* (w=3),0.0953750004555331,49,19.0,3,True
+random,random512-10-0.map,1,A*,0.0262920002569444,6,3.0,1,True
+random,random512-10-0.map,1,Dijkstra,0.0310420000459998,16,3.0,1,True
+random,random512-10-0.map,1,Bidirectional A*,0.0632089995633577,14,3.0,1,True
+random,random512-10-0.map,1,Theta*,0.0268340008915402,3,2.23606797749979,0,True
+random,random512-10-0.map,1,Weighted A* (w=1),0.0143750003189779,6,3.0,1,True
+random,random512-10-0.map,1,Weighted A* (w=1.5),0.0102909998531686,4,3.0,1,True
+random,random512-10-0.map,1,Weighted A* (w=2),0.0080419995356351,4,3.0,1,True
+random,random512-10-0.map,1,Weighted A* (w=3),0.0077500008046627,4,3.0,1,True
+random,random512-10-0.map,2,A*,0.0012500004231696,1,0.0,0,True
+random,random512-10-0.map,2,Dijkstra,0.00091599940788,1,0.0,0,True
+random,random512-10-0.map,2,Bidirectional A*,0.0005000001692678,0,0.0,0,True
+random,random512-10-0.map,2,Theta*,0.0023330012481892,1,0.0,0,True
+random,random512-10-0.map,2,Weighted A* (w=1),0.0009169998520519,1,0.0,0,True
+random,random512-10-0.map,2,Weighted A* (w=1.5),0.0010000003385357,1,0.0,0,True
+random,random512-10-0.map,2,Weighted A* (w=2),0.0008330007403856,1,0.0,0,True
+random,random512-10-0.map,2,Weighted A* (w=3),0.0007079997885739,1,0.0,0,True
+random,random512-10-0.map,3,A*,0.0095830000645946,4,3.0,1,True
+random,random512-10-0.map,3,Dijkstra,0.0285829992208164,15,3.0,1,True
+random,random512-10-0.map,3,Bidirectional A*,0.0475840006401995,11,3.0,1,True
+random,random512-10-0.map,3,Theta*,0.0221249993046512,3,2.414213562373095,1,True
+random,random512-10-0.map,3,Weighted A* (w=1),0.0082500009739305,4,3.0,1,True
+random,random512-10-0.map,3,Weighted A* (w=1.5),0.0080000008892966,4,3.0,1,True
+random,random512-10-0.map,3,Weighted A* (w=2),0.0068749995989492,4,3.0,1,True
+random,random512-10-0.map,3,Weighted A* (w=3),0.0065829990489874,4,3.0,1,True
+random,random512-10-0.map,4,A*,0.0214579995372332,9,4.0,1,True
+random,random512-10-0.map,4,Dijkstra,0.0485840009787352,28,4.0,1,True
+random,random512-10-0.map,4,Bidirectional A*,0.1503749990661163,32,4.0,1,True
+random,random512-10-0.map,4,Theta*,0.0244169987126952,3,2.8284271247461903,0,True
+random,random512-10-0.map,4,Weighted A* (w=1),0.0201250004465691,9,4.0,1,True
+random,random512-10-0.map,4,Weighted A* (w=1.5),0.012292000974412,5,4.0,1,True
+random,random512-10-0.map,4,Weighted A* (w=2),0.0114159993245266,5,4.0,1,True
+random,random512-10-0.map,4,Weighted A* (w=3),0.0106250008684583,5,4.0,1,True
+random,random512-10-0.map,5,A*,0.0012080017768312,1,0.0,0,True
+random,random512-10-0.map,5,Dijkstra,0.0007090002327458,1,0.0,0,True
+random,random512-10-0.map,5,Bidirectional A*,0.000416999682784,0,0.0,0,True
+random,random512-10-0.map,5,Theta*,0.0019580002117436,1,0.0,0,True
+random,random512-10-0.map,5,Weighted A* (w=1),0.0010000003385357,1,0.0,0,True
+random,random512-10-0.map,5,Weighted A* (w=1.5),0.0009590003173798,1,0.0,0,True
+random,random512-10-0.map,5,Weighted A* (w=2),0.0007910002750577,1,0.0,0,True
+random,random512-10-0.map,5,Weighted A* (w=3),0.0007499984349124,1,0.0,0,True
+random,random512-10-0.map,6,A*,0.0197499994101235,8,4.0,1,True
+random,random512-10-0.map,6,Dijkstra,0.0505409989273175,26,4.0,1,True
+random,random512-10-0.map,6,Bidirectional A*,0.127790999613353,28,4.0,1,True
+random,random512-10-0.map,6,Theta*,0.0337500005116453,4,3.1622776601683795,0,True
+random,random512-10-0.map,6,Weighted A* (w=1),0.0189589991350658,8,4.0,1,True
+random,random512-10-0.map,6,Weighted A* (w=1.5),0.0126249997265404,5,4.0,1,True
+random,random512-10-0.map,6,Weighted A* (w=2),0.0112500001705484,5,4.0,1,True
+random,random512-10-0.map,6,Weighted A* (w=3),0.0108329986687749,5,4.0,1,True
+random,random512-10-0.map,7,A*,0.001124999471358,1,0.0,0,True
+random,random512-10-0.map,7,Dijkstra,0.0007920007192296,1,0.0,0,True
+random,random512-10-0.map,7,Bidirectional A*,0.00045799970394,0,0.0,0,True
+random,random512-10-0.map,7,Theta*,0.0015419991541421,1,0.0,0,True
+random,random512-10-0.map,7,Weighted A* (w=1),0.000874999386724,1,0.0,0,True
+random,random512-10-0.map,7,Weighted A* (w=1.5),0.0009579998732078,1,0.0,0,True
+random,random512-10-0.map,7,Weighted A* (w=2),0.0007500002539018,1,0.0,0,True
+random,random512-10-0.map,7,Weighted A* (w=3),0.0007910002750577,1,0.0,0,True
+random,random512-10-0.map,8,A*,0.0157920003402978,7,4.0,2,True
+random,random512-10-0.map,8,Dijkstra,0.0397919993702089,21,4.0,2,True
+random,random512-10-0.map,8,Bidirectional A*,0.107374999060994,26,4.0,2,True
+random,random512-10-0.map,8,Theta*,0.0302089993056142,4,3.1622776601683795,0,True
+random,random512-10-0.map,8,Weighted A* (w=1),0.0158330003614537,7,4.0,2,True
+random,random512-10-0.map,8,Weighted A* (w=1.5),0.012083000910934,5,4.0,2,True
+random,random512-10-0.map,8,Weighted A* (w=2),0.0104999999166466,5,4.0,2,True
+random,random512-10-0.map,8,Weighted A* (w=3),0.0100830002338625,5,4.0,2,True
+random,random512-10-0.map,9,A*,0.0202920000447193,7,4.0,2,True
+random,random512-10-0.map,9,Dijkstra,0.0578339986532228,31,4.0,2,True
+random,random512-10-0.map,9,Bidirectional A*,0.1215410011354833,26,4.0,2,True
+random,random512-10-0.map,9,Theta*,0.0343749998137354,4,3.1622776601683795,0,True
+random,random512-10-0.map,9,Weighted A* (w=1),0.0167920006788335,7,4.0,2,True
+random,random512-10-0.map,9,Weighted A* (w=1.5),0.012791000699508,5,4.0,2,True
+random,random512-10-0.map,9,Weighted A* (w=2),0.0114579997898545,5,4.0,2,True
+random,random512-10-0.map,9,Weighted A* (w=3),0.0104169994301628,5,4.0,2,True
+random,random512-10-0.map,10,A*,0.0195840002561453,8,4.0,1,True
+random,random512-10-0.map,10,Dijkstra,0.0505829993926454,27,4.0,1,True
+random,random512-10-0.map,10,Bidirectional A*,0.1153749999502906,27,4.0,1,True
+random,random512-10-0.map,10,Theta*,0.0230419991567032,3,2.8284271247461903,0,True
+random,random512-10-0.map,10,Weighted A* (w=1),0.0177920010173693,8,4.0,1,True
+random,random512-10-0.map,10,Weighted A* (w=1.5),0.0121670000226004,5,4.0,1,True
+random,random512-10-0.map,10,Weighted A* (w=2),0.0109169995994307,5,4.0,1,True
+random,random512-10-0.map,10,Weighted A* (w=3),0.0104579994513187,5,4.0,1,True
+random,random512-10-0.map,11,A*,0.0519170007464708,25,9.0,4,True
+random,random512-10-0.map,11,Dijkstra,0.2087500015477417,115,9.0,4,True
+random,random512-10-0.map,11,Bidirectional A*,1.168792001408292,186,9.0,4,True
+random,random512-10-0.map,11,Theta*,0.0552500005142064,6,6.4031242374328485,0,True
+random,random512-10-0.map,11,Weighted A* (w=1),0.0504580002598231,25,9.0,4,True
+random,random512-10-0.map,11,Weighted A* (w=1.5),0.0275420006801141,12,9.0,4,True
+random,random512-10-0.map,11,Weighted A* (w=2),0.0258330001088324,12,9.0,4,True
+random,random512-10-0.map,11,Weighted A* (w=3),0.0247499992838129,12,9.0,4,True
+random,random512-10-0.map,12,A*,0.0320829985867021,13,7.0,1,True
+random,random512-10-0.map,12,Dijkstra,0.1302910004596924,71,7.0,1,True
+random,random512-10-0.map,12,Bidirectional A*,0.5780839983344777,100,7.0,1,True
+random,random512-10-0.map,12,Theta*,0.0680829998600529,7,6.082762530298219,0,True
+random,random512-10-0.map,12,Weighted A* (w=1),0.0308750004478497,13,7.0,1,True
+random,random512-10-0.map,12,Weighted A* (w=1.5),0.0211250007851049,8,7.0,1,True
+random,random512-10-0.map,12,Weighted A* (w=2),0.0190840000868774,8,7.0,1,True
+random,random512-10-0.map,12,Weighted A* (w=3),0.0179580001713475,8,7.0,1,True
+random,random512-10-0.map,13,A*,0.0526250005350448,24,8.0,1,True
+random,random512-10-0.map,13,Dijkstra,0.2301250005984911,130,8.0,1,True
+random,random512-10-0.map,13,Bidirectional A*,0.96174999998766,157,8.0,1,True
+random,random512-10-0.map,13,Theta*,0.0981250013865064,12,6.0,1,True
+random,random512-10-0.map,13,Weighted A* (w=1),0.0516670006618369,24,8.0,1,True
+random,random512-10-0.map,13,Weighted A* (w=1.5),0.0235000006796326,9,8.0,1,True
+random,random512-10-0.map,13,Weighted A* (w=2),0.0213340008485829,9,8.0,1,True
+random,random512-10-0.map,13,Weighted A* (w=3),0.020625000615837,9,8.0,1,True
+random,random512-10-0.map,14,A*,0.0269580013991799,12,6.0,1,True
+random,random512-10-0.map,14,Dijkstra,0.1202080002258298,69,6.0,1,True
+random,random512-10-0.map,14,Bidirectional A*,0.3930410002794815,75,6.0,1,True
+random,random512-10-0.map,14,Theta*,0.0546669998584548,6,5.0990195135927845,0,True
+random,random512-10-0.map,14,Weighted A* (w=1),0.0268750009126961,12,6.0,1,True
+random,random512-10-0.map,14,Weighted A* (w=1.5),0.0194590011233231,7,6.0,1,True
+random,random512-10-0.map,14,Weighted A* (w=2),0.015707999409642,7,6.0,1,True
+random,random512-10-0.map,14,Weighted A* (w=3),0.0152920001710299,7,6.0,1,True
+random,random512-10-0.map,15,A*,0.0642920003883773,29,9.0,1,True
+random,random512-10-0.map,15,Dijkstra,0.2519999998185085,137,9.0,1,True
+random,random512-10-0.map,15,Bidirectional A*,1.3405839999904856,202,9.0,1,True
+random,random512-10-0.map,15,Theta*,0.0560000007681082,6,6.478708664619075,0,True
+random,random512-10-0.map,15,Weighted A* (w=1),0.0632499995845137,29,9.0,1,True
+random,random512-10-0.map,15,Weighted A* (w=1.5),0.0265409998974064,10,9.0,1,True
+random,random512-10-0.map,15,Weighted A* (w=2),0.024499999199179,10,9.0,1,True
+random,random512-10-0.map,15,Weighted A* (w=3),0.0228329990932252,10,9.0,1,True
+random,random512-10-0.map,16,A*,0.032791998819448,14,8.0,1,True
+random,random512-10-0.map,16,Dijkstra,0.1321250001637963,74,8.0,1,True
+random,random512-10-0.map,16,Bidirectional A*,0.5300840002746554,96,8.0,1,True
+random,random512-10-0.map,16,Theta*,0.1291249991481891,8,7.0710678118654755,0,True
+random,random512-10-0.map,16,Weighted A* (w=1),0.0318750007863855,14,8.0,1,True
+random,random512-10-0.map,16,Weighted A* (w=1.5),0.0221659993258072,9,8.0,1,True
+random,random512-10-0.map,16,Weighted A* (w=2),0.0258750005741603,9,8.0,1,True
+random,random512-10-0.map,16,Weighted A* (w=3),0.0194999993254896,9,8.0,1,True
+random,random512-10-0.map,17,A*,0.0432919987360946,20,8.0,3,True
+random,random512-10-0.map,17,Dijkstra,0.1955829993676161,104,8.0,3,True
+random,random512-10-0.map,17,Bidirectional A*,0.8695420001458842,151,8.0,3,True
+random,random512-10-0.map,17,Theta*,0.0553749996470287,6,5.830951894845301,0,True
+random,random512-10-0.map,17,Weighted A* (w=1),0.0418750005337642,20,8.0,3,True
+random,random512-10-0.map,17,Weighted A* (w=1.5),0.0218340010178508,9,8.0,3,True
+random,random512-10-0.map,17,Weighted A* (w=2),0.0193329997273394,9,8.0,3,True
+random,random512-10-0.map,17,Weighted A* (w=3),0.0185419994522817,9,8.0,3,True
+random,random512-10-0.map,18,A*,0.0422499997512204,19,8.0,2,True
+random,random512-10-0.map,18,Dijkstra,0.1812919999792939,101,8.0,2,True
+random,random512-10-0.map,18,Bidirectional A*,0.8948750000854488,144,8.0,2,True
+random,random512-10-0.map,18,Theta*,0.0777080003899755,10,6.60555127546399,1,True
+random,random512-10-0.map,18,Weighted A* (w=1),0.0402920013584662,19,8.0,2,True
+random,random512-10-0.map,18,Weighted A* (w=1.5),0.0242500009335344,10,8.0,2,True
+random,random512-10-0.map,18,Weighted A* (w=2),0.0222920007217908,10,8.0,2,True
+random,random512-10-0.map,18,Weighted A* (w=3),0.0209579993679653,10,8.0,2,True
+random,random512-10-0.map,19,A*,0.0456249999842839,21,9.0,2,True
+random,random512-10-0.map,19,Dijkstra,0.2363750008953502,128,9.0,2,True
+random,random512-10-0.map,19,Bidirectional A*,1.3896670006943168,196,9.0,2,True
+random,random512-10-0.map,19,Theta*,0.0579589996050344,6,6.4031242374328485,0,True
+random,random512-10-0.map,19,Weighted A* (w=1),0.0445000005129259,21,9.0,2,True
+random,random512-10-0.map,19,Weighted A* (w=1.5),0.0247500011028023,10,9.0,2,True
+random,random512-10-0.map,19,Weighted A* (w=2),0.0230420009756926,10,9.0,2,True
+random,random512-10-0.map,19,Weighted A* (w=3),0.0222500002564629,10,9.0,2,True
+random,random512-10-0.map,20,A*,0.0258749987551709,10,5.0,1,True
+random,random512-10-0.map,20,Dijkstra,0.0996670005406485,55,5.0,1,True
+random,random512-10-0.map,20,Bidirectional A*,0.2484169999661389,49,5.0,1,True
+random,random512-10-0.map,20,Theta*,0.0448330010840436,5,4.123105625617661,0,True
+random,random512-10-0.map,20,Weighted A* (w=1),0.0237499989452771,10,5.0,1,True
+random,random512-10-0.map,20,Weighted A* (w=1.5),0.0154579993250081,6,5.0,1,True
+random,random512-10-0.map,20,Weighted A* (w=2),0.0138750001497101,6,5.0,1,True
+random,random512-10-0.map,20,Weighted A* (w=3),0.0130839998746523,6,5.0,1,True
+random,random512-10-0.map,21,A*,0.0258330001088324,10,9.0,0,True
+random,random512-10-0.map,21,Dijkstra,0.2536669999244623,144,9.0,0,True
+random,random512-10-0.map,21,Bidirectional A*,1.2217909988976317,170,9.0,0,True
+random,random512-10-0.map,21,Theta*,0.1052500010700896,10,9.0,0,True
+random,random512-10-0.map,21,Weighted A* (w=1),0.0253750004048924,10,9.0,0,True
+random,random512-10-0.map,21,Weighted A* (w=1.5),0.0264999998762505,10,9.0,0,True
+random,random512-10-0.map,21,Weighted A* (w=2),0.0247499992838129,10,9.0,0,True
+random,random512-10-0.map,21,Weighted A* (w=3),0.0230000005103647,10,9.0,0,True
+random,random512-10-0.map,22,A*,0.0581249987590126,26,10.0,3,True
+random,random512-10-0.map,22,Dijkstra,0.3027910006494494,164,10.0,3,True
+random,random512-10-0.map,22,Bidirectional A*,1.772334000634146,245,10.0,3,True
+random,random512-10-0.map,22,Theta*,0.0831249999464489,8,7.615773105863909,0,True
+random,random512-10-0.map,22,Weighted A* (w=1),0.0563749999855645,26,10.0,3,True
+random,random512-10-0.map,22,Weighted A* (w=1.5),0.0273330006166361,11,10.0,3,True
+random,random512-10-0.map,22,Weighted A* (w=2),0.0254999995377147,11,10.0,3,True
+random,random512-10-0.map,22,Weighted A* (w=3),0.0243329996010288,11,10.0,3,True
+random,random512-10-0.map,23,A*,0.0943329996516695,44,13.0,3,True
+random,random512-10-0.map,23,Dijkstra,0.585542000408168,310,13.0,3,True
+random,random512-10-0.map,23,Bidirectional A*,3.930292001314229,456,13.0,3,True
+random,random512-10-0.map,23,Theta*,0.0978330008365446,8,9.219544457292889,0,True
+random,random512-10-0.map,23,Weighted A* (w=1),0.0969590000750031,44,13.0,3,True
+random,random512-10-0.map,23,Weighted A* (w=1.5),0.0377500000467989,14,13.0,3,True
+random,random512-10-0.map,23,Weighted A* (w=2),0.0339590005751233,14,13.0,3,True
+random,random512-10-0.map,23,Weighted A* (w=3),0.0317920002999017,14,13.0,3,True
+random,random512-10-0.map,24,A*,0.0870000003487803,40,12.0,3,True
+random,random512-10-0.map,24,Dijkstra,0.4774579992954386,260,12.0,3,True
+random,random512-10-0.map,24,Bidirectional A*,3.16904200008139,357,12.0,3,True
+random,random512-10-0.map,24,Theta*,0.0934170002437895,8,8.602325267042627,0,True
+random,random512-10-0.map,24,Weighted A* (w=1),0.0882499989529606,40,12.0,3,True
+random,random512-10-0.map,24,Weighted A* (w=1.5),0.0338330009981291,13,12.0,3,True
+random,random512-10-0.map,24,Weighted A* (w=2),0.0308750004478497,13,12.0,3,True
+random,random512-10-0.map,24,Weighted A* (w=3),0.0299170005746418,13,12.0,3,True
+random,random512-10-0.map,25,A*,0.1164580007753102,53,13.0,3,True
+random,random512-10-0.map,25,Dijkstra,0.4966249998687999,282,13.0,3,True
+random,random512-10-0.map,25,Bidirectional A*,3.5071669990429655,442,13.0,3,True
+random,random512-10-0.map,25,Theta*,0.1105829996959073,10,9.433981132056603,0,True
+random,random512-10-0.map,25,Weighted A* (w=1),0.112290999823017,53,13.0,3,True
+random,random512-10-0.map,25,Weighted A* (w=1.5),0.0369579993275692,14,13.0,3,True
+random,random512-10-0.map,25,Weighted A* (w=2),0.0347919994965195,14,13.0,3,True
+random,random512-10-0.map,25,Weighted A* (w=3),0.0326669996866257,14,13.0,3,True
+random,random512-10-0.map,26,A*,0.0707089984643971,33,13.0,3,True
+random,random512-10-0.map,26,Dijkstra,0.4717499996331753,260,13.0,3,True
+random,random512-10-0.map,26,Bidirectional A*,3.6026660000061383,428,13.0,3,True
+random,random512-10-0.map,26,Theta*,0.1307500006078044,16,9.810249675906654,1,True
+random,random512-10-0.map,26,Weighted A* (w=1),0.0682919999235309,33,13.0,3,True
+random,random512-10-0.map,26,Weighted A* (w=1.5),0.036375000490807,15,13.0,3,True
+random,random512-10-0.map,26,Weighted A* (w=2),0.0341670001944294,15,13.0,3,True
+random,random512-10-0.map,26,Weighted A* (w=3),0.0331669998558936,15,13.0,3,True
+random,random512-10-0.map,27,A*,0.0815419989521615,39,13.0,3,True
+random,random512-10-0.map,27,Dijkstra,0.4885420003120089,272,13.0,3,True
+random,random512-10-0.map,27,Bidirectional A*,3.0312920007418143,389,13.0,3,True
+random,random512-10-0.map,27,Theta*,0.0853750007081544,8,9.219544457292889,0,True
+random,random512-10-0.map,27,Weighted A* (w=1),0.0810000001365551,39,13.0,3,True
+random,random512-10-0.map,27,Weighted A* (w=1.5),0.035458000638755,14,13.0,3,True
+random,random512-10-0.map,27,Weighted A* (w=2),0.0362920000043232,14,13.0,3,True
+random,random512-10-0.map,27,Weighted A* (w=3),0.0324159991578199,14,13.0,3,True
+random,random512-10-0.map,28,A*,0.0427089998993324,19,10.0,2,True
+random,random512-10-0.map,28,Dijkstra,0.2658329995028907,149,10.0,2,True
+random,random512-10-0.map,28,Bidirectional A*,1.6343339993909467,228,10.0,2,True
+random,random512-10-0.map,28,Theta*,0.0989170002867467,10,8.280109889280517,1,True
+random,random512-10-0.map,28,Weighted A* (w=1),0.0414170008298242,19,10.0,2,True
+random,random512-10-0.map,28,Weighted A* (w=1.5),0.0267499999608844,11,10.0,2,True
+random,random512-10-0.map,28,Weighted A* (w=2),0.0243749982473673,11,10.0,2,True
+random,random512-10-0.map,28,Weighted A* (w=3),0.0241669986280612,11,10.0,2,True
+random,random512-10-0.map,29,A*,0.0296660000458359,10,9.0,0,True
+random,random512-10-0.map,29,Dijkstra,0.2058749996649567,120,9.0,0,True
+random,random512-10-0.map,29,Bidirectional A*,1.0571249986242035,159,9.0,0,True
+random,random512-10-0.map,29,Theta*,0.1078749992302618,10,9.0,0,True
+random,random512-10-0.map,29,Weighted A* (w=1),0.0246670006163185,10,9.0,0,True
+random,random512-10-0.map,29,Weighted A* (w=1.5),0.0253329999395646,10,9.0,0,True
+random,random512-10-0.map,29,Weighted A* (w=2),0.0232499987760093,10,9.0,0,True
+random,random512-10-0.map,29,Weighted A* (w=3),0.0221250011236406,10,9.0,0,True
+random,random512-10-0.map,30,A*,0.0521250003657769,24,10.0,3,True
+random,random512-10-0.map,30,Dijkstra,0.2627920002851169,151,10.0,3,True
+random,random512-10-0.map,30,Bidirectional A*,1.220083999214694,188,10.0,4,True
+random,random512-10-0.map,30,Theta*,0.0690409997332608,9,7.414213562373095,2,True
+random,random512-10-0.map,30,Weighted A* (w=1),0.0502500006405171,24,10.0,3,True
+random,random512-10-0.map,30,Weighted A* (w=1.5),0.0347499990311916,15,10.0,3,True
+random,random512-10-0.map,30,Weighted A* (w=2),0.0330420007230713,15,10.0,3,True
+random,random512-10-0.map,30,Weighted A* (w=3),0.0315420002152677,15,10.0,3,True
+random,random512-10-0.map,31,A*,0.165082999956212,78,19.0,5,True
+random,random512-10-0.map,31,Dijkstra,1.1360839998815209,618,19.0,5,True
+random,random512-10-0.map,31,Bidirectional A*,11.04733299871441,991,19.0,5,True
+random,random512-10-0.map,31,Theta*,0.1457500002288725,11,13.45362404707371,0,True
+random,random512-10-0.map,31,Weighted A* (w=1),0.1636249999137362,78,19.0,5,True
+random,random512-10-0.map,31,Weighted A* (w=1.5),0.0540829987585311,21,19.0,5,True
+random,random512-10-0.map,31,Weighted A* (w=2),0.0503329993080114,21,19.0,5,True
+random,random512-10-0.map,31,Weighted A* (w=3),0.0483750009152572,21,19.0,5,True
+random,random512-10-0.map,32,A*,0.1392909998685354,67,18.0,3,True
+random,random512-10-0.map,32,Dijkstra,1.0056669998448342,577,18.0,3,True
+random,random512-10-0.map,32,Bidirectional A*,9.041458000865532,856,18.0,3,True
+random,random512-10-0.map,32,Theta*,0.178541000423138,20,14.077163146080622,0,True
+random,random512-10-0.map,32,Weighted A* (w=1),0.1363749997835839,67,18.0,3,True
+random,random512-10-0.map,32,Weighted A* (w=1.5),0.0477920002595055,19,18.0,3,True
+random,random512-10-0.map,32,Weighted A* (w=2),0.0452499989478383,19,18.0,3,True
+random,random512-10-0.map,32,Weighted A* (w=3),0.042625000787666,19,18.0,3,True
+random,random512-10-0.map,33,A*,0.1623749994905665,78,17.0,5,True
+random,random512-10-0.map,33,Dijkstra,0.9735839994391426,534,17.0,5,True
+random,random512-10-0.map,33,Bidirectional A*,6.915833000675775,717,17.0,5,True
+random,random512-10-0.map,33,Theta*,0.1880420004454208,18,12.365058181991747,0,True
+random,random512-10-0.map,33,Weighted A* (w=1),0.1564579997648252,78,17.0,5,True
+random,random512-10-0.map,33,Weighted A* (w=1.5),0.055499998779851,22,17.0,5,True
+random,random512-10-0.map,33,Weighted A* (w=2),0.0519169989274814,22,17.0,5,True
+random,random512-10-0.map,33,Weighted A* (w=3),0.0465419998363358,20,19.0,7,True
+random,random512-10-0.map,34,A*,0.2150410000467673,102,21.0,7,True
+random,random512-10-0.map,34,Dijkstra,1.4728329988429325,805,21.0,7,True
+random,random512-10-0.map,34,Bidirectional A*,16.0096670006169,1260,21.0,7,True
+random,random512-10-0.map,34,Theta*,0.1647080007387558,12,14.866068747318506,0,True
+random,random512-10-0.map,34,Weighted A* (w=1),0.208166000447818,102,21.0,7,True
+random,random512-10-0.map,34,Weighted A* (w=1.5),0.0645000000076834,24,23.0,5,True
+random,random512-10-0.map,34,Weighted A* (w=2),0.0602500003878958,24,23.0,5,True
+random,random512-10-0.map,34,Weighted A* (w=3),0.058125000578002,24,23.0,5,True
+random,random512-10-0.map,35,A*,0.0643749990558717,29,15.0,2,True
+random,random512-10-0.map,35,Dijkstra,0.7085000015649712,397,15.0,2,True
+random,random512-10-0.map,35,Bidirectional A*,5.068832999313599,528,15.0,2,True
+random,random512-10-0.map,35,Theta*,0.1855840000644093,15,14.0356688476182,0,True
+random,random512-10-0.map,35,Weighted A* (w=1),0.0624580006842734,29,15.0,2,True
+random,random512-10-0.map,35,Weighted A* (w=1.5),0.0405829996452666,16,15.0,2,True
+random,random512-10-0.map,35,Weighted A* (w=2),0.0373340008081868,16,15.0,2,True
+random,random512-10-0.map,35,Weighted A* (w=3),0.0355829997715773,16,15.0,2,True
+random,random512-10-0.map,36,A*,0.2382499988016206,115,21.0,1,True
+random,random512-10-0.map,36,Dijkstra,1.4837919989076909,787,21.0,1,True
+random,random512-10-0.map,36,Bidirectional A*,14.418208000279265,1219,21.0,1,True
+random,random512-10-0.map,36,Theta*,0.1788329991541104,12,14.866068747318506,0,True
+random,random512-10-0.map,36,Weighted A* (w=1),0.2406670009804656,115,21.0,1,True
+random,random512-10-0.map,36,Weighted A* (w=1.5),0.0605000004725297,22,21.0,1,True
+random,random512-10-0.map,36,Weighted A* (w=2),0.0572089993511326,22,21.0,1,True
+random,random512-10-0.map,36,Weighted A* (w=3),0.055625001550652,22,21.0,1,True
+random,random512-10-0.map,37,A*,0.1090000005206093,52,18.0,1,True
+random,random512-10-0.map,37,Dijkstra,0.977749999947264,562,18.0,1,True
+random,random512-10-0.map,37,Bidirectional A*,8.345666001332575,828,18.0,1,True
+random,random512-10-0.map,37,Theta*,0.1678749995335238,16,13.41640786499874,0,True
+random,random512-10-0.map,37,Weighted A* (w=1),0.1068329984263982,52,18.0,1,True
+random,random512-10-0.map,37,Weighted A* (w=1.5),0.0508749999426072,19,18.0,1,True
+random,random512-10-0.map,37,Weighted A* (w=2),0.0477080011478392,19,18.0,1,True
+random,random512-10-0.map,37,Weighted A* (w=3),0.0460410010418854,19,18.0,1,True
+random,random512-10-0.map,38,A*,0.1360829992336221,64,16.0,1,True
+random,random512-10-0.map,38,Dijkstra,0.8581660003983416,454,16.0,1,True
+random,random512-10-0.map,38,Bidirectional A*,6.900333999510622,697,16.0,1,True
+random,random512-10-0.map,38,Theta*,0.1059579990396741,11,11.68323850592756,0,True
+random,random512-10-0.map,38,Weighted A* (w=1),0.1332089996139984,64,16.0,1,True
+random,random512-10-0.map,38,Weighted A* (w=1.5),0.0436249993072124,17,16.0,1,True
+random,random512-10-0.map,38,Weighted A* (w=2),0.0407080005970783,17,16.0,1,True
+random,random512-10-0.map,38,Weighted A* (w=3),0.0392080000892747,17,16.0,1,True
+random,random512-10-0.map,39,A*,0.2179590010200627,107,20.0,5,True
+random,random512-10-0.map,39,Dijkstra,1.2963339995621936,693,20.0,5,True
+random,random512-10-0.map,39,Bidirectional A*,13.134332999470644,1109,20.0,5,True
+random,random512-10-0.map,39,Theta*,0.1561249991937074,14,14.47213595499958,0,True
+random,random512-10-0.map,39,Weighted A* (w=1),0.2192920001107268,107,20.0,5,True
+random,random512-10-0.map,39,Weighted A* (w=1.5),0.0751669995224801,30,22.0,6,True
+random,random512-10-0.map,39,Weighted A* (w=2),0.0615839999227318,26,22.0,6,True
+random,random512-10-0.map,39,Weighted A* (w=3),0.0595839992456603,26,22.0,6,True
+random,random512-10-0.map,40,A*,0.0720410007488681,32,15.0,1,True
+random,random512-10-0.map,40,Dijkstra,0.7667499994568061,423,15.0,1,True
+random,random512-10-0.map,40,Bidirectional A*,5.811625000205822,586,15.0,1,True
+random,random512-10-0.map,40,Theta*,0.1925830001709982,21,12.54400374531753,1,True
+random,random512-10-0.map,40,Weighted A* (w=1),0.0668749999022111,32,15.0,1,True
+random,random512-10-0.map,40,Weighted A* (w=1.5),0.0417089995607966,16,15.0,1,True
+random,random512-10-0.map,40,Weighted A* (w=2),0.0386669998988509,16,15.0,1,True
+random,random512-10-0.map,40,Weighted A* (w=3),0.0411660003010183,16,15.0,1,True
+random,random512-10-0.map,41,A*,0.2350830000068526,118,24.0,8,True
+random,random512-10-0.map,41,Dijkstra,1.8550420008978108,997,24.0,8,True
+random,random512-10-0.map,41,Bidirectional A*,22.634832999756327,1604,24.0,8,True
+random,random512-10-0.map,41,Theta*,0.317124999128282,24,18.384776310850235,0,True
+random,random512-10-0.map,41,Weighted A* (w=1),0.2325840014236746,118,24.0,8,True
+random,random512-10-0.map,41,Weighted A* (w=1.5),0.1064160005626035,46,26.0,8,True
+random,random512-10-0.map,41,Weighted A* (w=2),0.0834160000522388,36,28.0,8,True
+random,random512-10-0.map,41,Weighted A* (w=3),0.0817500003904569,34,28.0,8,True
+random,random512-10-0.map,42,A*,0.1146249996963888,55,21.0,5,True
+random,random512-10-0.map,42,Dijkstra,1.3598749992524972,739,21.0,5,True
+random,random512-10-0.map,42,Bidirectional A*,15.072958000018843,1183,21.0,5,True
+random,random512-10-0.map,42,Theta*,0.1704159985820297,18,16.808739641064047,0,True
+random,random512-10-0.map,42,Weighted A* (w=1),0.1132920006057247,55,21.0,5,True
+random,random512-10-0.map,42,Weighted A* (w=1.5),0.0655830008327029,26,21.0,5,True
+random,random512-10-0.map,42,Weighted A* (w=2),0.0610419992881361,26,21.0,5,True
+random,random512-10-0.map,42,Weighted A* (w=3),0.0562080003874143,24,23.0,7,True
+random,random512-10-0.map,43,A*,0.2317920007044449,117,21.0,3,True
+random,random512-10-0.map,43,Dijkstra,0.5027090010116808,304,21.0,3,True
+random,random512-10-0.map,43,Bidirectional A*,4.122042000744841,582,21.0,3,True
+random,random512-10-0.map,43,Theta*,0.1864579990069614,15,15.264337522473747,0,True
+random,random512-10-0.map,43,Weighted A* (w=1),0.2307500017195707,117,21.0,3,True
+random,random512-10-0.map,43,Weighted A* (w=1.5),0.0705420006852364,29,21.0,3,True
+random,random512-10-0.map,43,Weighted A* (w=2),0.0602500003878958,26,23.0,7,True
+random,random512-10-0.map,43,Weighted A* (w=3),0.0580840005568461,26,23.0,7,True
+random,random512-10-0.map,44,A*,0.2959580015158281,146,24.0,5,True
+random,random512-10-0.map,44,Dijkstra,1.8629999995027904,1015,24.0,5,True
+random,random512-10-0.map,44,Bidirectional A*,21.640999999362975,1624,24.0,5,True
+random,random512-10-0.map,44,Theta*,0.2322500004083849,20,17.059175322537698,0,True
+random,random512-10-0.map,44,Weighted A* (w=1),0.2986670006066561,146,24.0,5,True
+random,random512-10-0.map,44,Weighted A* (w=1.5),0.0906249988474883,34,26.0,7,True
+random,random512-10-0.map,44,Weighted A* (w=2),0.0791669990576338,34,26.0,7,True
+random,random512-10-0.map,44,Weighted A* (w=3),0.0760419989092042,34,28.0,9,True
+random,random512-10-0.map,45,A*,0.0858330004120944,38,20.0,3,True
+random,random512-10-0.map,45,Dijkstra,1.3096250004309695,721,20.0,2,True
+random,random512-10-0.map,45,Bidirectional A*,10.782084000311444,881,20.0,4,True
+random,random512-10-0.map,45,Theta*,0.2574999998614657,25,18.137424323998083,1,True
+random,random512-10-0.map,45,Weighted A* (w=1),0.0861669996083946,38,20.0,3,True
+random,random512-10-0.map,45,Weighted A* (w=1.5),0.052749999667867,21,20.0,3,True
+random,random512-10-0.map,45,Weighted A* (w=2),0.0495839994982816,21,20.0,3,True
+random,random512-10-0.map,45,Weighted A* (w=3),0.0475839988212101,21,20.0,3,True
+random,random512-10-0.map,46,A*,0.0647910001134732,28,20.0,7,True
+random,random512-10-0.map,46,Dijkstra,1.2875000011263182,686,20.0,7,True
+random,random512-10-0.map,46,Bidirectional A*,12.72370900005626,1041,20.0,7,True
+random,random512-10-0.map,46,Theta*,0.2094579995173262,21,17.182042498005465,1,True
+random,random512-10-0.map,46,Weighted A* (w=1),0.0625840002612676,28,20.0,7,True
+random,random512-10-0.map,46,Weighted A* (w=1.5),0.0526670010003726,21,20.0,7,True
+random,random512-10-0.map,46,Weighted A* (w=2),0.049375001253793,21,20.0,7,True
+random,random512-10-0.map,46,Weighted A* (w=3),0.0472079991595819,21,20.0,7,True
+random,random512-10-0.map,47,A*,0.1578329993208171,76,20.0,6,True
+random,random512-10-0.map,47,Dijkstra,1.078667000911082,605,20.0,6,True
+random,random512-10-0.map,47,Bidirectional A*,8.015082999918377,755,20.0,6,True
+random,random512-10-0.map,47,Theta*,0.3641670009528752,36,16.452618372778396,2,True
+random,random512-10-0.map,47,Weighted A* (w=1),0.1534999992145458,76,20.0,6,True
+random,random512-10-0.map,47,Weighted A* (w=1.5),0.0785829997766995,33,20.0,6,True
+random,random512-10-0.map,47,Weighted A* (w=2),0.0665829993522493,29,20.0,6,True
+random,random512-10-0.map,47,Weighted A* (w=3),0.0604999986535403,27,20.0,6,True
+random,random512-10-0.map,48,A*,0.3059999999095453,145,24.0,5,True
+random,random512-10-0.map,48,Dijkstra,1.8635840006027136,980,24.0,5,True
+random,random512-10-0.map,48,Bidirectional A*,22.053291000702306,1646,24.0,5,True
+random,random512-10-0.map,48,Theta*,0.5327499984559836,47,17.278820596099706,1,True
+random,random512-10-0.map,48,Weighted A* (w=1),0.2943750005215406,145,24.0,5,True
+random,random512-10-0.map,48,Weighted A* (w=1.5),0.0787080007285112,30,24.0,5,True
+random,random512-10-0.map,48,Weighted A* (w=2),0.0670830013405066,27,26.0,6,True
+random,random512-10-0.map,48,Weighted A* (w=3),0.0645830004941672,27,26.0,6,True
+random,random512-10-0.map,49,A*,0.2897499998653075,143,24.0,7,True
+random,random512-10-0.map,49,Dijkstra,1.8131659999198744,984,24.0,7,True
+random,random512-10-0.map,49,Bidirectional A*,21.868916001039903,1613,24.0,7,True
+random,random512-10-0.map,49,Theta*,0.4449580010259524,47,17.658273079355745,1,True
+random,random512-10-0.map,49,Weighted A* (w=1),0.2944169991678791,143,24.0,7,True
+random,random512-10-0.map,49,Weighted A* (w=1.5),0.0733749984647147,30,24.0,7,True
+random,random512-10-0.map,49,Weighted A* (w=2),0.0684579990775091,30,24.0,7,True
+random,random512-10-0.map,49,Weighted A* (w=3),0.0685830000293208,31,24.0,7,True
+random,random512-10-0.map,50,A*,0.1653749986871844,76,21.0,3,True
+random,random512-10-0.map,50,Dijkstra,1.507708000644925,805,21.0,3,True
+random,random512-10-0.map,50,Bidirectional A*,15.731250001408624,1204,21.0,3,True
+random,random512-10-0.map,50,Theta*,0.2664170006028143,19,16.2802823096916,0,True
+random,random512-10-0.map,50,Weighted A* (w=1),0.1609579994692467,76,21.0,3,True
+random,random512-10-0.map,50,Weighted A* (w=1.5),0.0825000006443588,32,21.0,3,True
+random,random512-10-0.map,50,Weighted A* (w=2),0.0683750004100147,28,23.0,7,True
+random,random512-10-0.map,50,Weighted A* (w=3),0.0622500010649673,26,25.0,9,True
+dao,arena.map,1,A*,0.0156670012074755,4,3.0,0,True
+dao,arena.map,1,Dijkstra,0.0442500004282919,25,3.0,0,True
+dao,arena.map,1,Bidirectional A*,0.0594169996475102,11,3.0,0,True
+dao,arena.map,1,Theta*,0.0357079989043995,4,3.0,0,True
+dao,arena.map,1,Weighted A* (w=1),0.0102920002973405,4,3.0,0,True
+dao,arena.map,1,Weighted A* (w=1.5),0.0099579992820508,4,3.0,0,True
+dao,arena.map,1,Weighted A* (w=2),0.0086669988377252,4,3.0,0,True
+dao,arena.map,1,Weighted A* (w=3),0.0079580004239687,4,3.0,0,True
+dao,arena.map,2,A*,0.0135409991344204,6,3.0,1,True
+dao,arena.map,2,Dijkstra,0.0266250008280621,15,3.0,1,True
+dao,arena.map,2,Bidirectional A*,0.0622080005996394,14,3.0,1,True
+dao,arena.map,2,Theta*,0.0214170013350667,3,2.23606797749979,0,True
+dao,arena.map,2,Weighted A* (w=1),0.013208000382292,6,3.0,1,True
+dao,arena.map,2,Weighted A* (w=1.5),0.0094999995781108,4,3.0,1,True
+dao,arena.map,2,Weighted A* (w=2),0.0083340000855969,4,3.0,1,True
+dao,arena.map,2,Weighted A* (w=3),0.0078749999374849,4,3.0,1,True
+dao,arena.map,3,A*,0.0068329991336213,3,2.0,0,True
+dao,arena.map,3,Dijkstra,0.0179170001501915,10,2.0,0,True
+dao,arena.map,3,Bidirectional A*,0.0194999993254896,4,2.0,0,True
+dao,arena.map,3,Theta*,0.021750000087195,3,2.0,0,True
+dao,arena.map,3,Weighted A* (w=1),0.0066659995354712,3,2.0,0,True
+dao,arena.map,3,Weighted A* (w=1.5),0.0067919991124654,3,2.0,0,True
+dao,arena.map,3,Weighted A* (w=2),0.0059160011005587,3,2.0,0,True
+dao,arena.map,3,Weighted A* (w=3),0.0055829987104516,3,2.0,0,True
+dao,arena.map,4,A*,0.0082080005086027,4,2.0,1,True
+dao,arena.map,4,Dijkstra,0.0135830014187376,8,2.0,1,True
+dao,arena.map,4,Bidirectional A*,0.0215840009332168,5,2.0,1,True
+dao,arena.map,4,Theta*,0.0127080002130242,2,1.4142135623730951,0,True
+dao,arena.map,4,Weighted A* (w=1),0.0084580005932366,4,2.0,1,True
+dao,arena.map,4,Weighted A* (w=1.5),0.0079170004028128,3,2.0,1,True
+dao,arena.map,4,Weighted A* (w=2),0.0056250009947689,3,2.0,1,True
+dao,arena.map,4,Weighted A* (w=3),0.0053749990911455,3,2.0,1,True
+dao,arena.map,5,A*,0.0267079994955565,12,5.0,1,True
+dao,arena.map,5,Dijkstra,0.0936249998630955,56,5.0,1,True
+dao,arena.map,5,Bidirectional A*,0.2824170005624182,55,5.0,1,True
+dao,arena.map,5,Theta*,0.032333999115508,4,3.605551275463989,0,True
+dao,arena.map,5,Weighted A* (w=1),0.0268750009126961,12,5.0,1,True
+dao,arena.map,5,Weighted A* (w=1.5),0.0147089995152782,6,5.0,1,True
+dao,arena.map,5,Weighted A* (w=2),0.0135000009322538,6,5.0,1,True
+dao,arena.map,5,Weighted A* (w=3),0.012750000678352,6,5.0,1,True
+dao,arena.map,6,A*,0.005792000592919,3,2.0,0,True
+dao,arena.map,6,Dijkstra,0.0105420003819745,6,2.0,0,True
+dao,arena.map,6,Bidirectional A*,0.0155419984366744,4,2.0,0,True
+dao,arena.map,6,Theta*,0.014582999938284,3,2.0,0,True
+dao,arena.map,6,Weighted A* (w=1),0.0055839991546235,3,2.0,0,True
+dao,arena.map,6,Weighted A* (w=1.5),0.0056250009947689,3,2.0,0,True
+dao,arena.map,6,Weighted A* (w=2),0.0050419985200278,3,2.0,0,True
+dao,arena.map,6,Weighted A* (w=3),0.004667001121561,3,2.0,0,True
+dao,arena.map,7,A*,0.0131659999169642,6,3.0,1,True
+dao,arena.map,7,Dijkstra,0.0359999994543613,21,3.0,1,True
+dao,arena.map,7,Bidirectional A*,0.0610420011071255,14,3.0,1,True
+dao,arena.map,7,Theta*,0.0208330002351431,3,2.23606797749979,0,True
+dao,arena.map,7,Weighted A* (w=1),0.0131670003611361,6,3.0,1,True
+dao,arena.map,7,Weighted A* (w=1.5),0.0095000013971002,4,3.0,1,True
+dao,arena.map,7,Weighted A* (w=2),0.0088329998106928,4,3.0,1,True
+dao,arena.map,7,Weighted A* (w=3),0.0079579986049793,4,3.0,1,True
+dao,arena.map,8,A*,0.0251670007855864,12,5.0,1,True
+dao,arena.map,8,Dijkstra,0.0789999994594836,48,5.0,1,True
+dao,arena.map,8,Bidirectional A*,0.2628749989526113,55,5.0,1,True
+dao,arena.map,8,Theta*,0.0300419997074641,4,3.605551275463989,0,True
+dao,arena.map,8,Weighted A* (w=1),0.0249999993684468,12,5.0,1,True
+dao,arena.map,8,Weighted A* (w=1.5),0.0139579988172044,6,5.0,1,True
+dao,arena.map,8,Weighted A* (w=2),0.0125829992612125,6,5.0,1,True
+dao,arena.map,8,Weighted A* (w=3),0.0122499986900947,6,5.0,1,True
+dao,arena.map,9,A*,0.0226249994739191,12,5.0,1,True
+dao,arena.map,9,Dijkstra,0.0401659999624826,25,5.0,1,True
+dao,arena.map,9,Bidirectional A*,0.1425000009476207,36,5.0,1,True
+dao,arena.map,9,Theta*,0.0258340005530044,4,3.605551275463989,0,True
+dao,arena.map,9,Weighted A* (w=1),0.0225409985432634,12,5.0,1,True
+dao,arena.map,9,Weighted A* (w=1.5),0.0131249998958082,6,5.0,1,True
+dao,arena.map,9,Weighted A* (w=2),0.0116669998533325,6,5.0,1,True
+dao,arena.map,9,Weighted A* (w=3),0.0111250010377261,6,5.0,1,True
+dao,arena.map,10,A*,0.0163750009960494,8,4.0,1,True
+dao,arena.map,10,Dijkstra,0.033625001378823,21,4.0,1,True
+dao,arena.map,10,Bidirectional A*,0.1340839990007225,30,4.0,1,True
+dao,arena.map,10,Theta*,0.0297079986921744,4,3.1622776601683795,0,True
+dao,arena.map,10,Weighted A* (w=1),0.0167079997481778,8,4.0,1,True
+dao,arena.map,10,Weighted A* (w=1.5),0.0115839993668487,5,4.0,1,True
+dao,arena.map,10,Weighted A* (w=2),0.0104999999166466,5,4.0,1,True
+dao,arena.map,10,Weighted A* (w=3),0.0102920002973405,5,4.0,1,True
+dao,arena.map,11,A*,0.037249999877531,18,7.0,1,True
+dao,arena.map,11,Dijkstra,0.137666998853092,81,7.0,1,True
+dao,arena.map,11,Bidirectional A*,0.6566249994648388,115,7.0,1,True
+dao,arena.map,11,Theta*,0.0515840001753531,6,5.385164807134504,0,True
+dao,arena.map,11,Weighted A* (w=1),0.0376659991161432,18,7.0,1,True
+dao,arena.map,11,Weighted A* (w=1.5),0.0205830001505091,8,7.0,1,True
+dao,arena.map,11,Weighted A* (w=2),0.0192919997061835,8,7.0,1,True
+dao,arena.map,11,Weighted A* (w=3),0.0177910005731973,8,7.0,1,True
+dao,arena.map,12,A*,0.0310420000459998,15,6.0,1,True
+dao,arena.map,12,Dijkstra,0.1269999993382953,77,6.0,1,True
+dao,arena.map,12,Bidirectional A*,0.4635830009647179,85,6.0,1,True
+dao,arena.map,12,Theta*,0.0408750001952284,5,4.47213595499958,0,True
+dao,arena.map,12,Weighted A* (w=1),0.0338329991791397,15,6.0,1,True
+dao,arena.map,12,Weighted A* (w=1.5),0.0165000001288717,7,6.0,1,True
+dao,arena.map,12,Weighted A* (w=2),0.0153749988385243,7,6.0,1,True
+dao,arena.map,12,Weighted A* (w=3),0.014582999938284,7,6.0,1,True
+dao,arena.map,13,A*,0.0683750004100147,35,10.0,1,True
+dao,arena.map,13,Dijkstra,0.3073750012845266,186,10.0,1,True
+dao,arena.map,13,Bidirectional A*,1.7304580014751991,248,10.0,1,True
+dao,arena.map,13,Theta*,0.071375001425622,7,7.211102550927978,0,True
+dao,arena.map,13,Weighted A* (w=1),0.0702080014889361,35,10.0,1,True
+dao,arena.map,13,Weighted A* (w=1.5),0.0272079996648244,11,10.0,1,True
+dao,arena.map,13,Weighted A* (w=2),0.0252499994530808,11,10.0,1,True
+dao,arena.map,13,Weighted A* (w=3),0.0242089990933891,11,10.0,1,True
+dao,arena.map,14,A*,0.0500839996675495,25,8.0,1,True
+dao,arena.map,14,Dijkstra,0.1932920004037441,118,8.0,1,True
+dao,arena.map,14,Bidirectional A*,1.0377500002505258,168,8.0,1,True
+dao,arena.map,14,Theta*,0.0459580005554016,5,5.656854249492381,0,True
+dao,arena.map,14,Weighted A* (w=1),0.0507500008097849,25,8.0,1,True
+dao,arena.map,14,Weighted A* (w=1.5),0.0226670017582364,9,8.0,1,True
+dao,arena.map,14,Weighted A* (w=2),0.0211659989872714,9,8.0,1,True
+dao,arena.map,14,Weighted A* (w=3),0.0196249984583118,9,8.0,1,True
+dao,arena.map,15,A*,0.0208749988814815,10,5.0,1,True
+dao,arena.map,15,Dijkstra,0.0795420000940794,48,5.0,1,True
+dao,arena.map,15,Bidirectional A*,0.2705420010897796,51,5.0,1,True
+dao,arena.map,15,Theta*,0.0407500010624062,5,4.123105625617661,0,True
+dao,arena.map,15,Weighted A* (w=1),0.0213330004044109,10,5.0,1,True
+dao,arena.map,15,Weighted A* (w=1.5),0.0140840002131881,6,5.0,1,True
+dao,arena.map,15,Weighted A* (w=2),0.0129999989439966,6,5.0,1,True
+dao,arena.map,15,Weighted A* (w=3),0.0125000005937181,6,5.0,1,True
+dao,arena.map,16,A*,0.0382920006813947,15,6.0,1,True
+dao,arena.map,16,Dijkstra,0.134292000439018,78,6.0,1,True
+dao,arena.map,16,Bidirectional A*,0.4215419994579861,82,6.0,1,True
+dao,arena.map,16,Theta*,0.0414999994973186,5,4.47213595499958,0,True
+dao,arena.map,16,Weighted A* (w=1),0.0313339987769722,15,6.0,1,True
+dao,arena.map,16,Weighted A* (w=1.5),0.0167500002135057,7,6.0,1,True
+dao,arena.map,16,Weighted A* (w=2),0.0152079992403741,7,6.0,1,True
+dao,arena.map,16,Weighted A* (w=3),0.0146250004036119,7,6.0,1,True
+dao,arena.map,17,A*,0.0297090009553357,15,6.0,1,True
+dao,arena.map,17,Dijkstra,0.133375000586966,82,6.0,1,True
+dao,arena.map,17,Bidirectional A*,0.4567080013657687,85,6.0,1,True
+dao,arena.map,17,Theta*,0.0402919995394768,5,4.47213595499958,0,True
+dao,arena.map,17,Weighted A* (w=1),0.0307910013361834,15,6.0,1,True
+dao,arena.map,17,Weighted A* (w=1.5),0.01637499917706,7,6.0,1,True
+dao,arena.map,17,Weighted A* (w=2),0.014792000001762,7,6.0,1,True
+dao,arena.map,17,Weighted A* (w=3),0.0143749984999885,7,6.0,1,True
+dao,arena.map,18,A*,0.0479579994134837,24,8.0,1,True
+dao,arena.map,18,Dijkstra,0.1779999984137248,109,8.0,1,True
+dao,arena.map,18,Bidirectional A*,0.9023750008054776,155,8.0,1,True
+dao,arena.map,18,Theta*,0.0512919996253913,6,5.830951894845301,0,True
+dao,arena.map,18,Weighted A* (w=1),0.0477080011478392,24,8.0,1,True
+dao,arena.map,18,Weighted A* (w=1.5),0.0215830004890449,9,8.0,1,True
+dao,arena.map,18,Weighted A* (w=2),0.019958000848419,9,8.0,1,True
+dao,arena.map,18,Weighted A* (w=3),0.0190409991773776,9,8.0,1,True
+dao,arena.map,19,A*,0.0212499999179271,10,5.0,1,True
+dao,arena.map,19,Dijkstra,0.0886249999894062,54,5.0,1,True
+dao,arena.map,19,Bidirectional A*,0.262542000200483,51,5.0,1,True
+dao,arena.map,19,Theta*,0.0395829993067309,5,4.123105625617661,0,True
+dao,arena.map,19,Weighted A* (w=1),0.022000000171829,10,5.0,1,True
+dao,arena.map,19,Weighted A* (w=1.5),0.0144579989864723,6,5.0,1,True
+dao,arena.map,19,Weighted A* (w=2),0.0131249998958082,6,5.0,1,True
+dao,arena.map,19,Weighted A* (w=3),0.0122080000437563,6,5.0,1,True
+dao,arena.map,20,A*,0.0324169996019918,16,6.0,1,True
+dao,arena.map,20,Dijkstra,0.113624999357853,68,6.0,1,True
+dao,arena.map,20,Bidirectional A*,0.4621249991032528,87,6.0,1,True
+dao,arena.map,20,Theta*,0.0350409991369815,4,4.242640687119285,0,True
+dao,arena.map,20,Weighted A* (w=1),0.0327500001731095,16,6.0,1,True
+dao,arena.map,20,Weighted A* (w=1.5),0.0169579998328117,7,6.0,1,True
+dao,arena.map,20,Weighted A* (w=2),0.0153330001921858,7,6.0,1,True
+dao,arena.map,20,Weighted A* (w=3),0.0150839987327344,7,6.0,1,True
+dao,arena.map,21,A*,0.1237910000781994,64,14.0,1,True
+dao,arena.map,21,Dijkstra,0.2387919994362164,146,14.0,1,True
+dao,arena.map,21,Bidirectional A*,1.4853749999019783,249,14.0,1,True
+dao,arena.map,21,Theta*,0.0868329989316407,8,9.899494936611664,0,True
+dao,arena.map,21,Weighted A* (w=1),0.1251250014320248,64,14.0,1,True
+dao,arena.map,21,Weighted A* (w=1.5),0.0385419989470392,15,14.0,1,True
+dao,arena.map,21,Weighted A* (w=2),0.0361249985871836,15,14.0,1,True
+dao,arena.map,21,Weighted A* (w=3),0.0343339997925795,15,14.0,1,True
+dao,arena.map,22,A*,0.0717499988240888,36,13.0,1,True
+dao,arena.map,22,Dijkstra,0.5524169991986128,328,13.0,1,True
+dao,arena.map,22,Bidirectional A*,4.243082999892067,445,13.0,1,True
+dao,arena.map,22,Theta*,0.1512500002718297,12,11.180339887498947,0,True
+dao,arena.map,22,Weighted A* (w=1),0.0795830001152353,36,13.0,1,True
+dao,arena.map,22,Weighted A* (w=1.5),0.0369999997928971,14,13.0,1,True
+dao,arena.map,22,Weighted A* (w=2),0.0322500000038417,14,13.0,1,True
+dao,arena.map,22,Weighted A* (w=3),0.0312080010189674,14,13.0,1,True
+dao,arena.map,23,A*,0.0400829994759988,18,11.0,2,True
+dao,arena.map,23,Dijkstra,0.3303329995105741,197,11.0,2,True
+dao,arena.map,23,Bidirectional A*,1.7443750002712477,226,11.0,3,True
+dao,arena.map,23,Theta*,0.0984590005828067,11,9.307135789365264,1,True
+dao,arena.map,23,Weighted A* (w=1),0.0393749996874248,18,11.0,2,True
+dao,arena.map,23,Weighted A* (w=1.5),0.0288330011244397,12,11.0,2,True
+dao,arena.map,23,Weighted A* (w=2),0.0268750009126961,12,11.0,2,True
+dao,arena.map,23,Weighted A* (w=3),0.0245840001298347,12,11.0,2,True
+dao,arena.map,24,A*,0.0695409999025287,36,11.0,1,True
+dao,arena.map,24,Dijkstra,0.2636250010255025,161,11.0,1,True
+dao,arena.map,24,Bidirectional A*,1.9565840011637192,284,11.0,1,True
+dao,arena.map,24,Theta*,0.1000829997792607,10,8.54400374531753,0,True
+dao,arena.map,24,Weighted A* (w=1),0.0688330001139547,36,11.0,1,True
+dao,arena.map,24,Weighted A* (w=1.5),0.0293749999400461,12,11.0,1,True
+dao,arena.map,24,Weighted A* (w=2),0.0267079994955565,12,11.0,1,True
+dao,arena.map,24,Weighted A* (w=3),0.0261249988398049,12,11.0,1,True
+dao,arena.map,25,A*,0.0475409997306996,22,11.0,1,True
+dao,arena.map,25,Dijkstra,0.3587080009310739,220,11.0,1,True
+dao,arena.map,25,Bidirectional A*,2.221333001216408,282,11.0,1,True
+dao,arena.map,25,Theta*,0.1200000006065238,11,10.04987562112089,0,True
+dao,arena.map,25,Weighted A* (w=1),0.0484579995827516,22,11.0,1,True
+dao,arena.map,25,Weighted A* (w=1.5),0.0306660003843717,12,11.0,1,True
+dao,arena.map,25,Weighted A* (w=2),0.0283339995803544,12,11.0,1,True
+dao,arena.map,25,Weighted A* (w=3),0.0267499999608844,12,11.0,1,True
+dao,arena.map,26,A*,0.11787500079663,60,14.0,1,True
+dao,arena.map,26,Dijkstra,0.5674160001944983,340,14.0,1,True
+dao,arena.map,26,Bidirectional A*,4.944124999383348,540,14.0,1,True
+dao,arena.map,26,Theta*,0.1111250003305031,10,10.295630140987,0,True
+dao,arena.map,26,Weighted A* (w=1),0.1177079993794905,60,14.0,1,True
+dao,arena.map,26,Weighted A* (w=1.5),0.039749998904881,15,14.0,1,True
+dao,arena.map,26,Weighted A* (w=2),0.0366250005754409,15,14.0,1,True
+dao,arena.map,26,Weighted A* (w=3),0.0345000007655471,15,14.0,1,True
+dao,arena.map,27,A*,0.0782919996709097,42,11.0,1,True
+dao,arena.map,27,Dijkstra,0.3013339992321562,186,11.0,1,True
+dao,arena.map,27,Bidirectional A*,2.0401250003487803,301,11.0,1,True
+dao,arena.map,27,Theta*,0.0692919984430773,7,7.810249675906654,0,True
+dao,arena.map,27,Weighted A* (w=1),0.0802079994173254,42,11.0,1,True
+dao,arena.map,27,Weighted A* (w=1.5),0.0280840013147098,12,11.0,1,True
+dao,arena.map,27,Weighted A* (w=2),0.0252919999184086,12,11.0,1,True
+dao,arena.map,27,Weighted A* (w=3),0.0243340000452008,12,11.0,1,True
+dao,arena.map,28,A*,0.0693750007485505,36,11.0,1,True
+dao,arena.map,28,Dijkstra,0.2120829994964879,131,11.0,1,True
+dao,arena.map,28,Bidirectional A*,1.380208001137362,230,11.0,1,True
+dao,arena.map,28,Theta*,0.1031249994412064,10,8.54400374531753,0,True
+dao,arena.map,28,Weighted A* (w=1),0.0700840009812964,36,11.0,1,True
+dao,arena.map,28,Weighted A* (w=1.5),0.0290000007225899,12,11.0,1,True
+dao,arena.map,28,Weighted A* (w=2),0.0267079994955565,12,11.0,1,True
+dao,arena.map,28,Weighted A* (w=3),0.0254589995165588,12,11.0,1,True
+dao,arena.map,29,A*,0.0793339986557839,42,11.0,1,True
+dao,arena.map,29,Dijkstra,0.353749999703723,217,11.0,1,True
+dao,arena.map,29,Bidirectional A*,2.409875000012107,324,11.0,1,True
+dao,arena.map,29,Theta*,0.0695409999025287,7,7.810249675906654,0,True
+dao,arena.map,29,Weighted A* (w=1),0.0811249992693774,42,11.0,1,True
+dao,arena.map,29,Weighted A* (w=1.5),0.0305840003420598,12,11.0,1,True
+dao,arena.map,29,Weighted A* (w=2),0.0288749997707782,12,11.0,1,True
+dao,arena.map,29,Weighted A* (w=3),0.0270000000455183,12,11.0,1,True
+dao,arena.map,30,A*,0.1016249989334028,54,13.0,1,True
+dao,arena.map,30,Dijkstra,0.4406669995660195,271,13.0,1,True
+dao,arena.map,30,Bidirectional A*,4.22262500069337,470,13.0,1,True
+dao,arena.map,30,Theta*,0.1076250009646173,10,9.433981132056603,0,True
+dao,arena.map,30,Weighted A* (w=1),0.1021670013869879,54,13.0,1,True
+dao,arena.map,30,Weighted A* (w=1.5),0.0350829996023094,14,13.0,1,True
+dao,arena.map,30,Weighted A* (w=2),0.0310839986923383,14,13.0,1,True
+dao,arena.map,30,Weighted A* (w=3),0.0306660003843717,14,13.0,1,True
+dao,arena.map,31,A*,0.1126670013036346,56,16.0,1,True
+dao,arena.map,31,Dijkstra,0.8114160009426996,479,16.0,1,True
+dao,arena.map,31,Bidirectional A*,7.090958999469876,673,16.0,1,True
+dao,arena.map,31,Theta*,0.2304169993294635,16,13.341664064126334,0,True
+dao,arena.map,31,Weighted A* (w=1),0.1186249992315424,56,16.0,1,True
+dao,arena.map,31,Weighted A* (w=1.5),0.0473750005767215,17,16.0,1,True
+dao,arena.map,31,Weighted A* (w=2),0.0427909999416442,17,16.0,1,True
+dao,arena.map,31,Weighted A* (w=3),0.040208999052993,17,16.0,1,True
+dao,arena.map,32,A*,0.1749579987517791,90,17.0,1,True
+dao,arena.map,32,Dijkstra,0.9337499996036058,529,17.0,1,True
+dao,arena.map,32,Bidirectional A*,8.713916000488098,821,17.0,1,True
+dao,arena.map,32,Theta*,0.1198330010083736,10,12.041594578792296,0,True
+dao,arena.map,32,Weighted A* (w=1),0.1707910014374647,90,17.0,1,True
+dao,arena.map,32,Weighted A* (w=1.5),0.0454580003861337,18,17.0,1,True
+dao,arena.map,32,Weighted A* (w=2),0.0420830001530703,18,17.0,1,True
+dao,arena.map,32,Weighted A* (w=3),0.0404580005124444,18,17.0,1,True
+dao,arena.map,33,A*,0.0871659995027585,45,14.0,1,True
+dao,arena.map,33,Dijkstra,0.4215830012981314,247,14.0,1,True
+dao,arena.map,33,Bidirectional A*,3.8435419992310926,461,14.0,1,True
+dao,arena.map,33,Theta*,0.1367499990010401,12,11.40175425099138,0,True
+dao,arena.map,33,Weighted A* (w=1),0.0876659996720263,45,14.0,1,True
+dao,arena.map,33,Weighted A* (w=1.5),0.037709000025643,15,14.0,1,True
+dao,arena.map,33,Weighted A* (w=2),0.035667000702233,15,14.0,1,True
+dao,arena.map,33,Weighted A* (w=3),0.0337090004904894,15,14.0,1,True
+dao,arena.map,34,A*,0.0842080007714685,42,15.0,1,True
+dao,arena.map,34,Dijkstra,0.5504170003405306,333,15.0,1,True
+dao,arena.map,34,Bidirectional A*,5.7039580005948665,576,15.0,1,True
+dao,arena.map,34,Theta*,0.1726659993437351,14,13.152946437965904,0,True
+dao,arena.map,34,Weighted A* (w=1),0.0839589993120171,42,15.0,1,True
+dao,arena.map,34,Weighted A* (w=1.5),0.0391249996027909,16,15.0,1,True
+dao,arena.map,34,Weighted A* (w=2),0.0365420000889571,16,15.0,1,True
+dao,arena.map,34,Weighted A* (w=3),0.0354589992639375,16,15.0,1,True
+dao,arena.map,35,A*,0.2468750008119968,129,21.0,3,True
+dao,arena.map,35,Dijkstra,1.0430829988763437,608,21.0,3,True
+dao,arena.map,35,Bidirectional A*,13.034207999226057,1162,21.0,3,True
+dao,arena.map,35,Theta*,0.1965419996849959,14,15.0,0,True
+dao,arena.map,35,Weighted A* (w=1),0.2497919995221309,129,21.0,3,True
+dao,arena.map,35,Weighted A* (w=1.5),0.0608750015089754,22,21.0,3,True
+dao,arena.map,35,Weighted A* (w=2),0.0569170006201602,22,21.0,3,True
+dao,arena.map,35,Weighted A* (w=3),0.0518329998158151,22,21.0,3,True
+dao,arena.map,36,A*,0.12037499982398,60,17.0,1,True
+dao,arena.map,36,Dijkstra,0.8915830003388692,515,17.0,1,True
+dao,arena.map,36,Bidirectional A*,8.283291001134785,764,17.0,1,True
+dao,arena.map,36,Theta*,0.2255420004075858,16,14.317821063276352,0,True
+dao,arena.map,36,Weighted A* (w=1),0.1212919996760319,60,17.0,1,True
+dao,arena.map,36,Weighted A* (w=1.5),0.0462910011265194,18,17.0,1,True
+dao,arena.map,36,Weighted A* (w=2),0.0424589998146984,18,17.0,1,True
+dao,arena.map,36,Weighted A* (w=3),0.0473330001113936,18,17.0,1,True
+dao,arena.map,37,A*,0.0793339986557839,39,14.0,1,True
+dao,arena.map,37,Dijkstra,0.4139590000704629,250,14.0,1,True
+dao,arena.map,37,Bidirectional A*,3.487624999252148,429,14.0,1,True
+dao,arena.map,37,Theta*,0.1685839997662697,13,12.16552506059644,0,True
+dao,arena.map,37,Weighted A* (w=1),0.0798330001998692,39,14.0,1,True
+dao,arena.map,37,Weighted A* (w=1.5),0.0387500003853347,15,14.0,1,True
+dao,arena.map,37,Weighted A* (w=2),0.0362909995601512,15,14.0,1,True
+dao,arena.map,37,Weighted A* (w=3),0.034292001146241,15,14.0,1,True
+dao,arena.map,38,A*,0.2227499990112846,115,21.0,1,True
+dao,arena.map,38,Dijkstra,1.320875000601518,768,21.0,1,True
+dao,arena.map,38,Bidirectional A*,17.42174999890267,1303,21.0,1,True
+dao,arena.map,38,Theta*,0.180084000021452,14,15.0,0,True
+dao,arena.map,38,Weighted A* (w=1),0.2297499995620455,115,21.0,1,True
+dao,arena.map,38,Weighted A* (w=1.5),0.0573750003241002,22,21.0,1,True
+dao,arena.map,38,Weighted A* (w=2),0.0596669997321441,22,21.0,1,True
+dao,arena.map,38,Weighted A* (w=3),0.0512090009578969,22,21.0,1,True
+dao,arena.map,39,A*,0.1459169998270226,77,16.0,1,True
+dao,arena.map,39,Dijkstra,0.7260410002345452,432,16.0,1,True
+dao,arena.map,39,Bidirectional A*,7.041791999654379,712,16.0,1,True
+dao,arena.map,39,Theta*,0.1472500007366761,13,11.6619037896906,0,True
+dao,arena.map,39,Weighted A* (w=1),0.1465419991291128,77,16.0,1,True
+dao,arena.map,39,Weighted A* (w=1.5),0.044667000111076,17,16.0,1,True
+dao,arena.map,39,Weighted A* (w=2),0.0422080011048819,17,16.0,1,True
+dao,arena.map,39,Weighted A* (w=3),0.0401249999413266,17,16.0,1,True
+dao,arena.map,40,A*,0.0635420001344755,30,15.0,1,True
+dao,arena.map,40,Dijkstra,0.6476250000559958,382,15.0,1,True
+dao,arena.map,40,Bidirectional A*,5.8308330008003395,563,15.0,1,True
+dao,arena.map,40,Theta*,0.2076669989037327,15,14.0356688476182,0,True
+dao,arena.map,40,Weighted A* (w=1),0.0647500000923173,30,15.0,1,True
+dao,arena.map,40,Weighted A* (w=1.5),0.0414999994973186,16,15.0,1,True
+dao,arena.map,40,Weighted A* (w=2),0.038624999433523,16,15.0,1,True
+dao,arena.map,40,Weighted A* (w=3),0.037499999962165,16,15.0,1,True
+dao,arena.map,41,A*,0.1813330000004498,92,22.0,1,True
+dao,arena.map,41,Dijkstra,1.14545899850782,663,22.0,1,True
+dao,arena.map,41,Bidirectional A*,17.25804199850245,1299,22.0,1,True
+dao,arena.map,41,Theta*,0.3936250013794051,42,18.4339811320566,1,True
+dao,arena.map,41,Weighted A* (w=1),0.1842500005295733,92,22.0,1,True
+dao,arena.map,41,Weighted A* (w=1.5),0.0603329990553902,23,22.0,1,True
+dao,arena.map,41,Weighted A* (w=2),0.0562080003874143,23,22.0,1,True
+dao,arena.map,41,Weighted A* (w=3),0.0541250010428484,23,22.0,1,True
+dao,arena.map,42,A*,0.2313329987373436,123,22.0,1,True
+dao,arena.map,42,Dijkstra,1.4826669994363328,868,22.0,1,True
+dao,arena.map,42,Bidirectional A*,18.448625000019092,1383,22.0,1,True
+dao,arena.map,42,Theta*,0.242124999203952,17,16.1245154965971,0,True
+dao,arena.map,42,Weighted A* (w=1),0.2383339997322764,123,22.0,1,True
+dao,arena.map,42,Weighted A* (w=1.5),0.0600000003032619,23,22.0,1,True
+dao,arena.map,42,Weighted A* (w=2),0.0560829994356026,23,22.0,1,True
+dao,arena.map,42,Weighted A* (w=3),0.0546660012332722,23,22.0,1,True
+dao,arena.map,43,A*,0.2147499999409774,110,21.0,1,True
+dao,arena.map,43,Dijkstra,1.2814170004276093,735,21.0,1,True
+dao,arena.map,43,Bidirectional A*,16.494540999701712,1272,21.0,1,True
+dao,arena.map,43,Theta*,0.1821250007196795,20,15.347396147432008,0,True
+dao,arena.map,43,Weighted A* (w=1),0.2168329992855433,110,21.0,1,True
+dao,arena.map,43,Weighted A* (w=1.5),0.0571250002394663,22,21.0,1,True
+dao,arena.map,43,Weighted A* (w=2),0.0533750007889466,22,21.0,1,True
+dao,arena.map,43,Weighted A* (w=3),0.0512919996253913,22,21.0,1,True
+dao,arena.map,44,A*,0.0793750004959292,38,19.0,1,True
+dao,arena.map,44,Dijkstra,0.9763339985511266,580,19.0,1,True
+dao,arena.map,44,Bidirectional A*,7.628749999639695,736,19.0,1,True
+dao,arena.map,44,Theta*,0.2772910011117346,19,18.027756377319943,0,True
+dao,arena.map,44,Weighted A* (w=1),0.0896250003279419,38,19.0,1,True
+dao,arena.map,44,Weighted A* (w=1.5),0.0513329996465472,20,19.0,1,True
+dao,arena.map,44,Weighted A* (w=2),0.0582499997108243,20,19.0,1,True
+dao,arena.map,44,Weighted A* (w=3),0.0464579989056801,20,19.0,1,True
+dao,arena.map,45,A*,0.2835000013874378,153,25.0,1,True
+dao,arena.map,45,Dijkstra,1.3419999995676335,795,25.0,1,True
+dao,arena.map,45,Bidirectional A*,17.875999999887426,1518,25.0,1,True
+dao,arena.map,45,Theta*,0.226165999265504,16,17.804493814764857,0,True
+dao,arena.map,45,Weighted A* (w=1),0.2848330004781019,153,25.0,1,True
+dao,arena.map,45,Weighted A* (w=1.5),0.0690420001774327,26,25.0,1,True
+dao,arena.map,45,Weighted A* (w=2),0.0639999998384155,26,25.0,1,True
+dao,arena.map,45,Weighted A* (w=3),0.0605829991400241,26,25.0,1,True
+dao,arena.map,46,A*,0.3592080011003418,193,27.0,1,True
+dao,arena.map,46,Dijkstra,1.165207999292761,699,27.0,1,True
+dao,arena.map,46,Bidirectional A*,23.019042000669288,1802,27.0,1,True
+dao,arena.map,46,Theta*,0.2437080001982394,16,19.209372712298546,0,True
+dao,arena.map,46,Weighted A* (w=1),0.3580419997888384,193,27.0,1,True
+dao,arena.map,46,Weighted A* (w=1.5),0.072750000981614,28,27.0,1,True
+dao,arena.map,46,Weighted A* (w=2),0.0687090014253044,28,27.0,1,True
+dao,arena.map,46,Weighted A* (w=3),0.0658750013826647,28,27.0,1,True
+dao,arena.map,47,A*,0.0447089987574145,19,18.0,0,True
+dao,arena.map,47,Dijkstra,0.4459170013433322,276,18.0,0,True
+dao,arena.map,47,Bidirectional A*,6.231124998521409,606,18.0,0,True
+dao,arena.map,47,Theta*,0.2694580016395775,19,18.0,0,True
+dao,arena.map,47,Weighted A* (w=1),0.0454170003649778,19,18.0,0,True
+dao,arena.map,47,Weighted A* (w=1.5),0.0488749992655357,19,18.0,0,True
+dao,arena.map,47,Weighted A* (w=2),0.0468329999421257,19,18.0,0,True
+dao,arena.map,47,Weighted A* (w=3),0.0445419991592643,19,18.0,0,True
+dao,arena.map,48,A*,0.1385420000588055,70,21.0,5,True
+dao,arena.map,48,Dijkstra,1.2850000002799788,754,21.0,5,True
+dao,arena.map,48,Bidirectional A*,17.440542000258574,1233,21.0,5,True
+dao,arena.map,48,Theta*,0.2911250012402888,22,17.46424919657298,0,True
+dao,arena.map,48,Weighted A* (w=1),0.1398330005031312,70,21.0,5,True
+dao,arena.map,48,Weighted A* (w=1.5),0.052082999900449,22,21.0,5,True
+dao,arena.map,48,Weighted A* (w=2),0.0485830005345633,22,21.0,5,True
+dao,arena.map,48,Weighted A* (w=3),0.0468340003862977,22,21.0,5,True
+dao,arena.map,49,A*,0.3246249998483108,177,26.0,1,True
+dao,arena.map,49,Dijkstra,1.429958001608611,846,26.0,1,True
+dao,arena.map,49,Bidirectional A*,27.189917000214336,1911,26.0,1,True
+dao,arena.map,49,Theta*,0.2139999996870756,15,18.439088914585778,0,True
+dao,arena.map,49,Weighted A* (w=1),0.3239590005250647,177,26.0,1,True
+dao,arena.map,49,Weighted A* (w=1.5),0.0693749989295611,27,26.0,1,True
+dao,arena.map,49,Weighted A* (w=2),0.0652499984425958,27,26.0,1,True
+dao,arena.map,49,Weighted A* (w=3),0.0628750003670575,27,26.0,1,True
+dao,arena.map,50,A*,0.2419170014036353,128,22.0,1,True
+dao,arena.map,50,Dijkstra,1.4352909984154394,839,22.0,1,True
+dao,arena.map,50,Bidirectional A*,8.031125000343309,847,22.0,1,True
+dao,arena.map,50,Theta*,0.331958999595372,24,16.55294535724685,0,True
+dao,arena.map,50,Weighted A* (w=1),0.2457499995216494,128,22.0,1,True
+dao,arena.map,50,Weighted A* (w=1.5),0.0609159997111419,23,22.0,1,True
+dao,arena.map,50,Weighted A* (w=2),0.0576659986109007,23,22.0,1,True
+dao,arena.map,50,Weighted A* (w=3),0.0552910005353624,23,22.0,1,True
+da2,ht_mansion_n.map,1,A*,0.0300000010611256,8,4.0,1,True
+da2,ht_mansion_n.map,1,Dijkstra,0.0539590000698808,32,4.0,1,True
+da2,ht_mansion_n.map,1,Bidirectional A*,0.1366670003335457,29,4.0,1,True
+da2,ht_mansion_n.map,1,Theta*,0.0344999989465577,4,3.1622776601683795,0,True
+da2,ht_mansion_n.map,1,Weighted A* (w=1),0.0173750013345852,8,4.0,1,True
+da2,ht_mansion_n.map,1,Weighted A* (w=1.5),0.0120829990919446,5,4.0,1,True
+da2,ht_mansion_n.map,1,Weighted A* (w=2),0.0107910000224364,5,4.0,1,True
+da2,ht_mansion_n.map,1,Weighted A* (w=3),0.010083998859045,5,4.0,1,True
+da2,ht_mansion_n.map,2,A*,0.0129580002976581,6,3.0,1,True
+da2,ht_mansion_n.map,2,Dijkstra,0.0303750002785818,17,3.0,1,True
+da2,ht_mansion_n.map,2,Bidirectional A*,0.0623750001977896,14,3.0,1,True
+da2,ht_mansion_n.map,2,Theta*,0.0292080003418959,3,2.23606797749979,0,True
+da2,ht_mansion_n.map,2,Weighted A* (w=1),0.013667000530404,6,3.0,1,True
+da2,ht_mansion_n.map,2,Weighted A* (w=1.5),0.0092919999588048,4,3.0,1,True
+da2,ht_mansion_n.map,2,Weighted A* (w=2),0.0080000008892966,4,3.0,1,True
+da2,ht_mansion_n.map,2,Weighted A* (w=3),0.0074590006988728,4,3.0,1,True
+da2,ht_mansion_n.map,3,A*,0.0040830000216374,2,1.0,0,True
+da2,ht_mansion_n.map,3,Dijkstra,0.0057910001487471,3,1.0,0,True
+da2,ht_mansion_n.map,3,Bidirectional A*,0.006917000064277,1,1.0,0,True
+da2,ht_mansion_n.map,3,Theta*,0.0123339996207505,2,1.0,0,True
+da2,ht_mansion_n.map,3,Weighted A* (w=1),0.0038340003811754,2,1.0,0,True
+da2,ht_mansion_n.map,3,Weighted A* (w=1.5),0.0039170008676592,2,1.0,0,True
+da2,ht_mansion_n.map,3,Weighted A* (w=2),0.003374998414074,2,1.0,0,True
+da2,ht_mansion_n.map,3,Weighted A* (w=3),0.0032080006349133,2,1.0,0,True
+da2,ht_mansion_n.map,4,A*,0.0245410010393243,12,5.0,1,True
+da2,ht_mansion_n.map,4,Dijkstra,0.0678750002407468,41,5.0,1,True
+da2,ht_mansion_n.map,4,Bidirectional A*,0.2725000013015233,55,5.0,1,True
+da2,ht_mansion_n.map,4,Theta*,0.0308750004478497,4,3.605551275463989,0,True
+da2,ht_mansion_n.map,4,Weighted A* (w=1),0.0247919997491408,12,5.0,1,True
+da2,ht_mansion_n.map,4,Weighted A* (w=1.5),0.0137920014822157,6,5.0,1,True
+da2,ht_mansion_n.map,4,Weighted A* (w=2),0.0126249997265404,6,5.0,1,True
+da2,ht_mansion_n.map,4,Weighted A* (w=3),0.0123329991765785,6,5.0,1,True
+da2,ht_mansion_n.map,5,A*,0.0124159996630623,6,3.0,1,True
+da2,ht_mansion_n.map,5,Dijkstra,0.0307090012938715,18,3.0,1,True
+da2,ht_mansion_n.map,5,Bidirectional A*,0.0573329998587723,14,3.0,1,True
+da2,ht_mansion_n.map,5,Theta*,0.0203330000658752,3,2.23606797749979,0,True
+da2,ht_mansion_n.map,5,Weighted A* (w=1),0.012542001059046,6,3.0,1,True
+da2,ht_mansion_n.map,5,Weighted A* (w=1.5),0.0085419997049029,4,3.0,1,True
+da2,ht_mansion_n.map,5,Weighted A* (w=2),0.0074169984145555,4,3.0,1,True
+da2,ht_mansion_n.map,5,Weighted A* (w=3),0.0072910006565507,4,3.0,1,True
+da2,ht_mansion_n.map,6,A*,0.0039169990486698,2,1.0,0,True
+da2,ht_mansion_n.map,6,Dijkstra,0.0049999998736893,3,1.0,0,True
+da2,ht_mansion_n.map,6,Bidirectional A*,0.0056249991757795,1,1.0,0,True
+da2,ht_mansion_n.map,6,Theta*,0.0113330006570322,2,1.0,0,True
+da2,ht_mansion_n.map,6,Weighted A* (w=1),0.0037499994505196,2,1.0,0,True
+da2,ht_mansion_n.map,6,Weighted A* (w=1.5),0.003833998562186,2,1.0,0,True
+da2,ht_mansion_n.map,6,Weighted A* (w=2),0.0034169988794019,2,1.0,0,True
+da2,ht_mansion_n.map,6,Weighted A* (w=3),0.0031250001484295,2,1.0,0,True
+da2,ht_mansion_n.map,7,A*,0.019708000763785,9,4.0,1,True
+da2,ht_mansion_n.map,7,Dijkstra,0.0651250011287629,38,4.0,1,True
+da2,ht_mansion_n.map,7,Bidirectional A*,0.1501669994468102,32,4.0,1,True
+da2,ht_mansion_n.map,7,Theta*,0.0227500004257308,3,2.8284271247461903,0,True
+da2,ht_mansion_n.map,7,Weighted A* (w=1),0.0197909994312794,9,4.0,1,True
+da2,ht_mansion_n.map,7,Weighted A* (w=1.5),0.0122080000437563,5,4.0,1,True
+da2,ht_mansion_n.map,7,Weighted A* (w=2),0.010708001354942,5,4.0,1,True
+da2,ht_mansion_n.map,7,Weighted A* (w=3),0.0101669993455288,5,4.0,1,True
+da2,ht_mansion_n.map,8,A*,0.0129580002976581,6,3.0,1,True
+da2,ht_mansion_n.map,8,Dijkstra,0.037499999962165,22,3.0,1,True
+da2,ht_mansion_n.map,8,Bidirectional A*,0.033875001463457,9,3.0,1,True
+da2,ht_mansion_n.map,8,Theta*,0.0206669992621755,3,2.23606797749979,0,True
+da2,ht_mansion_n.map,8,Weighted A* (w=1),0.0131670003611361,6,3.0,1,True
+da2,ht_mansion_n.map,8,Weighted A* (w=1.5),0.0084580005932366,4,3.0,1,True
+da2,ht_mansion_n.map,8,Weighted A* (w=2),0.0077919994510011,4,3.0,1,True
+da2,ht_mansion_n.map,8,Weighted A* (w=3),0.0075839998316951,4,3.0,1,True
+da2,ht_mansion_n.map,9,A*,0.0036660003388533,2,1.0,0,True
+da2,ht_mansion_n.map,9,Dijkstra,0.0048330002755392,3,1.0,0,True
+da2,ht_mansion_n.map,9,Bidirectional A*,0.0056250009947689,1,1.0,0,True
+da2,ht_mansion_n.map,9,Theta*,0.0114579997898545,2,1.0,0,True
+da2,ht_mansion_n.map,9,Weighted A* (w=1),0.0034580007195472,2,1.0,0,True
+da2,ht_mansion_n.map,9,Weighted A* (w=1.5),0.0036670007830252,2,1.0,0,True
+da2,ht_mansion_n.map,9,Weighted A* (w=2),0.0032499992812518,2,1.0,0,True
+da2,ht_mansion_n.map,9,Weighted A* (w=3),0.0031250001484295,2,1.0,0,True
+da2,ht_mansion_n.map,10,A*,0.0121250013762619,6,3.0,1,True
+da2,ht_mansion_n.map,10,Dijkstra,0.0252080008067423,15,3.0,1,True
+da2,ht_mansion_n.map,10,Bidirectional A*,0.0502909988426836,13,3.0,1,True
+da2,ht_mansion_n.map,10,Theta*,0.0170410003192955,3,2.23606797749979,0,True
+da2,ht_mansion_n.map,10,Weighted A* (w=1),0.0122090004879282,6,3.0,1,True
+da2,ht_mansion_n.map,10,Weighted A* (w=1.5),0.008082999556791,4,3.0,1,True
+da2,ht_mansion_n.map,10,Weighted A* (w=2),0.0073330011218786,4,3.0,1,True
+da2,ht_mansion_n.map,10,Weighted A* (w=3),0.0070000005507608,4,3.0,1,True
+da2,ht_mansion_n.map,11,A*,0.0346670003636973,16,8.0,1,True
+da2,ht_mansion_n.map,11,Dijkstra,0.176250001459266,107,8.0,1,True
+da2,ht_mansion_n.map,11,Bidirectional A*,0.7974170002853498,133,8.0,1,True
+da2,ht_mansion_n.map,11,Theta*,0.0770000006014015,8,7.0710678118654755,0,True
+da2,ht_mansion_n.map,11,Weighted A* (w=1),0.0357919998350553,16,8.0,1,True
+da2,ht_mansion_n.map,11,Weighted A* (w=1.5),0.0232080001296708,9,8.0,1,True
+da2,ht_mansion_n.map,11,Weighted A* (w=2),0.0213340008485829,9,8.0,1,True
+da2,ht_mansion_n.map,11,Weighted A* (w=3),0.0198749985429458,9,8.0,1,True
+da2,ht_mansion_n.map,12,A*,0.0202080009330529,8,7.0,0,True
+da2,ht_mansion_n.map,12,Dijkstra,0.1445410016458481,85,7.0,0,True
+da2,ht_mansion_n.map,12,Bidirectional A*,0.5096660006529419,91,7.0,0,True
+da2,ht_mansion_n.map,12,Theta*,0.0779590009187813,8,7.0,0,True
+da2,ht_mansion_n.map,12,Weighted A* (w=1),0.0196250002773012,8,7.0,0,True
+da2,ht_mansion_n.map,12,Weighted A* (w=1.5),0.0200829999812413,8,7.0,0,True
+da2,ht_mansion_n.map,12,Weighted A* (w=2),0.0185839999176096,8,7.0,0,True
+da2,ht_mansion_n.map,12,Weighted A* (w=3),0.0177910005731973,8,7.0,0,True
+da2,ht_mansion_n.map,13,A*,0.022207999791135,10,5.0,1,True
+da2,ht_mansion_n.map,13,Dijkstra,0.0832919995445991,49,5.0,1,True
+da2,ht_mansion_n.map,13,Bidirectional A*,0.2604999990580836,51,5.0,1,True
+da2,ht_mansion_n.map,13,Theta*,0.0401670004066545,5,4.123105625617661,0,True
+da2,ht_mansion_n.map,13,Weighted A* (w=1),0.0207499997486593,10,5.0,1,True
+da2,ht_mansion_n.map,13,Weighted A* (w=1.5),0.0868329989316407,6,5.0,1,True
+da2,ht_mansion_n.map,13,Weighted A* (w=2),0.0135410009534098,6,5.0,1,True
+da2,ht_mansion_n.map,13,Weighted A* (w=3),0.0122499986900947,6,5.0,1,True
+da2,ht_mansion_n.map,14,A*,0.0695830003678565,35,10.0,1,True
+da2,ht_mansion_n.map,14,Dijkstra,0.2604590008559171,153,10.0,1,True
+da2,ht_mansion_n.map,14,Bidirectional A*,0.8794580007815966,181,10.0,1,True
+da2,ht_mansion_n.map,14,Theta*,0.0675419996696291,7,7.211102550927978,0,True
+da2,ht_mansion_n.map,14,Weighted A* (w=1),0.0675409992254572,35,10.0,1,True
+da2,ht_mansion_n.map,14,Weighted A* (w=1.5),0.0248340002144686,11,10.0,1,True
+da2,ht_mansion_n.map,14,Weighted A* (w=2),0.0238339998759329,11,10.0,1,True
+da2,ht_mansion_n.map,14,Weighted A* (w=3),0.0225410003622528,11,10.0,1,True
+da2,ht_mansion_n.map,15,A*,0.0202080009330529,8,7.0,0,True
+da2,ht_mansion_n.map,15,Dijkstra,0.1348749992757802,79,7.0,0,True
+da2,ht_mansion_n.map,15,Bidirectional A*,0.5182920012885006,92,7.0,0,True
+da2,ht_mansion_n.map,15,Theta*,0.0766670000302838,8,7.0,0,True
+da2,ht_mansion_n.map,15,Weighted A* (w=1),0.0200410013349028,8,7.0,0,True
+da2,ht_mansion_n.map,15,Weighted A* (w=1.5),0.0222910002776188,8,7.0,0,True
+da2,ht_mansion_n.map,15,Weighted A* (w=2),0.0189999991562217,8,7.0,0,True
+da2,ht_mansion_n.map,15,Weighted A* (w=3),0.0184590007847873,8,7.0,0,True
+da2,ht_mansion_n.map,16,A*,0.0584999997954582,28,9.0,1,True
+da2,ht_mansion_n.map,16,Dijkstra,0.2810000005410984,166,9.0,1,True
+da2,ht_mansion_n.map,16,Bidirectional A*,1.5300420000130543,217,9.0,1,True
+da2,ht_mansion_n.map,16,Theta*,0.0729999992472585,8,6.708203932499369,0,True
+da2,ht_mansion_n.map,16,Weighted A* (w=1),0.0578330000280402,28,9.0,1,True
+da2,ht_mansion_n.map,16,Weighted A* (w=1.5),0.0247090010816464,10,9.0,1,True
+da2,ht_mansion_n.map,16,Weighted A* (w=2),0.0232919992413371,10,9.0,1,True
+da2,ht_mansion_n.map,16,Weighted A* (w=3),0.022207999791135,10,9.0,1,True
+da2,ht_mansion_n.map,17,A*,0.0717919992894167,36,10.0,1,True
+da2,ht_mansion_n.map,17,Dijkstra,0.3559169999789446,191,10.0,1,True
+da2,ht_mansion_n.map,17,Bidirectional A*,2.2480000006908085,279,10.0,1,True
+da2,ht_mansion_n.map,17,Theta*,0.0627080007689073,6,7.0710678118654755,0,True
+da2,ht_mansion_n.map,17,Weighted A* (w=1),0.0744159988244064,36,10.0,1,True
+da2,ht_mansion_n.map,17,Weighted A* (w=1.5),0.0287090006168,11,10.0,1,True
+da2,ht_mansion_n.map,17,Weighted A* (w=2),0.0274169997283024,11,10.0,1,True
+da2,ht_mansion_n.map,17,Weighted A* (w=3),0.0260839988186489,11,10.0,1,True
+da2,ht_mansion_n.map,18,A*,0.0209169993468094,8,7.0,0,True
+da2,ht_mansion_n.map,18,Dijkstra,0.1452080014132661,86,7.0,0,True
+da2,ht_mansion_n.map,18,Bidirectional A*,0.6300839995674323,101,7.0,0,True
+da2,ht_mansion_n.map,18,Theta*,0.0793330000306014,8,7.0,0,True
+da2,ht_mansion_n.map,18,Weighted A* (w=1),0.0202499995793914,8,7.0,0,True
+da2,ht_mansion_n.map,18,Weighted A* (w=1.5),0.0200419999600853,8,7.0,0,True
+da2,ht_mansion_n.map,18,Weighted A* (w=2),0.0187500008905772,8,7.0,0,True
+da2,ht_mansion_n.map,18,Weighted A* (w=3),0.0177080000867135,8,7.0,0,True
+da2,ht_mansion_n.map,19,A*,0.0427089998993324,20,7.0,1,True
+da2,ht_mansion_n.map,19,Dijkstra,0.164625000252272,97,7.0,1,True
+da2,ht_mansion_n.map,19,Bidirectional A*,0.5450839998957235,108,7.0,1,True
+da2,ht_mansion_n.map,19,Theta*,0.0442920008936198,5,5.0,0,True
+da2,ht_mansion_n.map,19,Weighted A* (w=1),0.0411659984820289,20,7.0,1,True
+da2,ht_mansion_n.map,19,Weighted A* (w=1.5),0.0195829998119734,8,7.0,1,True
+da2,ht_mansion_n.map,19,Weighted A* (w=2),0.0177920010173693,8,7.0,1,True
+da2,ht_mansion_n.map,19,Weighted A* (w=3),0.0175840013980632,8,7.0,1,True
+da2,ht_mansion_n.map,20,A*,0.0412090012105181,21,8.0,1,True
+da2,ht_mansion_n.map,20,Dijkstra,0.1501250008004717,90,8.0,1,True
+da2,ht_mansion_n.map,20,Bidirectional A*,0.627500001428416,125,8.0,1,True
+da2,ht_mansion_n.map,20,Theta*,0.0632909996056696,7,6.324555320336759,0,True
+da2,ht_mansion_n.map,20,Weighted A* (w=1),0.0415419999626465,21,8.0,1,True
+da2,ht_mansion_n.map,20,Weighted A* (w=1.5),0.021083000319777,9,8.0,1,True
+da2,ht_mansion_n.map,20,Weighted A* (w=2),0.0187500008905772,9,8.0,1,True
+da2,ht_mansion_n.map,20,Weighted A* (w=3),0.0178330010385252,9,8.0,1,True
+da2,ht_mansion_n.map,21,A*,0.0419170009990921,20,10.0,1,True
+da2,ht_mansion_n.map,21,Dijkstra,0.34566599970276,203,10.0,1,True
+da2,ht_mansion_n.map,21,Bidirectional A*,1.4904580002621517,218,10.0,1,True
+da2,ht_mansion_n.map,21,Theta*,0.10416700024507,10,9.055385138137416,0,True
+da2,ht_mansion_n.map,21,Weighted A* (w=1),0.0435829988418845,20,10.0,1,True
+da2,ht_mansion_n.map,21,Weighted A* (w=1.5),0.0273330006166361,11,10.0,1,True
+da2,ht_mansion_n.map,21,Weighted A* (w=2),0.0260830001934664,11,10.0,1,True
+da2,ht_mansion_n.map,21,Weighted A* (w=3),0.0250829998549306,11,10.0,1,True
+da2,ht_mansion_n.map,22,A*,0.0450419993285322,22,11.0,1,True
+da2,ht_mansion_n.map,22,Dijkstra,0.1195410004584118,74,11.0,1,True
+da2,ht_mansion_n.map,22,Bidirectional A*,0.7812919993739342,156,11.0,1,True
+da2,ht_mansion_n.map,22,Theta*,0.1008330000331625,11,10.04987562112089,0,True
+da2,ht_mansion_n.map,22,Weighted A* (w=1),0.043084000935778,22,11.0,1,True
+da2,ht_mansion_n.map,22,Weighted A* (w=1.5),0.0295000008918577,12,11.0,1,True
+da2,ht_mansion_n.map,22,Weighted A* (w=2),0.0279590003628982,12,11.0,1,True
+da2,ht_mansion_n.map,22,Weighted A* (w=3),0.0264169993897667,12,11.0,1,True
+da2,ht_mansion_n.map,23,A*,0.1159170005848864,60,14.0,1,True
+da2,ht_mansion_n.map,23,Dijkstra,0.3907500013156095,234,14.0,1,True
+da2,ht_mansion_n.map,23,Bidirectional A*,3.3726249985193135,461,14.0,1,True
+da2,ht_mansion_n.map,23,Theta*,0.1059170008375076,10,10.295630140987,0,True
+da2,ht_mansion_n.map,23,Weighted A* (w=1),0.1157919996330747,60,14.0,1,True
+da2,ht_mansion_n.map,23,Weighted A* (w=1.5),0.038166999729583,15,14.0,1,True
+da2,ht_mansion_n.map,23,Weighted A* (w=2),0.0350830014212988,15,14.0,1,True
+da2,ht_mansion_n.map,23,Weighted A* (w=3),0.0339580001309514,15,14.0,1,True
+da2,ht_mansion_n.map,24,A*,0.0823329992272192,44,13.0,8,True
+da2,ht_mansion_n.map,24,Dijkstra,0.219874998947489,134,13.0,8,True
+da2,ht_mansion_n.map,24,Bidirectional A*,0.9932500015565892,213,13.0,8,True
+da2,ht_mansion_n.map,24,Theta*,0.0741670010029338,8,9.219544457292889,0,True
+da2,ht_mansion_n.map,24,Weighted A* (w=1),0.0829580003482988,44,13.0,8,True
+da2,ht_mansion_n.map,24,Weighted A* (w=1.5),0.0289169984171167,14,13.0,8,True
+da2,ht_mansion_n.map,24,Weighted A* (w=2),0.0270419986918568,14,13.0,8,True
+da2,ht_mansion_n.map,24,Weighted A* (w=3),0.0257089996011927,14,13.0,8,True
+da2,ht_mansion_n.map,25,A*,0.1695829996606335,72,15.0,1,True
+da2,ht_mansion_n.map,25,Dijkstra,0.6338749990391079,369,15.0,1,True
+da2,ht_mansion_n.map,25,Bidirectional A*,6.2697499997739214,658,15.0,1,True
+da2,ht_mansion_n.map,25,Theta*,0.1029169998219003,9,10.63014581273465,0,True
+da2,ht_mansion_n.map,25,Weighted A* (w=1),0.1447499998903367,72,15.0,1,True
+da2,ht_mansion_n.map,25,Weighted A* (w=1.5),0.0431250009569339,16,15.0,1,True
+da2,ht_mansion_n.map,25,Weighted A* (w=2),0.0405829996452666,16,15.0,1,True
+da2,ht_mansion_n.map,25,Weighted A* (w=3),0.0386669998988509,16,15.0,1,True
+da2,ht_mansion_n.map,26,A*,0.0896249985089525,44,13.0,1,True
+da2,ht_mansion_n.map,26,Dijkstra,0.3146670005662599,190,13.0,1,True
+da2,ht_mansion_n.map,26,Bidirectional A*,2.9765830004180316,391,13.0,1,True
+da2,ht_mansion_n.map,26,Theta*,0.1393750007991911,12,10.44030650891055,0,True
+da2,ht_mansion_n.map,26,Weighted A* (w=1),0.0896249985089525,44,13.0,1,True
+da2,ht_mansion_n.map,26,Weighted A* (w=1.5),0.0364169991371454,14,13.0,1,True
+da2,ht_mansion_n.map,26,Weighted A* (w=2),0.0349590009136591,14,13.0,1,True
+da2,ht_mansion_n.map,26,Weighted A* (w=3),0.0330839993694098,14,13.0,1,True
+da2,ht_mansion_n.map,27,A*,0.0795830001152353,40,12.0,1,True
+da2,ht_mansion_n.map,27,Dijkstra,0.2172089989471715,134,12.0,1,True
+da2,ht_mansion_n.map,27,Bidirectional A*,1.6693340003257615,273,12.0,1,True
+da2,ht_mansion_n.map,27,Theta*,0.1078750010492513,10,9.486832980505138,0,True
+da2,ht_mansion_n.map,27,Weighted A* (w=1),0.0798340006440412,40,12.0,1,True
+da2,ht_mansion_n.map,27,Weighted A* (w=1.5),0.0322500000038417,13,12.0,1,True
+da2,ht_mansion_n.map,27,Weighted A* (w=2),0.0306669990095542,13,12.0,1,True
+da2,ht_mansion_n.map,27,Weighted A* (w=3),0.0295829995593521,13,12.0,1,True
+da2,ht_mansion_n.map,28,A*,0.0913750009203795,45,12.0,1,True
+da2,ht_mansion_n.map,28,Dijkstra,0.4128330001549329,241,12.0,1,True
+da2,ht_mansion_n.map,28,Bidirectional A*,1.6807079991849605,257,12.0,1,True
+da2,ht_mansion_n.map,28,Theta*,0.1129169995692791,11,8.94427190999916,0,True
+da2,ht_mansion_n.map,28,Weighted A* (w=1),0.0893340002221521,45,12.0,1,True
+da2,ht_mansion_n.map,28,Weighted A* (w=1.5),0.0317499998345738,13,12.0,1,True
+da2,ht_mansion_n.map,28,Weighted A* (w=2),0.029415999961202,13,12.0,1,True
+da2,ht_mansion_n.map,28,Weighted A* (w=3),0.0282080000033602,13,12.0,1,True
+da2,ht_mansion_n.map,29,A*,0.0426669994340045,20,10.0,1,True
+da2,ht_mansion_n.map,29,Dijkstra,0.2917909987445455,176,10.0,1,True
+da2,ht_mansion_n.map,29,Bidirectional A*,1.942249999046908,248,10.0,1,True
+da2,ht_mansion_n.map,29,Theta*,0.1102909991459455,10,9.055385138137416,0,True
+da2,ht_mansion_n.map,29,Weighted A* (w=1),0.044207999962964,20,10.0,1,True
+da2,ht_mansion_n.map,29,Weighted A* (w=1.5),0.0288329993054503,11,10.0,1,True
+da2,ht_mansion_n.map,29,Weighted A* (w=2),0.0320830004056915,11,10.0,1,True
+da2,ht_mansion_n.map,29,Weighted A* (w=3),0.0253750004048924,11,10.0,1,True
+da2,ht_mansion_n.map,30,A*,0.0476670011266833,21,9.0,4,True
+da2,ht_mansion_n.map,30,Dijkstra,0.2122080004482995,101,9.0,2,True
+da2,ht_mansion_n.map,30,Bidirectional A*,0.3885000005539041,81,9.0,4,True
+da2,ht_mansion_n.map,30,Theta*,0.0966250008787028,15,6.841619252963779,2,True
+da2,ht_mansion_n.map,30,Weighted A* (w=1),0.0414169990108348,21,9.0,4,True
+da2,ht_mansion_n.map,30,Weighted A* (w=1.5),0.0314999997499398,15,9.0,4,True
+da2,ht_mansion_n.map,30,Weighted A* (w=2),0.0291669985017506,15,9.0,4,True
+da2,ht_mansion_n.map,30,Weighted A* (w=3),0.0283339995803544,15,9.0,4,True
+da2,ht_mansion_n.map,31,A*,0.2342919997317949,117,20.0,1,True
+da2,ht_mansion_n.map,31,Dijkstra,0.8661249994474929,517,20.0,1,True
+da2,ht_mansion_n.map,31,Bidirectional A*,8.583790999182384,930,20.0,1,True
+da2,ht_mansion_n.map,31,Theta*,0.1720000000204891,13,14.422205101855956,0,True
+da2,ht_mansion_n.map,31,Weighted A* (w=1),0.2321249994565732,117,20.0,1,True
+da2,ht_mansion_n.map,31,Weighted A* (w=1.5),0.0567499992030207,21,20.0,1,True
+da2,ht_mansion_n.map,31,Weighted A* (w=2),0.054333999287337,21,20.0,1,True
+da2,ht_mansion_n.map,31,Weighted A* (w=3),0.0526670010003726,21,20.0,1,True
+da2,ht_mansion_n.map,32,A*,0.1703340003587072,89,18.0,1,True
+da2,ht_mansion_n.map,32,Dijkstra,0.6967910012463108,415,18.0,1,True
+da2,ht_mansion_n.map,32,Bidirectional A*,5.530332999114762,689,18.0,1,True
+da2,ht_mansion_n.map,32,Theta*,0.1317919995926786,11,12.806248474865695,0,True
+da2,ht_mansion_n.map,32,Weighted A* (w=1),0.1731249994918471,89,18.0,1,True
+da2,ht_mansion_n.map,32,Weighted A* (w=1.5),0.0511660000483971,19,18.0,1,True
+da2,ht_mansion_n.map,32,Weighted A* (w=2),0.0477499997941777,19,18.0,1,True
+da2,ht_mansion_n.map,32,Weighted A* (w=3),0.0458749982499284,19,18.0,1,True
+da2,ht_mansion_n.map,33,A*,0.0875829991855425,42,15.0,1,True
+da2,ht_mansion_n.map,33,Dijkstra,0.5444590005936334,323,15.0,1,True
+da2,ht_mansion_n.map,33,Bidirectional A*,4.941667000821326,547,15.0,1,True
+da2,ht_mansion_n.map,33,Theta*,0.1742920012475224,14,13.152946437965904,0,True
+da2,ht_mansion_n.map,33,Weighted A* (w=1),0.0874159995873924,42,15.0,1,True
+da2,ht_mansion_n.map,33,Weighted A* (w=1.5),0.0416250004491303,16,15.0,1,True
+da2,ht_mansion_n.map,33,Weighted A* (w=2),0.0394170001527527,16,15.0,1,True
+da2,ht_mansion_n.map,33,Weighted A* (w=3),0.0378749991796212,16,15.0,1,True
+da2,ht_mansion_n.map,34,A*,0.0437079997936962,20,13.0,2,True
+da2,ht_mansion_n.map,34,Dijkstra,0.2539590004744241,155,13.0,2,True
+da2,ht_mansion_n.map,34,Bidirectional A*,1.6689170006429777,265,13.0,2,True
+da2,ht_mansion_n.map,34,Theta*,0.1190829989354824,13,12.041594578792296,0,True
+da2,ht_mansion_n.map,34,Weighted A* (w=1),0.0425829985033487,20,13.0,2,True
+da2,ht_mansion_n.map,34,Weighted A* (w=1.5),0.0325830005749594,14,13.0,2,True
+da2,ht_mansion_n.map,34,Weighted A* (w=2),0.0300419997074641,14,13.0,2,True
+da2,ht_mansion_n.map,34,Weighted A* (w=3),0.02916700032074,14,13.0,2,True
+da2,ht_mansion_n.map,35,A*,0.1927909997903043,100,20.0,5,True
+da2,ht_mansion_n.map,35,Dijkstra,0.8040419997996651,476,20.0,5,True
+da2,ht_mansion_n.map,35,Bidirectional A*,8.226416999605135,893,20.0,5,True
+da2,ht_mansion_n.map,35,Theta*,0.1497499997640261,12,14.212670403551895,0,True
+da2,ht_mansion_n.map,35,Weighted A* (w=1),0.1947500004462199,100,20.0,5,True
+da2,ht_mansion_n.map,35,Weighted A* (w=1.5),0.0587500016990816,25,20.0,5,True
+da2,ht_mansion_n.map,35,Weighted A* (w=2),0.0546660012332722,25,20.0,5,True
+da2,ht_mansion_n.map,35,Weighted A* (w=3),0.0528749988006893,25,20.0,5,True
+da2,ht_mansion_n.map,36,A*,0.1759160004439763,90,17.0,1,True
+da2,ht_mansion_n.map,36,Dijkstra,0.8149169989337679,469,17.0,1,True
+da2,ht_mansion_n.map,36,Bidirectional A*,8.179333999578375,809,17.0,1,True
+da2,ht_mansion_n.map,36,Theta*,0.116042001536698,10,12.041594578792296,0,True
+da2,ht_mansion_n.map,36,Weighted A* (w=1),0.1731249994918471,90,17.0,1,True
+da2,ht_mansion_n.map,36,Weighted A* (w=1.5),0.046249999286374,18,17.0,1,True
+da2,ht_mansion_n.map,36,Weighted A* (w=2),0.0425419984821928,18,17.0,1,True
+da2,ht_mansion_n.map,36,Weighted A* (w=3),0.0413750003644963,18,17.0,1,True
+da2,ht_mansion_n.map,37,A*,0.0905830002011498,42,15.0,1,True
+da2,ht_mansion_n.map,37,Dijkstra,0.3537920001690509,209,15.0,1,True
+da2,ht_mansion_n.map,37,Bidirectional A*,3.2579999988229247,435,15.0,1,True
+da2,ht_mansion_n.map,37,Theta*,0.1841659995989175,14,13.152946437965904,0,True
+da2,ht_mansion_n.map,37,Weighted A* (w=1),0.0878329992701765,42,15.0,1,True
+da2,ht_mansion_n.map,37,Weighted A* (w=1.5),0.0413340003433404,16,15.0,1,True
+da2,ht_mansion_n.map,37,Weighted A* (w=2),0.0388750013371463,16,15.0,1,True
+da2,ht_mansion_n.map,37,Weighted A* (w=3),0.0374169994756812,16,15.0,1,True
+da2,ht_mansion_n.map,38,A*,0.1095000006898772,56,16.0,5,True
+da2,ht_mansion_n.map,38,Dijkstra,0.6869170010759262,406,16.0,3,True
+da2,ht_mansion_n.map,38,Bidirectional A*,4.280041999663808,504,16.0,5,True
+da2,ht_mansion_n.map,38,Theta*,0.2732499997364357,35,12.084925779295894,1,True
+da2,ht_mansion_n.map,38,Weighted A* (w=1),0.110250000943779,56,16.0,5,True
+da2,ht_mansion_n.map,38,Weighted A* (w=1.5),0.0452499989478383,18,16.0,5,True
+da2,ht_mansion_n.map,38,Weighted A* (w=2),0.0423749988840427,18,16.0,5,True
+da2,ht_mansion_n.map,38,Weighted A* (w=3),0.0409589993068948,18,16.0,5,True
+da2,ht_mansion_n.map,39,A*,0.1320000010309741,66,18.0,6,True
+da2,ht_mansion_n.map,39,Dijkstra,0.8391249994019745,487,18.0,6,True
+da2,ht_mansion_n.map,39,Bidirectional A*,5.545750000237604,643,18.0,6,True
+da2,ht_mansion_n.map,39,Theta*,0.1490829999966081,18,13.899494936611664,1,True
+da2,ht_mansion_n.map,39,Weighted A* (w=1),0.1283749988942872,66,18.0,6,True
+da2,ht_mansion_n.map,39,Weighted A* (w=1.5),0.0729579987819306,34,18.0,6,True
+da2,ht_mansion_n.map,39,Weighted A* (w=2),0.0735410012566717,36,18.0,6,True
+da2,ht_mansion_n.map,39,Weighted A* (w=3),0.0808340009825769,41,18.0,6,True
+da2,ht_mansion_n.map,40,A*,0.2509169989934889,132,21.0,1,True
+da2,ht_mansion_n.map,40,Dijkstra,0.5771249998360872,349,21.0,1,True
+da2,ht_mansion_n.map,40,Bidirectional A*,5.065499999545864,727,21.0,1,True
+da2,ht_mansion_n.map,40,Theta*,0.1568749994476093,12,14.866068747318506,0,True
+da2,ht_mansion_n.map,40,Weighted A* (w=1),0.2538330008974299,132,21.0,1,True
+da2,ht_mansion_n.map,40,Weighted A* (w=1.5),0.0556670001969905,22,21.0,1,True
+da2,ht_mansion_n.map,40,Weighted A* (w=2),0.0512080005137249,22,21.0,1,True
+da2,ht_mansion_n.map,40,Weighted A* (w=3),0.0496249995194375,22,21.0,1,True
+da2,ht_mansion_n.map,41,A*,0.2191250005125766,116,21.0,1,True
+da2,ht_mansion_n.map,41,Dijkstra,0.5987090007693041,365,21.0,1,True
+da2,ht_mansion_n.map,41,Bidirectional A*,7.555792000857764,887,21.0,1,True
+da2,ht_mansion_n.map,41,Theta*,0.2538329990784405,20,15.652475842498529,0,True
+da2,ht_mansion_n.map,41,Weighted A* (w=1),0.219207999180071,116,21.0,1,True
+da2,ht_mansion_n.map,41,Weighted A* (w=1.5),0.0569169988011708,22,21.0,1,True
+da2,ht_mansion_n.map,41,Weighted A* (w=2),0.0534999999217689,22,21.0,1,True
+da2,ht_mansion_n.map,41,Weighted A* (w=3),0.0522080008522607,22,21.0,1,True
+da2,ht_mansion_n.map,42,A*,0.236917001529946,124,21.0,1,True
+da2,ht_mansion_n.map,42,Dijkstra,0.8348330011358485,487,21.0,1,True
+da2,ht_mansion_n.map,42,Bidirectional A*,8.970207998572732,975,21.0,1,True
+da2,ht_mansion_n.map,42,Theta*,0.2200829985667951,16,15.264337522473747,0,True
+da2,ht_mansion_n.map,42,Weighted A* (w=1),0.2392919996054843,124,21.0,1,True
+da2,ht_mansion_n.map,42,Weighted A* (w=1.5),0.0589170012972317,22,21.0,1,True
+da2,ht_mansion_n.map,42,Weighted A* (w=2),0.0540829987585311,22,21.0,1,True
+da2,ht_mansion_n.map,42,Weighted A* (w=3),0.0519579989486373,22,21.0,1,True
+da2,ht_mansion_n.map,43,A*,0.1629999987926567,86,22.0,5,True
+da2,ht_mansion_n.map,43,Dijkstra,0.8039580006879987,472,22.0,5,True
+da2,ht_mansion_n.map,43,Bidirectional A*,3.110499999820604,436,22.0,8,True
+da2,ht_mansion_n.map,43,Theta*,0.2886660004151054,42,15.850294765860616,1,True
+da2,ht_mansion_n.map,43,Weighted A* (w=1),0.1617500001884764,86,22.0,5,True
+da2,ht_mansion_n.map,43,Weighted A* (w=1.5),0.1139589985541533,56,22.0,5,True
+da2,ht_mansion_n.map,43,Weighted A* (w=2),0.1107090010918909,56,22.0,5,True
+da2,ht_mansion_n.map,43,Weighted A* (w=3),0.0925420008570654,48,22.0,5,True
+da2,ht_mansion_n.map,44,A*,0.1197909987240564,59,21.0,7,True
+da2,ht_mansion_n.map,44,Dijkstra,0.5001669997000135,301,21.0,5,True
+da2,ht_mansion_n.map,44,Bidirectional A*,4.5553330000984715,575,21.0,7,True
+da2,ht_mansion_n.map,44,Theta*,0.1644589992793044,22,15.505046212075657,2,True
+da2,ht_mansion_n.map,44,Weighted A* (w=1),0.1241670015588169,59,21.0,7,True
+da2,ht_mansion_n.map,44,Weighted A* (w=1.5),0.0619169986748602,28,21.0,7,True
+da2,ht_mansion_n.map,44,Weighted A* (w=2),0.059040999985882,28,21.0,7,True
+da2,ht_mansion_n.map,44,Weighted A* (w=3),0.0524579991179052,25,21.0,7,True
+da2,ht_mansion_n.map,45,A*,0.1383329999953275,71,19.0,3,True
+da2,ht_mansion_n.map,45,Dijkstra,0.7676670011278475,452,19.0,3,True
+da2,ht_mansion_n.map,45,Bidirectional A*,7.232709000163595,784,19.0,3,True
+da2,ht_mansion_n.map,45,Theta*,0.2150830005120951,17,15.01568407110854,0,True
+da2,ht_mansion_n.map,45,Weighted A* (w=1),0.1387909996992675,71,19.0,3,True
+da2,ht_mansion_n.map,45,Weighted A* (w=1.5),0.0507500008097849,21,19.0,3,True
+da2,ht_mansion_n.map,45,Weighted A* (w=2),0.0468750004074536,21,19.0,3,True
+da2,ht_mansion_n.map,45,Weighted A* (w=3),0.0457500009360956,21,19.0,3,True
+da2,ht_mansion_n.map,46,A*,0.2742090000538155,135,22.0,1,True
+da2,ht_mansion_n.map,46,Dijkstra,0.8737500011193333,511,22.0,1,True
+da2,ht_mansion_n.map,46,Bidirectional A*,12.96145800006343,1195,22.0,1,True
+da2,ht_mansion_n.map,46,Theta*,0.2304169993294635,17,16.1245154965971,0,True
+da2,ht_mansion_n.map,46,Weighted A* (w=1),0.262999999904423,135,22.0,1,True
+da2,ht_mansion_n.map,46,Weighted A* (w=1.5),0.0659159995848313,23,22.0,1,True
+da2,ht_mansion_n.map,46,Weighted A* (w=2),0.0560000007681082,23,22.0,1,True
+da2,ht_mansion_n.map,46,Weighted A* (w=3),0.0536249990545911,23,22.0,1,True
+da2,ht_mansion_n.map,47,A*,0.2549999990151264,136,23.0,1,True
+da2,ht_mansion_n.map,47,Dijkstra,1.2037920005241176,694,23.0,1,True
+da2,ht_mansion_n.map,47,Bidirectional A*,10.772249999718042,1126,23.0,1,True
+da2,ht_mansion_n.map,47,Theta*,0.3475000012258533,28,17.46424919657298,0,True
+da2,ht_mansion_n.map,47,Weighted A* (w=1),0.2585839993116678,136,23.0,1,True
+da2,ht_mansion_n.map,47,Weighted A* (w=1.5),0.0626250002824235,24,23.0,1,True
+da2,ht_mansion_n.map,47,Weighted A* (w=2),0.0582920001761522,24,23.0,1,True
+da2,ht_mansion_n.map,47,Weighted A* (w=3),0.0571669988858047,24,23.0,1,True
+da2,ht_mansion_n.map,48,A*,0.1609579994692467,80,19.0,2,True
+da2,ht_mansion_n.map,48,Dijkstra,0.690167000357178,403,19.0,2,True
+da2,ht_mansion_n.map,48,Bidirectional A*,5.520708000403829,680,19.0,2,True
+da2,ht_mansion_n.map,48,Theta*,0.2395409992459463,18,14.866068747318506,0,True
+da2,ht_mansion_n.map,48,Weighted A* (w=1),0.1584589990670792,80,19.0,2,True
+da2,ht_mansion_n.map,48,Weighted A* (w=1.5),0.0510420013597467,20,19.0,2,True
+da2,ht_mansion_n.map,48,Weighted A* (w=2),0.0468329999421257,20,19.0,2,True
+da2,ht_mansion_n.map,48,Weighted A* (w=3),0.0454170003649778,20,19.0,2,True
+da2,ht_mansion_n.map,49,A*,0.2832079990184866,152,25.0,1,True
+da2,ht_mansion_n.map,49,Dijkstra,1.682041000094614,912,25.0,1,True
+da2,ht_mansion_n.map,49,Bidirectional A*,18.128916000932804,1511,25.0,1,True
+da2,ht_mansion_n.map,49,Theta*,0.284791000012774,20,18.35755975068582,0,True
+da2,ht_mansion_n.map,49,Weighted A* (w=1),0.2812910006468883,152,25.0,1,True
+da2,ht_mansion_n.map,49,Weighted A* (w=1.5),0.0675000010232906,26,25.0,1,True
+da2,ht_mansion_n.map,49,Weighted A* (w=2),0.0633749987173359,26,25.0,1,True
+da2,ht_mansion_n.map,49,Weighted A* (w=3),0.0620829996478278,26,25.0,1,True
+da2,ht_mansion_n.map,50,A*,0.3567080002540024,191,26.0,1,True
+da2,ht_mansion_n.map,50,Dijkstra,0.6939590002730256,407,26.0,1,True
+da2,ht_mansion_n.map,50,Bidirectional A*,7.060125000862172,883,26.0,1,True
+da2,ht_mansion_n.map,50,Theta*,0.2088330002152361,14,18.384776310850235,0,True
+da2,ht_mansion_n.map,50,Weighted A* (w=1),0.3784999989875359,191,26.0,1,True
+da2,ht_mansion_n.map,50,Weighted A* (w=1.5),0.0698750009178184,27,26.0,1,True
+da2,ht_mansion_n.map,50,Weighted A* (w=2),0.0653329989290796,27,26.0,1,True
+da2,ht_mansion_n.map,50,Weighted A* (w=3),0.0631660004728473,27,26.0,1,True
+sc1,Aftershock.map,1,A*,0.0357080007233889,11,5.0,3,True
+sc1,Aftershock.map,1,Dijkstra,0.0659159995848313,35,5.0,3,True
+sc1,Aftershock.map,1,Bidirectional A*,0.237833000937826,49,5.0,3,True
+sc1,Aftershock.map,1,Theta*,0.0389169999834848,4,3.605551275463989,0,True
+sc1,Aftershock.map,1,Weighted A* (w=1),0.0255830000241985,11,5.0,3,True
+sc1,Aftershock.map,1,Weighted A* (w=1.5),0.0140829997690161,6,5.0,3,True
+sc1,Aftershock.map,1,Weighted A* (w=2),0.012791000699508,6,5.0,3,True
+sc1,Aftershock.map,1,Weighted A* (w=3),0.0118330008263001,6,5.0,3,True
+sc1,Aftershock.map,2,A*,0.0208749988814815,9,4.0,1,True
+sc1,Aftershock.map,2,Dijkstra,0.0689999997121049,37,4.0,1,True
+sc1,Aftershock.map,2,Bidirectional A*,0.1539999993838137,32,4.0,1,True
+sc1,Aftershock.map,2,Theta*,0.0252079989877529,3,2.8284271247461903,0,True
+sc1,Aftershock.map,2,Weighted A* (w=1),0.0205000014830147,9,4.0,1,True
+sc1,Aftershock.map,2,Weighted A* (w=1.5),0.0124159996630623,5,4.0,1,True
+sc1,Aftershock.map,2,Weighted A* (w=2),0.0110830005723983,5,4.0,1,True
+sc1,Aftershock.map,2,Weighted A* (w=3),0.0107500000012805,5,4.0,1,True
+sc1,Aftershock.map,3,A*,0.0294590008707018,12,5.0,1,True
+sc1,Aftershock.map,3,Dijkstra,0.1051660001394338,58,5.0,1,True
+sc1,Aftershock.map,3,Bidirectional A*,0.2784579992294311,55,5.0,1,True
+sc1,Aftershock.map,3,Theta*,0.0361249985871836,4,3.605551275463989,0,True
+sc1,Aftershock.map,3,Weighted A* (w=1),0.0278329989669146,12,5.0,1,True
+sc1,Aftershock.map,3,Weighted A* (w=1.5),0.015040999642224,6,5.0,1,True
+sc1,Aftershock.map,3,Weighted A* (w=2),0.0139999992825323,6,5.0,1,True
+sc1,Aftershock.map,3,Weighted A* (w=3),0.0130830012494698,6,5.0,1,True
+sc1,Aftershock.map,4,A*,0.0085000010585645,3,2.0,0,True
+sc1,Aftershock.map,4,Dijkstra,0.0117500003398163,6,2.0,0,True
+sc1,Aftershock.map,4,Bidirectional A*,0.0203340005100471,4,2.0,0,True
+sc1,Aftershock.map,4,Theta*,0.0228330009122146,3,2.0,0,True
+sc1,Aftershock.map,4,Weighted A* (w=1),0.0074590006988728,3,2.0,0,True
+sc1,Aftershock.map,4,Weighted A* (w=1.5),0.007624999852851,3,2.0,0,True
+sc1,Aftershock.map,4,Weighted A* (w=2),0.0060830006987089,3,2.0,0,True
+sc1,Aftershock.map,4,Weighted A* (w=3),0.0056669996411073,3,2.0,0,True
+sc1,Aftershock.map,5,A*,0.0195829998119734,8,4.0,1,True
+sc1,Aftershock.map,5,Dijkstra,0.0670829995215172,36,4.0,1,True
+sc1,Aftershock.map,5,Bidirectional A*,0.1452079995942767,30,4.0,1,True
+sc1,Aftershock.map,5,Theta*,0.0343749998137354,4,3.1622776601683795,0,True
+sc1,Aftershock.map,5,Weighted A* (w=1),0.0191250001080334,8,4.0,1,True
+sc1,Aftershock.map,5,Weighted A* (w=1.5),0.0133339999592863,5,4.0,1,True
+sc1,Aftershock.map,5,Weighted A* (w=2),0.0122919991554226,5,4.0,1,True
+sc1,Aftershock.map,5,Weighted A* (w=3),0.0111669996840646,5,4.0,1,True
+sc1,Aftershock.map,6,A*,0.0148330000229179,6,3.0,1,True
+sc1,Aftershock.map,6,Dijkstra,0.0300830015476094,16,3.0,1,True
+sc1,Aftershock.map,6,Bidirectional A*,0.0625829998170957,14,3.0,1,True
+sc1,Aftershock.map,6,Theta*,0.0237080002989387,3,2.23606797749979,0,True
+sc1,Aftershock.map,6,Weighted A* (w=1),0.0140419997478602,6,3.0,1,True
+sc1,Aftershock.map,6,Weighted A* (w=1.5),0.0104999999166466,4,3.0,1,True
+sc1,Aftershock.map,6,Weighted A* (w=2),0.008958999387687,4,3.0,1,True
+sc1,Aftershock.map,6,Weighted A* (w=3),0.0086250001913867,4,3.0,1,True
+sc1,Aftershock.map,7,A*,0.0199999994947575,8,4.0,1,True
+sc1,Aftershock.map,7,Dijkstra,0.066458000219427,36,4.0,1,True
+sc1,Aftershock.map,7,Bidirectional A*,0.1295000001846347,28,4.0,1,True
+sc1,Aftershock.map,7,Theta*,0.0330830007442273,4,3.1622776601683795,0,True
+sc1,Aftershock.map,7,Weighted A* (w=1),0.0189169986697379,8,4.0,1,True
+sc1,Aftershock.map,7,Weighted A* (w=1.5),0.0126670001918682,5,4.0,1,True
+sc1,Aftershock.map,7,Weighted A* (w=2),0.0110839991975808,5,4.0,1,True
+sc1,Aftershock.map,7,Weighted A* (w=3),0.0107500000012805,5,4.0,1,True
+sc1,Aftershock.map,8,A*,0.0074580002547008,3,2.0,0,True
+sc1,Aftershock.map,8,Dijkstra,0.015707999409642,8,2.0,0,True
+sc1,Aftershock.map,8,Bidirectional A*,0.0187079986062599,4,2.0,0,True
+sc1,Aftershock.map,8,Theta*,0.0175410004885634,3,2.0,0,True
+sc1,Aftershock.map,8,Weighted A* (w=1),0.0063330007833428,3,2.0,0,True
+sc1,Aftershock.map,8,Weighted A* (w=1.5),0.0059169997257413,3,2.0,0,True
+sc1,Aftershock.map,8,Weighted A* (w=2),0.0053339990699896,3,2.0,0,True
+sc1,Aftershock.map,8,Weighted A* (w=3),0.0050420003390172,3,2.0,0,True
+sc1,Aftershock.map,9,A*,0.0096670009952504,4,2.0,1,True
+sc1,Aftershock.map,9,Dijkstra,0.0212499999179271,11,2.0,1,True
+sc1,Aftershock.map,9,Bidirectional A*,0.0230000005103647,5,2.0,1,True
+sc1,Aftershock.map,9,Theta*,0.0122080000437563,2,1.4142135623730951,0,True
+sc1,Aftershock.map,9,Weighted A* (w=1),0.0088749984570313,4,2.0,1,True
+sc1,Aftershock.map,9,Weighted A* (w=1.5),0.006500000381493,3,2.0,1,True
+sc1,Aftershock.map,9,Weighted A* (w=2),0.0056249991757795,3,2.0,1,True
+sc1,Aftershock.map,9,Weighted A* (w=3),0.0054169995564734,3,2.0,1,True
+sc1,Aftershock.map,10,A*,0.0099579992820508,4,2.0,1,True
+sc1,Aftershock.map,10,Dijkstra,0.0234590006584767,12,2.0,1,True
+sc1,Aftershock.map,10,Bidirectional A*,0.0242920013988623,5,2.0,1,True
+sc1,Aftershock.map,10,Theta*,0.0139579988172044,2,1.4142135623730951,0,True
+sc1,Aftershock.map,10,Weighted A* (w=1),0.0095420000434387,4,2.0,1,True
+sc1,Aftershock.map,10,Weighted A* (w=1.5),0.0072080001700669,3,2.0,1,True
+sc1,Aftershock.map,10,Weighted A* (w=2),0.0059579997468972,3,2.0,1,True
+sc1,Aftershock.map,10,Weighted A* (w=3),0.0057080014812527,3,2.0,1,True
+sc1,Aftershock.map,11,A*,0.0331669998558936,14,7.0,1,True
+sc1,Aftershock.map,11,Dijkstra,0.1719170013529947,97,7.0,1,True
+sc1,Aftershock.map,11,Bidirectional A*,0.6837500004621688,112,7.0,1,True
+sc1,Aftershock.map,11,Theta*,0.0651669997751014,7,6.082762530298219,0,True
+sc1,Aftershock.map,11,Weighted A* (w=1),0.0310000013996614,14,7.0,1,True
+sc1,Aftershock.map,11,Weighted A* (w=1.5),0.0211250007851049,8,7.0,1,True
+sc1,Aftershock.map,11,Weighted A* (w=2),0.018833001377061,8,7.0,1,True
+sc1,Aftershock.map,11,Weighted A* (w=3),0.0177500005520414,8,7.0,1,True
+sc1,Aftershock.map,12,A*,0.0651249993097735,30,9.0,1,True
+sc1,Aftershock.map,12,Dijkstra,0.2881670006900094,156,9.0,1,True
+sc1,Aftershock.map,12,Bidirectional A*,1.5538330007984769,221,9.0,1,True
+sc1,Aftershock.map,12,Theta*,0.0584999997954582,6,6.4031242374328485,0,True
+sc1,Aftershock.map,12,Weighted A* (w=1),0.0647920005576452,30,9.0,1,True
+sc1,Aftershock.map,12,Weighted A* (w=1.5),0.0265829985437449,10,9.0,1,True
+sc1,Aftershock.map,12,Weighted A* (w=2),0.0247919997491408,10,9.0,1,True
+sc1,Aftershock.map,12,Weighted A* (w=3),0.023791999410605,10,9.0,1,True
+sc1,Aftershock.map,13,A*,0.0459999992017401,22,8.0,5,True
+sc1,Aftershock.map,13,Dijkstra,0.1391659989167237,81,8.0,5,True
+sc1,Aftershock.map,13,Bidirectional A*,0.6012089997966541,123,8.0,5,True
+sc1,Aftershock.map,13,Theta*,0.0463750002381857,5,5.656854249492381,0,True
+sc1,Aftershock.map,13,Weighted A* (w=1),0.0432500000897562,22,8.0,5,True
+sc1,Aftershock.map,13,Weighted A* (w=1.5),0.0193750001926673,9,8.0,5,True
+sc1,Aftershock.map,13,Weighted A* (w=2),0.0180830011231591,9,8.0,5,True
+sc1,Aftershock.map,13,Weighted A* (w=3),0.0175830009538913,9,8.0,5,True
+sc1,Aftershock.map,14,A*,0.0544579997949767,25,8.0,1,True
+sc1,Aftershock.map,14,Dijkstra,0.2482500003679888,137,8.0,1,True
+sc1,Aftershock.map,14,Bidirectional A*,1.1070000000472646,170,8.0,1,True
+sc1,Aftershock.map,14,Theta*,0.0581670010433299,5,5.656854249492381,0,True
+sc1,Aftershock.map,14,Weighted A* (w=1),0.0544170015928102,25,8.0,1,True
+sc1,Aftershock.map,14,Weighted A* (w=1.5),0.0236249998124549,9,8.0,1,True
+sc1,Aftershock.map,14,Weighted A* (w=2),0.0209999998332932,9,8.0,1,True
+sc1,Aftershock.map,14,Weighted A* (w=3),0.0208750007004709,9,8.0,1,True
+sc1,Aftershock.map,15,A*,0.0238749998970888,10,5.0,1,True
+sc1,Aftershock.map,15,Dijkstra,0.0970410001173149,54,5.0,1,True
+sc1,Aftershock.map,15,Bidirectional A*,0.2651670001796447,51,5.0,1,True
+sc1,Aftershock.map,15,Theta*,0.0408750001952284,5,4.123105625617661,0,True
+sc1,Aftershock.map,15,Weighted A* (w=1),0.0230829991778591,10,5.0,1,True
+sc1,Aftershock.map,15,Weighted A* (w=1.5),0.0153750006575137,6,5.0,1,True
+sc1,Aftershock.map,15,Weighted A* (w=2),0.0136250000650761,6,5.0,1,True
+sc1,Aftershock.map,15,Weighted A* (w=3),0.0130829994304804,6,5.0,1,True
+sc1,Aftershock.map,16,A*,0.046249999286374,20,7.0,1,True
+sc1,Aftershock.map,16,Dijkstra,0.167332998898928,91,7.0,1,True
+sc1,Aftershock.map,16,Bidirectional A*,0.7583749993500533,124,7.0,1,True
+sc1,Aftershock.map,16,Theta*,0.0483749990962678,5,5.0,0,True
+sc1,Aftershock.map,16,Weighted A* (w=1),0.0448329992650542,20,7.0,1,True
+sc1,Aftershock.map,16,Weighted A* (w=1.5),0.021083000319777,8,7.0,1,True
+sc1,Aftershock.map,16,Weighted A* (w=2),0.0193750001926673,8,7.0,1,True
+sc1,Aftershock.map,16,Weighted A* (w=3),0.0182919993676478,8,7.0,1,True
+sc1,Aftershock.map,17,A*,0.0335000004270114,14,7.0,1,True
+sc1,Aftershock.map,17,Dijkstra,0.1602080010343343,90,7.0,1,True
+sc1,Aftershock.map,17,Bidirectional A*,0.6967909994273214,112,7.0,1,True
+sc1,Aftershock.map,17,Theta*,0.0711249995219986,7,6.082762530298219,0,True
+sc1,Aftershock.map,17,Weighted A* (w=1),0.0325000000884756,14,7.0,1,True
+sc1,Aftershock.map,17,Weighted A* (w=1.5),0.0209579993679653,8,7.0,1,True
+sc1,Aftershock.map,17,Weighted A* (w=2),0.0194999993254896,8,7.0,1,True
+sc1,Aftershock.map,17,Weighted A* (w=3),0.0185420012712711,8,7.0,1,True
+sc1,Aftershock.map,18,A*,0.0349999991158256,15,6.0,1,True
+sc1,Aftershock.map,18,Dijkstra,0.149583000165876,81,6.0,1,True
+sc1,Aftershock.map,18,Bidirectional A*,0.4672499999287538,85,6.0,1,True
+sc1,Aftershock.map,18,Theta*,0.0449169983767205,5,4.47213595499958,0,True
+sc1,Aftershock.map,18,Weighted A* (w=1),0.0336670000251615,15,6.0,1,True
+sc1,Aftershock.map,18,Weighted A* (w=1.5),0.0173329990502679,7,6.0,1,True
+sc1,Aftershock.map,18,Weighted A* (w=2),0.0161250009114155,7,6.0,1,True
+sc1,Aftershock.map,18,Weighted A* (w=3),0.0153750006575137,7,6.0,1,True
+sc1,Aftershock.map,19,A*,0.0624589993094559,30,9.0,1,True
+sc1,Aftershock.map,19,Dijkstra,0.29845900098735,171,9.0,1,True
+sc1,Aftershock.map,19,Bidirectional A*,1.5296669989766087,221,9.0,1,True
+sc1,Aftershock.map,19,Theta*,0.055249998695217,6,6.4031242374328485,0,True
+sc1,Aftershock.map,19,Weighted A* (w=1),0.0620829996478278,30,9.0,1,True
+sc1,Aftershock.map,19,Weighted A* (w=1.5),0.0252089994319248,10,9.0,1,True
+sc1,Aftershock.map,19,Weighted A* (w=2),0.0234169983741594,10,9.0,1,True
+sc1,Aftershock.map,19,Weighted A* (w=3),0.0227079999604029,10,9.0,1,True
+sc1,Aftershock.map,20,A*,0.0542079997103428,25,8.0,1,True
+sc1,Aftershock.map,20,Dijkstra,0.1884170014818664,106,8.0,1,True
+sc1,Aftershock.map,20,Bidirectional A*,0.4353330004960298,96,8.0,1,True
+sc1,Aftershock.map,20,Theta*,0.0485000000480795,5,5.656854249492381,0,True
+sc1,Aftershock.map,20,Weighted A* (w=1),0.0526250005350448,25,8.0,1,True
+sc1,Aftershock.map,20,Weighted A* (w=1.5),0.0222500002564629,9,8.0,1,True
+sc1,Aftershock.map,20,Weighted A* (w=2),0.0207499997486593,9,8.0,1,True
+sc1,Aftershock.map,20,Weighted A* (w=3),0.0193329997273394,9,8.0,1,True
+sc1,Aftershock.map,21,A*,0.0952089994825655,45,12.0,1,True
+sc1,Aftershock.map,21,Dijkstra,0.4975000010745134,274,12.0,1,True
+sc1,Aftershock.map,21,Bidirectional A*,3.596500000639935,412,12.0,1,True
+sc1,Aftershock.map,21,Theta*,0.119250000352622,11,8.94427190999916,0,True
+sc1,Aftershock.map,21,Weighted A* (w=1),0.0947080006881151,45,12.0,1,True
+sc1,Aftershock.map,21,Weighted A* (w=1.5),0.0343749998137354,13,12.0,1,True
+sc1,Aftershock.map,21,Weighted A* (w=2),0.0317920002999017,13,12.0,1,True
+sc1,Aftershock.map,21,Weighted A* (w=3),0.0307079990307101,13,12.0,1,True
+sc1,Aftershock.map,22,A*,0.0414579990319907,18,9.0,1,True
+sc1,Aftershock.map,22,Dijkstra,0.2916659996117232,161,9.0,1,True
+sc1,Aftershock.map,22,Bidirectional A*,1.4761250004085014,197,9.0,1,True
+sc1,Aftershock.map,22,Theta*,0.0943340000958414,9,8.06225774829855,0,True
+sc1,Aftershock.map,22,Weighted A* (w=1),0.0399590007873484,18,9.0,1,True
+sc1,Aftershock.map,22,Weighted A* (w=1.5),0.0267079994955565,10,9.0,1,True
+sc1,Aftershock.map,22,Weighted A* (w=2),0.0260830001934664,10,9.0,1,True
+sc1,Aftershock.map,22,Weighted A* (w=3),0.0232080001296708,10,9.0,1,True
+sc1,Aftershock.map,23,A*,0.0692920002620667,30,11.0,1,True
+sc1,Aftershock.map,23,Dijkstra,0.474791999295121,240,11.0,1,True
+sc1,Aftershock.map,23,Bidirectional A*,2.5468749990977813,314,11.0,1,True
+sc1,Aftershock.map,23,Theta*,0.1165419998869765,10,9.219544457292889,0,True
+sc1,Aftershock.map,23,Weighted A* (w=1),0.075666999691748,30,11.0,1,True
+sc1,Aftershock.map,23,Weighted A* (w=1.5),0.0326250010402873,12,11.0,1,True
+sc1,Aftershock.map,23,Weighted A* (w=2),0.0303749984595924,12,11.0,1,True
+sc1,Aftershock.map,23,Weighted A* (w=3),0.0292500008072238,12,11.0,1,True
+sc1,Aftershock.map,24,A*,0.0542500001756707,24,12.0,1,True
+sc1,Aftershock.map,24,Dijkstra,0.5384169999160804,291,12.0,1,True
+sc1,Aftershock.map,24,Bidirectional A*,3.358874999321415,370,12.0,1,True
+sc1,Aftershock.map,24,Theta*,0.1430000011168886,12,11.04536101718726,0,True
+sc1,Aftershock.map,24,Weighted A* (w=1),0.0549590004084166,24,12.0,1,True
+sc1,Aftershock.map,24,Weighted A* (w=1.5),0.034542001230875,13,12.0,1,True
+sc1,Aftershock.map,24,Weighted A* (w=2),0.0317920002999017,13,12.0,1,True
+sc1,Aftershock.map,24,Weighted A* (w=3),0.0306250003632158,13,12.0,1,True
+sc1,Aftershock.map,25,A*,0.1273750003747409,60,14.0,1,True
+sc1,Aftershock.map,25,Dijkstra,0.7195409998530522,395,14.0,1,True
+sc1,Aftershock.map,25,Bidirectional A*,5.793083999378723,579,14.0,1,True
+sc1,Aftershock.map,25,Theta*,0.1197500005218898,10,10.295630140987,0,True
+sc1,Aftershock.map,25,Weighted A* (w=1),0.125500000649481,60,14.0,1,True
+sc1,Aftershock.map,25,Weighted A* (w=1.5),0.0402500008931383,15,14.0,1,True
+sc1,Aftershock.map,25,Weighted A* (w=2),0.0371250007447088,15,14.0,1,True
+sc1,Aftershock.map,25,Weighted A* (w=3),0.0363330000254791,15,14.0,1,True
+sc1,Aftershock.map,26,A*,0.1144590005424106,56,13.0,1,True
+sc1,Aftershock.map,26,Dijkstra,0.6417500007955823,351,13.0,1,True
+sc1,Aftershock.map,26,Bidirectional A*,4.68995899973379,499,13.0,1,True
+sc1,Aftershock.map,26,Theta*,0.0903750005818437,8,9.219544457292889,0,True
+sc1,Aftershock.map,26,Weighted A* (w=1),0.1244170016434509,56,13.0,1,True
+sc1,Aftershock.map,26,Weighted A* (w=1.5),0.0384169998142169,14,13.0,1,True
+sc1,Aftershock.map,26,Weighted A* (w=2),0.0358750003215391,14,13.0,1,True
+sc1,Aftershock.map,26,Weighted A* (w=3),0.0339159996656235,14,13.0,1,True
+sc1,Aftershock.map,27,A*,0.0756250010454095,33,12.0,1,True
+sc1,Aftershock.map,27,Dijkstra,0.4814580006495816,270,12.0,1,True
+sc1,Aftershock.map,27,Bidirectional A*,3.519999998388812,388,12.0,1,True
+sc1,Aftershock.map,27,Theta*,0.1350000002275919,11,10.198039027185567,0,True
+sc1,Aftershock.map,27,Weighted A* (w=1),0.0710000003891764,33,12.0,1,True
+sc1,Aftershock.map,27,Weighted A* (w=1.5),0.0334579999616835,13,12.0,1,True
+sc1,Aftershock.map,27,Weighted A* (w=2),0.030958999559516,13,12.0,1,True
+sc1,Aftershock.map,27,Weighted A* (w=3),0.0301670006592758,13,12.0,1,True
+sc1,Aftershock.map,28,A*,0.0934590007091173,45,12.0,1,True
+sc1,Aftershock.map,28,Dijkstra,0.3286669998487923,186,12.0,1,True
+sc1,Aftershock.map,28,Bidirectional A*,2.0771250001416774,318,12.0,1,True
+sc1,Aftershock.map,28,Theta*,0.1111250003305031,11,8.94427190999916,0,True
+sc1,Aftershock.map,28,Weighted A* (w=1),0.0964159989962354,45,12.0,1,True
+sc1,Aftershock.map,28,Weighted A* (w=1.5),0.0344999989465577,13,12.0,1,True
+sc1,Aftershock.map,28,Weighted A* (w=2),0.0322500000038417,13,12.0,1,True
+sc1,Aftershock.map,28,Weighted A* (w=3),0.0310409996018279,13,12.0,1,True
+sc1,Aftershock.map,29,A*,0.1532919995952397,70,15.0,1,True
+sc1,Aftershock.map,29,Dijkstra,0.903166999705718,469,15.0,1,True
+sc1,Aftershock.map,29,Bidirectional A*,7.147583000914892,676,15.0,1,True
+sc1,Aftershock.map,29,Theta*,0.1301669999520527,10,10.816653826391969,0,True
+sc1,Aftershock.map,29,Weighted A* (w=1),0.1492499995947582,70,15.0,1,True
+sc1,Aftershock.map,29,Weighted A* (w=1.5),0.0443330009147757,16,15.0,1,True
+sc1,Aftershock.map,29,Weighted A* (w=2),0.0412080007663462,16,15.0,1,True
+sc1,Aftershock.map,29,Weighted A* (w=3),0.0399159998778486,16,15.0,1,True
+sc1,Aftershock.map,30,A*,0.0622500010649673,27,10.0,1,True
+sc1,Aftershock.map,30,Dijkstra,0.3434999998717103,186,10.0,1,True
+sc1,Aftershock.map,30,Bidirectional A*,2.1081670001876773,263,10.0,1,True
+sc1,Aftershock.map,30,Theta*,0.1032090003718622,9,8.246211251235321,0,True
+sc1,Aftershock.map,30,Weighted A* (w=1),0.061083999753464,27,10.0,1,True
+sc1,Aftershock.map,30,Weighted A* (w=1.5),0.0288749997707782,11,10.0,1,True
+sc1,Aftershock.map,30,Weighted A* (w=2),0.0270420005108462,11,10.0,1,True
+sc1,Aftershock.map,30,Weighted A* (w=3),0.0254999995377147,11,10.0,1,True
+sc1,Aftershock.map,31,A*,0.1622920008230721,78,17.0,1,True
+sc1,Aftershock.map,31,Dijkstra,1.074915999197401,570,17.0,1,True
+sc1,Aftershock.map,31,Bidirectional A*,10.134916999959389,865,17.0,1,True
+sc1,Aftershock.map,31,Theta*,0.1994159993046196,16,13.0,0,True
+sc1,Aftershock.map,31,Weighted A* (w=1),0.1601249987288611,78,17.0,1,True
+sc1,Aftershock.map,31,Weighted A* (w=1.5),0.0496249995194375,18,17.0,1,True
+sc1,Aftershock.map,31,Weighted A* (w=2),0.0461250001535518,18,17.0,1,True
+sc1,Aftershock.map,31,Weighted A* (w=3),0.0441669999418081,18,17.0,1,True
+sc1,Aftershock.map,32,A*,0.2925000007962808,144,22.0,1,True
+sc1,Aftershock.map,32,Dijkstra,1.313875000050757,733,22.0,1,True
+sc1,Aftershock.map,32,Bidirectional A*,19.345124999745167,1442,22.0,1,True
+sc1,Aftershock.map,32,Theta*,0.1620420007384382,12,15.556349186104043,0,True
+sc1,Aftershock.map,32,Weighted A* (w=1),0.2892499996960396,144,22.0,1,True
+sc1,Aftershock.map,32,Weighted A* (w=1.5),0.0630829999863635,23,22.0,1,True
+sc1,Aftershock.map,32,Weighted A* (w=2),0.0588340008107479,23,22.0,1,True
+sc1,Aftershock.map,32,Weighted A* (w=3),0.0567919996683485,23,22.0,1,True
+sc1,Aftershock.map,33,A*,0.2296670008945511,104,19.0,1,True
+sc1,Aftershock.map,33,Dijkstra,1.359916999717825,696,19.0,1,True
+sc1,Aftershock.map,33,Bidirectional A*,14.440957998886006,1114,19.0,1,True
+sc1,Aftershock.map,33,Theta*,0.1950839996425202,14,13.892443989449804,0,True
+sc1,Aftershock.map,33,Weighted A* (w=1),0.2198750007664784,104,19.0,1,True
+sc1,Aftershock.map,33,Weighted A* (w=1.5),0.0567080005566822,20,19.0,1,True
+sc1,Aftershock.map,33,Weighted A* (w=2),0.052542000048561,20,19.0,1,True
+sc1,Aftershock.map,33,Weighted A* (w=3),0.0498329991387436,20,19.0,1,True
+sc1,Aftershock.map,34,A*,0.0806669995654374,36,16.0,4,True
+sc1,Aftershock.map,34,Dijkstra,0.5027089991926914,281,16.0,4,True
+sc1,Aftershock.map,34,Bidirectional A*,5.649917000482674,579,16.0,4,True
+sc1,Aftershock.map,34,Theta*,0.1814999995985999,15,14.142135623730953,0,True
+sc1,Aftershock.map,34,Weighted A* (w=1),0.0796669992269016,36,16.0,4,True
+sc1,Aftershock.map,34,Weighted A* (w=1.5),0.0433329987572506,17,16.0,4,True
+sc1,Aftershock.map,34,Weighted A* (w=2),0.0410840002587065,17,16.0,4,True
+sc1,Aftershock.map,34,Weighted A* (w=3),0.0387910004064906,17,16.0,4,True
+sc1,Aftershock.map,35,A*,0.0598339993302943,26,13.0,1,True
+sc1,Aftershock.map,35,Dijkstra,0.625082999249571,341,13.0,1,True
+sc1,Aftershock.map,35,Bidirectional A*,4.323832999943988,439,13.0,1,True
+sc1,Aftershock.map,35,Theta*,0.1657080010772915,13,12.041594578792296,0,True
+sc1,Aftershock.map,35,Weighted A* (w=1),0.0584169993089744,26,13.0,1,True
+sc1,Aftershock.map,35,Weighted A* (w=1.5),0.0380839992430992,14,13.0,1,True
+sc1,Aftershock.map,35,Weighted A* (w=2),0.0357499993697274,14,13.0,1,True
+sc1,Aftershock.map,35,Weighted A* (w=3),0.0334590004058554,14,13.0,1,True
+sc1,Aftershock.map,36,A*,0.1352499984932365,65,15.0,1,True
+sc1,Aftershock.map,36,Dijkstra,0.6140000004961621,342,15.0,1,True
+sc1,Aftershock.map,36,Bidirectional A*,5.047124999691732,574,15.0,1,True
+sc1,Aftershock.map,36,Theta*,0.1553330002934672,14,11.180339887498947,0,True
+sc1,Aftershock.map,36,Weighted A* (w=1),0.1320829996984684,65,15.0,1,True
+sc1,Aftershock.map,36,Weighted A* (w=1.5),0.0421660006395541,16,15.0,1,True
+sc1,Aftershock.map,36,Weighted A* (w=2),0.0394590006180806,16,15.0,1,True
+sc1,Aftershock.map,36,Weighted A* (w=3),0.0382079997507389,16,15.0,1,True
+sc1,Aftershock.map,37,A*,0.0633340005151694,28,14.0,1,True
+sc1,Aftershock.map,37,Dijkstra,0.6756249986210605,367,14.0,1,True
+sc1,Aftershock.map,37,Bidirectional A*,5.404875000749598,515,14.0,1,True
+sc1,Aftershock.map,37,Theta*,0.1911670005938504,14,13.038404810405298,0,True
+sc1,Aftershock.map,37,Weighted A* (w=1),0.0627499994152458,28,14.0,1,True
+sc1,Aftershock.map,37,Weighted A* (w=1.5),0.0406670005759224,15,14.0,1,True
+sc1,Aftershock.map,37,Weighted A* (w=2),0.0367499997082632,15,14.0,1,True
+sc1,Aftershock.map,37,Weighted A* (w=3),0.0357499993697274,15,14.0,1,True
+sc1,Aftershock.map,38,A*,0.2034580011240905,98,19.0,1,True
+sc1,Aftershock.map,38,Dijkstra,1.377749998937361,711,19.0,1,True
+sc1,Aftershock.map,38,Bidirectional A*,14.438124999287538,1102,19.0,1,True
+sc1,Aftershock.map,38,Theta*,0.2570000015111873,20,14.317821063276352,0,True
+sc1,Aftershock.map,38,Weighted A* (w=1),0.1998330008063931,98,19.0,1,True
+sc1,Aftershock.map,38,Weighted A* (w=1.5),0.0532920003024628,20,19.0,1,True
+sc1,Aftershock.map,38,Weighted A* (w=2),0.0504580002598231,20,19.0,1,True
+sc1,Aftershock.map,38,Weighted A* (w=3),0.048000001697801,20,19.0,1,True
+sc1,Aftershock.map,39,A*,0.1764579992595827,84,17.0,1,True
+sc1,Aftershock.map,39,Dijkstra,0.8477909996145172,474,17.0,1,True
+sc1,Aftershock.map,39,Bidirectional A*,5.688167000698741,679,17.0,1,True
+sc1,Aftershock.map,39,Theta*,0.1512079998065019,12,12.529964086141668,0,True
+sc1,Aftershock.map,39,Weighted A* (w=1),0.1726670016068965,84,17.0,1,True
+sc1,Aftershock.map,39,Weighted A* (w=1.5),0.0488329988002078,18,17.0,1,True
+sc1,Aftershock.map,39,Weighted A* (w=2),0.0450420011475216,18,17.0,1,True
+sc1,Aftershock.map,39,Weighted A* (w=3),0.0437090002378681,18,17.0,1,True
+sc1,Aftershock.map,40,A*,0.1382909995299996,65,16.0,1,True
+sc1,Aftershock.map,40,Dijkstra,0.907166000615689,505,16.0,1,True
+sc1,Aftershock.map,40,Bidirectional A*,8.306499999889638,750,16.0,1,True
+sc1,Aftershock.map,40,Theta*,0.1560420005262131,13,12.649110640673518,0,True
+sc1,Aftershock.map,40,Weighted A* (w=1),0.1318340000580065,65,16.0,1,True
+sc1,Aftershock.map,40,Weighted A* (w=1.5),0.0451659998361719,17,16.0,1,True
+sc1,Aftershock.map,40,Weighted A* (w=2),0.0417920000472804,17,16.0,1,True
+sc1,Aftershock.map,40,Weighted A* (w=3),0.0403750000259606,17,16.0,1,True
+sc1,Aftershock.map,41,A*,0.1939169997058343,95,22.0,1,True
+sc1,Aftershock.map,41,Dijkstra,1.778707999619655,962,22.0,1,True
+sc1,Aftershock.map,41,Bidirectional A*,21.217833000264363,1437,22.0,1,True
+sc1,Aftershock.map,41,Theta*,0.3251250000175787,23,18.439088914585778,0,True
+sc1,Aftershock.map,41,Weighted A* (w=1),0.1904580003611045,95,22.0,1,True
+sc1,Aftershock.map,41,Weighted A* (w=1.5),0.0622919997113058,23,22.0,1,True
+sc1,Aftershock.map,41,Weighted A* (w=2),0.0593330005358438,23,22.0,1,True
+sc1,Aftershock.map,41,Weighted A* (w=3),0.0572499993722885,23,22.0,1,True
+sc1,Aftershock.map,42,A*,0.3464580004219897,170,25.0,1,True
+sc1,Aftershock.map,42,Dijkstra,2.3234580003190786,1233,25.0,1,True
+sc1,Aftershock.map,42,Bidirectional A*,32.586375000391854,1981,25.0,1,True
+sc1,Aftershock.map,42,Theta*,0.3028339997399598,20,18.35755975068582,0,True
+sc1,Aftershock.map,42,Weighted A* (w=1),0.3379159988980973,170,25.0,1,True
+sc1,Aftershock.map,42,Weighted A* (w=1.5),0.0706669998180586,26,25.0,1,True
+sc1,Aftershock.map,42,Weighted A* (w=2),0.0661670001136371,26,25.0,1,True
+sc1,Aftershock.map,42,Weighted A* (w=3),0.0639579993730876,26,25.0,1,True
+sc1,Aftershock.map,43,A*,0.0885000008565839,38,19.0,1,True
+sc1,Aftershock.map,43,Dijkstra,1.0645000002114102,562,19.0,1,True
+sc1,Aftershock.map,43,Bidirectional A*,12.65691600019636,963,19.0,1,True
+sc1,Aftershock.map,43,Theta*,0.3078749996348051,19,18.027756377319943,0,True
+sc1,Aftershock.map,43,Weighted A* (w=1),0.0881670002854662,38,19.0,1,True
+sc1,Aftershock.map,43,Weighted A* (w=1.5),0.0572080007259501,20,19.0,1,True
+sc1,Aftershock.map,43,Weighted A* (w=2),0.054124999223859,20,19.0,1,True
+sc1,Aftershock.map,43,Weighted A* (w=3),0.0511250000272411,20,19.0,1,True
+sc1,Aftershock.map,44,A*,0.3254580005886964,153,24.0,1,True
+sc1,Aftershock.map,44,Dijkstra,2.085792000798392,1112,24.0,1,True
+sc1,Aftershock.map,44,Bidirectional A*,25.461666000410332,1725,24.0,1,True
+sc1,Aftershock.map,44,Theta*,0.3654159991128836,23,17.88854381999832,0,True
+sc1,Aftershock.map,44,Weighted A* (w=1),0.3243749997636769,153,24.0,1,True
+sc1,Aftershock.map,44,Weighted A* (w=1.5),0.0707079998392146,25,24.0,1,True
+sc1,Aftershock.map,44,Weighted A* (w=2),0.0665419993310934,25,24.0,1,True
+sc1,Aftershock.map,44,Weighted A* (w=3),0.0637080011074431,25,24.0,1,True
+sc1,Aftershock.map,45,A*,0.2792499999486608,136,23.0,1,True
+sc1,Aftershock.map,45,Dijkstra,2.011083000979852,1074,23.0,1,True
+sc1,Aftershock.map,45,Bidirectional A*,24.987333001263323,1644,23.0,1,True
+sc1,Aftershock.map,45,Theta*,0.3836250016320264,28,17.46424919657298,0,True
+sc1,Aftershock.map,45,Weighted A* (w=1),0.2811669983202591,136,23.0,1,True
+sc1,Aftershock.map,45,Weighted A* (w=1.5),0.0668749999022111,24,23.0,1,True
+sc1,Aftershock.map,45,Weighted A* (w=2),0.0636669992672978,24,23.0,1,True
+sc1,Aftershock.map,45,Weighted A* (w=3),0.0609580001764697,24,23.0,1,True
+sc1,Aftershock.map,46,A*,0.3182090003974736,153,24.0,1,True
+sc1,Aftershock.map,46,Dijkstra,2.2662920000584563,1168,24.0,1,True
+sc1,Aftershock.map,46,Bidirectional A*,27.777332999903592,1778,24.0,1,True
+sc1,Aftershock.map,46,Theta*,0.3577909992600325,23,17.88854381999832,0,True
+sc1,Aftershock.map,46,Weighted A* (w=1),0.3167499999108258,153,24.0,1,True
+sc1,Aftershock.map,46,Weighted A* (w=1.5),0.069166999310255,25,24.0,1,True
+sc1,Aftershock.map,46,Weighted A* (w=2),0.0654160012345528,25,24.0,1,True
+sc1,Aftershock.map,46,Weighted A* (w=3),0.062666998928762,25,24.0,1,True
+sc1,Aftershock.map,47,A*,0.2589169998827856,127,22.0,3,True
+sc1,Aftershock.map,47,Dijkstra,1.6657910000503762,918,22.0,3,True
+sc1,Aftershock.map,47,Bidirectional A*,18.37650000015856,1391,22.0,3,True
+sc1,Aftershock.map,47,Theta*,0.3102089995081769,24,16.55294535724685,0,True
+sc1,Aftershock.map,47,Weighted A* (w=1),0.2509169989934889,127,22.0,3,True
+sc1,Aftershock.map,47,Weighted A* (w=1.5),0.0602920008532237,23,22.0,3,True
+sc1,Aftershock.map,47,Weighted A* (w=2),0.0560419994144467,23,22.0,3,True
+sc1,Aftershock.map,47,Weighted A* (w=3),0.0536249990545911,23,22.0,3,True
+sc1,Aftershock.map,48,A*,0.4127499996684491,196,26.0,1,True
+sc1,Aftershock.map,48,Dijkstra,2.1890000007260824,1131,26.0,1,True
+sc1,Aftershock.map,48,Bidirectional A*,35.32308299872966,2133,26.0,1,True
+sc1,Aftershock.map,48,Theta*,0.2279170003021136,14,18.384776310850235,0,True
+sc1,Aftershock.map,48,Weighted A* (w=1),0.4067909994773799,196,26.0,1,True
+sc1,Aftershock.map,48,Weighted A* (w=1.5),0.076374999480322,27,26.0,1,True
+sc1,Aftershock.map,48,Weighted A* (w=2),0.0715419992047827,27,26.0,1,True
+sc1,Aftershock.map,48,Weighted A* (w=3),0.0700420005159685,27,26.0,1,True
+sc1,Aftershock.map,49,A*,0.4290420001780148,208,27.0,1,True
+sc1,Aftershock.map,49,Dijkstra,2.7008329998352565,1398,27.0,1,True
+sc1,Aftershock.map,49,Bidirectional A*,33.291333998931805,2132,27.0,1,True
+sc1,Aftershock.map,49,Theta*,0.2727500013861572,16,19.209372712298546,0,True
+sc1,Aftershock.map,49,Weighted A* (w=1),0.4473749995668186,208,27.0,1,True
+sc1,Aftershock.map,49,Weighted A* (w=1.5),0.0812079997558612,28,27.0,1,True
+sc1,Aftershock.map,49,Weighted A* (w=2),0.0757090001570759,28,27.0,1,True
+sc1,Aftershock.map,49,Weighted A* (w=3),0.076832999184262,28,27.0,1,True
+sc1,Aftershock.map,50,A*,0.3744999994523823,180,25.0,1,True
+sc1,Aftershock.map,50,Dijkstra,2.424375001282897,1230,25.0,1,True
+sc1,Aftershock.map,50,Bidirectional A*,33.600667000428075,2001,25.0,1,True
+sc1,Aftershock.map,50,Theta*,0.2638330006448086,16,17.804493814764857,0,True
+sc1,Aftershock.map,50,Weighted A* (w=1),0.3761250009119976,180,25.0,1,True
+sc1,Aftershock.map,50,Weighted A* (w=1.5),0.0768749996495898,26,25.0,1,True
+sc1,Aftershock.map,50,Weighted A* (w=2),0.0703749992680968,26,25.0,1,True
+sc1,Aftershock.map,50,Weighted A* (w=3),0.066459000663599,26,25.0,1,True

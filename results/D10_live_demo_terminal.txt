@@ -1,0 +1,5 @@
+Path found!
+Path cells: 1095
+Nodes expanded: 79231
+Path cost: 1094
+Image saved to results/d10_final_path.png

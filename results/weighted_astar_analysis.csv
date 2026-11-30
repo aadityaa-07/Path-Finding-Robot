@@ -1,0 +1,4 @@
+algorithm,scenarios,longer_paths,percent_longer,mean_extra_cost
+Weighted A* (w=1.5),50,1,2.0,0.04
+Weighted A* (w=2),50,4,8.0,0.16
+Weighted A* (w=3),50,7,14.000000000000002,0.32
